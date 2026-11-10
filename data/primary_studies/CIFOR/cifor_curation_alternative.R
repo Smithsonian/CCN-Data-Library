@@ -24,24 +24,30 @@ cifor_veg <- synthCIFOR(data_type = "vegetation") #biomass and necromass
 
 #missing geographic coordinate sheets (brazil sites)
 geo_brazil <- read_xlsx("data/primary_studies/CIFOR/original/Kauffman_2019_BocaGrande_soil/Geographic Coordinate for SWAMP dataset-Mangrove soil carbon-Brazil-2017.xlsx",2)
-geo_brazil <- geo_brazil %>% dplyr::rename(latitude = Latitude,
-                                    longitude = Longitude) %>% select(-No) %>% 
-                             mutate(latitude = parse_lat(latitude),
-                                    longitude = parse_lon(longitude),
-                                    site_id = case_when(Site== "Barreto" ~ "BAR",
-                                                        Site == "Boca Grande" ~ "BOC",
-                                                        Site == "Caete" ~ "CAET",
-                                                        Site == "Furo Do Chato" ~ "FUR",
-                                                        Site == "Furo Grande" ~ "FURO",
-                                                        Site == "Mangue Sul" ~ "MAN",
-                                                        Site == "Maruipe" ~ "MAR",
-                                                        Site == "Sa˜o Caetano" ~ "CAE",
-                                                        Site == 'Salina' ~ "SAL",
-                                                        TRUE ~ "MAR"),
-                                    Site = case_when(Site == "Marisma high" ~ "Marisma High",
-                                                     Site == "Marisma medium" ~ "Marisma Medium",
-                                                     Site == "Marisma low" ~ "Marisma Low",
-                                                     TRUE ~ Site)) %>% distinct()
+
+brazil_coords <- geo_brazil %>% 
+  dplyr::rename(subplot_id = `Sub-Plot`) %>% 
+
+  mutate(latitude_brazil = parse_lat(Latitude),
+         longitude_brazil = parse_lon(Longitude),
+         site_id = case_when(Site == "Barreto" ~ "BAR",
+                             Site == "Boca Grande" ~ "BOC",
+                             Site == "Caete" ~ "CAET",
+                             Site == "Furo Do Chato" ~ "FUR",
+                             Site == "Furo Grande" ~ "FURO",
+                             Site == "Mangue Sul" ~ "MAN",
+                             Site == "Maruipe" ~ "MAR",
+                             Site == "Sa˜o Caetano" ~ "CAE",
+                             Site == 'Salina' ~ "SAL",
+                             TRUE ~ "MAR"),
+         subplot_id = ifelse(No == 5, 5, subplot_id), # correct one mislabeled subplot
+         Site = case_when(Site == "Marisma high" ~ "Marisma High",
+                          Site == "Marisma medium" ~ "Marisma Medium",
+                          Site == "Marisma low" ~ "Marisma Low",
+                          TRUE ~ Site)) %>% 
+  select(-c(No, Latitude, Longitude)) |> 
+  add_count(site_id, subplot_id) |> 
+  arrange(site_id, subplot_id)
 
 
 ## Depthseries ####
@@ -296,59 +302,49 @@ cores <- reorderColumns("cores", cores)
 
 #extract dates, multiple formats
 curate_veg <- cifor_veg %>% 
-  janitor::remove_empty(which = "cols") %>% 
   rename(study_id = filename,
-         site_id = `Site ID`) %>% 
-  mutate(year = case_when(grepl("2013",`Data collection date (dd/mm/yyyy)`) ~ 2013,
-                          grepl("2014",`Data collection date (dd/mm/yyyy)`) ~ 2014,
-                          grepl("2012",`Data collection date (dd/mm/yyyy)`) ~ 2012,
-                          grepl("2015",`Data collection date (dd/mm/yyyy)`) ~ 2015,
-                          grepl("2016",`Data collection date (dd/mm/yyyy)`) ~ 2016,
-                          grepl("2017",`Data collection date (dd/mm/yyyy)`) ~ 2017,
-                          grepl("2018", `Data collection date (dd/mm/yyyy)`) ~ 2018,
-                          grepl("2019", `Data collection date (dd/mm/yyyy)`) ~ 2019,
-                          grepl("2009", `Data collection date (dd/mm/yyyy)`) ~ 2009,
-                          grepl("2011", `Data collection date (dd/mm/yyyy)`) ~ 2011),
-         month = case_when(grepl("-05-",`Data collection date (dd/mm/yyyy)`) ~ 05,
-                           grepl("-02-",`Data collection date (dd/mm/yyyy)`) ~ 02,
-                           grepl("/02",`Data collection date (dd/mm/yyyy)`) ~ 02,
-                           grepl("-03-",`Data collection date (dd/mm/yyyy)`) ~ 03,
-                           grepl("-09-",`Data collection date (dd/mm/yyyy)`) ~ 09,
-                           grepl("-07-",`Data collection date (dd/mm/yyyy)`) ~ 07,
-                           grepl("-06-", `Data collection date (dd/mm/yyyy)`) ~ 06,
-                           grepl("-11-", `Data collection date (dd/mm/yyyy)`) ~ 11,
-                           TRUE ~ NA),
-         day = case_when(grepl("-18",`Data collection date (dd/mm/yyyy)`) ~ 18,
-                         grepl("-20",`Data collection date (dd/mm/yyyy)`) ~ 20,
-                         grepl("22/",`Data collection date (dd/mm/yyyy)`) ~ 22,
-                         grepl("-22",`Data collection date (dd/mm/yyyy)`) ~ 22,
-                         grepl("-06",`Data collection date (dd/mm/yyyy)`) ~ 06,
-                         grepl("-15",`Data collection date (dd/mm/yyyy)`) ~ 15,
-                         grepl("-19",`Data collection date (dd/mm/yyyy)`) ~ 19,
-                         grepl("19/",`Data collection date (dd/mm/yyyy)`) ~ 19,
-                         grepl("20/",`Data collection date (dd/mm/yyyy)`) ~ 20,
-                         grepl("-07",`Data collection date (dd/mm/yyyy)`) ~ 07,
-                         grepl("-21",`Data collection date (dd/mm/yyyy)`) ~ 21,
-                         grepl("-11",`Data collection date (dd/mm/yyyy)`) ~ 11,
-                         grepl("-16",`Data collection date (dd/mm/yyyy)`) ~ 16,
-                         grepl("-31",`Data collection date (dd/mm/yyyy)`) ~ 31,
-                         grepl("-17",`Data collection date (dd/mm/yyyy)`) ~ 17,
-                         grepl("-10",`Data collection date (dd/mm/yyyy)`) ~ 10,
-                         grepl("-14",`Data collection date (dd/mm/yyyy)`) ~ 14,
-                         grepl("-26",`Data collection date (dd/mm/yyyy)`) ~ 26,
-                         grepl("-29",`Data collection date (dd/mm/yyyy)`) ~ 29,
-                         grepl("-23",`Data collection date (dd/mm/yyyy)`) ~ 23,
-                         grepl("-24",`Data collection date (dd/mm/yyyy)`) ~ 24,
-                         grepl("-04",`Data collection date (dd/mm/yyyy)`) ~ 04,
-                         grepl("-31",`Data collection date (dd/mm/yyyy)`) ~ 31,
-                         grepl("-28",`Data collection date (dd/mm/yyyy)`) ~ 28,
-                         grepl("24/",`Data collection date (dd/mm/yyyy)`) ~ 24,
-                         grepl("25/",`Data collection date (dd/mm/yyyy)`) ~ 25,
-                         grepl("21/",`Data collection date (dd/mm/yyyy)`) ~ 21,
-                         grepl("-21",`Data collection date (dd/mm/yyyy)`) ~ 21,
-                         grepl("-13",`Data collection date (dd/mm/yyyy)`) ~ 13,
-                         grepl("-27",`Data collection date (dd/mm/yyyy)`) ~ 27,
-                         TRUE ~ NA))
+         site_id = `Site ID`, 
+         plot_id = Plot, 
+         subplot_id = `Sub-plot`, 
+         latitude = Latitude, 
+         longitude = Longitude, 
+         dbh_cm = `DBH (cm)`,
+         tree_id = `No ID`,
+         species_code = `Species name (scientific)`,
+         subplot_area_ha = `Sub-plot area (ha)`,
+         plot_notes = notes) %>% 
+  left_join(brazil_coords |> filter(site_id != "MAR")) |> 
+  mutate(year = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ year(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
+                          grepl("/", `Data collection date (dd/mm/yyyy)`) ~ year(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
+                          T ~ as.numeric(`Data collection date (dd/mm/yyyy)`)), # says there's NA coercion but all the years are there
+         month = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ month(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
+                           grepl("/", `Data collection date (dd/mm/yyyy)`) ~ month(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
+                           T ~ NA),
+         day = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
+                         grepl("/", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
+                         T ~ NA),
+         dead_decay_class = case_when(`Status (live/1/2/3)` %in% c("1", "2", "3") ~ paste0("dc", `Status (live/1/2/3)`), T ~ NA),
+         condition_live_or_dead = case_when(`Status (live/1/2/3)` %in% c("live", "L") ~ "live", 
+                                            `Status (live/1/2/3)` %in% c("1", "2", "3", "D") ~ "dead",
+                                            T ~ NA),
+         
+         
+         latitude = case_when(is.na(latitude) ~ latitude_brazil, T ~ latitude), 
+         longitude = case_when(is.na(longitude) ~ latitude_longitude, T ~ longitude), 
+         subplot_area_ha = case_when(subplot_area_ha == "Circular 2m diamter" ~ (pi*2^2)/10000, # they mean radius, not diameter
+                                     subplot_area_ha == "Circular 2m diamter" ~ (pi*7^2)/10000, 
+                                     T ~ round(as.numeric(subplot_area_ha), 5)),
+         species_code = str_to_sentence(gsub("-|+C", "", gsub("[[:digit:]]", "", species_code))),
+         species_code = case_when(grepl("Acanthus ilicifolius", species_code) ~ "Acanthus ilicifolius",
+                                  # grepl("Avicennia alba", species_code) ~ "Avicennia alba",
+                                  # grepl("Bruguiera cylindrica", species_code) ~ "Bruguiera cylindrica",
+                                  # grepl("Ceriops decandra", species_code) ~ "Ceriops decandra",
+                                  T ~ species_code)) |>  
+  select(-c(contains("summed"), contains("source"), contains("AGB"), contains("AGC"), contains("BGB"), contains("Typology"),
+            contains("BGC"), contains("Basal"), `wood density (g/cm3)`, `volume (cm3)`, `Wood Mass AG (kg)`, `BG root mass (kg)`, 
+            `Species name (local)`, `Data collection date (dd/mm/yyyy)`, `Status (live/1/2/3)`, Site)) |> 
+  select(study_id, site_id, plot_id, subplot_id, year, month, day, latitude, longitude, subplot_area_ha, everything())
+
   
 #pull site locations not included in cifor_veg 
 site_locations <- latlong.full %>% 
