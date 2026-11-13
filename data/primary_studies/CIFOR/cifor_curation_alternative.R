@@ -27,7 +27,6 @@ geo_brazil <- read_xlsx("data/primary_studies/CIFOR/original/Kauffman_2019_BocaG
 
 brazil_coords <- geo_brazil %>% 
   dplyr::rename(subplot_id = `Sub-Plot`) %>% 
-
   mutate(latitude_brazil = parse_lat(Latitude),
          longitude_brazil = parse_lon(Longitude),
          site_id = case_when(Site == "Barreto" ~ "BAR",
@@ -36,7 +35,7 @@ brazil_coords <- geo_brazil %>%
                              Site == "Furo Do Chato" ~ "FUR",
                              Site == "Furo Grande" ~ "FURO",
                              Site == "Mangue Sul" ~ "MAN",
-                             Site == "Maruipe" ~ "MAR",
+                             Site == "Maruipe" ~ "MARU",
                              Site == "Sa˜o Caetano" ~ "CAE",
                              Site == 'Salina' ~ "SAL",
                              TRUE ~ "MAR"),
@@ -46,49 +45,190 @@ brazil_coords <- geo_brazil %>%
                           Site == "Marisma low" ~ "Marisma Low",
                           TRUE ~ Site)) %>% 
   select(-c(No, Latitude, Longitude)) |> 
-  add_count(site_id, subplot_id) |> 
+  # add_count(site_id, subplot_id) |>
   arrange(site_id, subplot_id)
 
+missing_coords <- data.frame(site_id = "BER",
+                             latitude = parse_lat("6 45 33.77 S"), 
+                             longitude = parse_lon("110 32 45.54 E")) %>% 
+  add_row(site_id = "TIM1",
+          latitude = parse_lat("6 54 17.47 S"), 
+          longitude = parse_lon("110 30 18.67 E")) %>% 
+  add_row(site_id = "TIM2",
+          latitude = parse_lat("6 54 17.47 S"), 
+          longitude = parse_lon("110 30 18.67 E")) %>% 
+  add_row(site_id = "MANG",
+          latitude = -4.44888, 
+          longitude = -37.78628) %>% 
+  add_row(site_id = "REG",
+          latitude = -4.47705, 
+          longitude = -37.77948) %>% 
+  mutate(position_method = "other low resolution",
+         position_notes = "site-level coordinates") %>% 
+  rename(site_latitude = latitude, site_longitude = longitude)
+  # add_row(site_id = "CIL", # no coordinates in the original data
+  #         latitude = parse_lat(""), 
+  #         longitude = parse_lon("")) %>%
+# TIM and CA_ each have one row w/o coords
+
+## Forest Structure ####
+
+plants <- cifor_veg %>% 
+  rename(study_id = filename,
+         site_id = `Site ID`, 
+         plot_id = Plot, 
+         subplot_id = `Sub-plot`, 
+         latitude = Latitude, 
+         longitude = Longitude, 
+         dbh_cm = `DBH (cm)`,
+         tree_id = `No ID`,
+         species_code = `Species name (scientific)`,
+         subplot_area_ha = `Sub-plot area (ha)`,
+         plot_notes = notes) %>% 
+  mutate(site_id = case_when(grepl("Maruipe", study_id) ~ "MARU", T ~ site_id)) %>% 
+  left_join(brazil_coords) |> 
+  left_join(missing_coords) %>% 
+  mutate(study_id = gsub("_Data_Trees|Trees_dataset_", "", gsub(" |-", "_", study_id)),
+         plot_id = paste0(site_id, "_", plot_id),
+         subplot_id = paste0(plot_id, "_", subplot_id),
+         latitude = case_when(grepl("S|N", latitude) ~ parse_lat(latitude),
+                              is.na(latitude) & !is.na(latitude_brazil) ~ latitude_brazil,
+                              is.na(latitude) & !is.na(site_latitude) ~ site_latitude,
+                              T ~ as.numeric(latitude)),
+         longitude = case_when(grepl("W|E", longitude) ~ parse_lon(longitude), 
+                               is.na(longitude) & !is.na(longitude_brazil) ~ longitude_brazil,
+                               is.na(longitude) & !is.na(site_longitude) ~ site_longitude,
+                               T ~ as.numeric(longitude)),
+         year = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ year(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
+                          grepl("/", `Data collection date (dd/mm/yyyy)`) ~ year(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
+                          T ~ as.numeric(`Data collection date (dd/mm/yyyy)`)), # says there's NA coercion but all the years are there
+         month = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ month(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
+                           grepl("/", `Data collection date (dd/mm/yyyy)`) ~ month(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
+                           T ~ NA),
+         day = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
+                         grepl("/", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
+                         T ~ NA),
+         dead_decay_class = case_when(`Status (live/1/2/3)` %in% c("1", "2", "3") ~ paste0("dc", `Status (live/1/2/3)`), T ~ NA),
+         condition_live_or_dead = case_when(`Status (live/1/2/3)` %in% c("live", "L") ~ "live", 
+                                            `Status (live/1/2/3)` %in% c("1", "2", "3", "D") ~ "dead",
+                                            T ~ NA),
+         dbh_cm = as.numeric(dbh_cm),
+         subplot_area_ha = case_when(subplot_area_ha %in% c("Circular 2m diameter", "Circular 2m diamter") ~ (pi*2^2)/10000, # they mean radius, not diameter
+                                     subplot_area_ha %in% c("Circular 7m diameter", "Circular 7m diamter") ~ (pi*7^2)/10000, 
+                                     `Sub-plot design` == "Circular 7m diameter for trees >5cm DBH and 2m diameter for <5cm DBh" & dbh_cm >= 5 ~ (pi*7^2)/10000,
+                                     `Sub-plot design` == "Circular 7m diameter for trees >5cm DBH and 2m diameter for <5cm DBh" & dbh_cm < 5 ~ (pi*2^2)/10000,
+                                     # SWAMP Data-Trees-Bintuni Bay-West Papua-2018 Bintuni has incorrect plot area
+                                     # they should probably be 10m radius, but there also might be some 2m radius as well
+                                     study_id == "SWAMP Data-Trees-Bintuni Bay-West Papua-2018" & dbh_cm >= 5 ~ (pi*10^2)/10000, # CHECK WITH SIGIT
+                                     study_id == "SWAMP Data-Trees-Bintuni Bay-West Papua-2018" & dbh_cm < 5 ~ (pi*2^2)/10000,
+                                     T ~ round(as.numeric(subplot_area_ha), 5)),
+         subplot_area_ha = case_when(is.na(subplot_area_ha) ~ (pi*7^2)/10000, T ~ subplot_area_ha), # all the Brazil Kauffman data in 2017/2016 was 7m radius
+         species_code = str_to_sentence(gsub("-|+", "", gsub("[[:digit:]]", "", species_code))),
+         species_code = case_when(species_code == "A marina" ~ "Avicennia marina",
+                                  species_code %in% c("Avecennia alba", "A alba") ~ "Avicennia alba",
+                                  species_code == "R apiculata" ~ "Rhizophora apiculata",
+                                  species_code == "C decandra" ~ "Ceriops decandra", 
+                                  # MANY MORE CORRECTIONS NEEDED
+                                  T ~ species_code),
+         stand_age = case_when(grepl("5 years", plot_notes) ~ 5,
+                               grepl("50 year old", plot_notes) ~ 50,
+                               grepl("25 years old", plot_notes) ~ 25,
+                               grepl("10 years old", plot_notes) ~ 10,
+                               plot_notes == "Regenerated forest (15 years old)" ~ 15,
+                               TRUE ~ NA)) |>  
+  select(-c(contains("summed"), contains("source"), contains("AGB"), contains("AGC"), contains("BGB"), contains("Typology"),
+            contains("BGC"), contains("Basal"), contains("_brazil"), site_latitude, site_longitude, 
+            `wood density (g/cm3)`, `volume (cm3)`, `Wood Mass AG (kg)`, `BG root mass (kg)`, `Sub-plot design`,
+            `Species name (local)`, `Data collection date (dd/mm/yyyy)`, `Status (live/1/2/3)`, Site)) |> 
+  select(study_id, site_id, plot_id, subplot_id, year, month, day, latitude, longitude, position_method, position_notes, subplot_area_ha, everything())
+
+# View(curate_veg %>%  filter(is.na(latitude)))
+# curate_veg %>%  distinct(species_code) %>% arrange(species_code)
+
+# curate_veg %>% distinct(study_id, site_id, plot_id, subplot_id, latitude, longitude) %>% 
+#   filter(longitude < -23) %>% 
+#   leaflet() %>% addTiles() %>% addCircleMarkers(radius = 1, label = ~study_id)
+
+coords <- plants %>% distinct(site_id, subplot_id, latitude, longitude, position_method, position_notes)
 
 ## Depthseries ####
 
-
 #create depth min and max columns based on formatting of `Depth Interval`, 3 different formatting types
-cifor_depthseries <- cifor_soil %>%  
-  filter(grepl("-",`Depth interval (cm)`)) %>% 
-  separate(`Depth interval (cm)`, c("depth_min", "depth_max"), sep = "-", remove = FALSE) %>% 
-  mutate(depth_max = str_remove_all(depth_max, "\\*|\\ |\\(|\\)")) %>% 
-  mutate(depth_min = as.numeric(depth_min),
-         depth_max = as.numeric(depth_max),
-         depth_interval_notes = NA)
+depthseries <- cifor_soil %>%  
+  rename(site_id = `Site ID`, 
+         subplot_id = `Sub-plot`, 
+         core_latitude = Latitude, core_longitude = Longitude) %>% 
+  mutate(`Depth interval (cm)` = case_when(is.na(`Depth interval (cm)`) & grepl("-", `Collected sample depth range (cm)`) ~ `Collected sample depth range (cm)`, 
+                                           T ~ `Depth interval (cm)`)) %>% 
+  separate(`Depth interval (cm)`, c("depth_min", "depth_max"), sep = "-", fill = "left", remove = FALSE) %>% 
+  mutate(study_id = gsub("Data_Soil_carbon_", "", gsub(" |-", "_", filename)),
+         # plot_id = paste(site_id, `Sub-plot`, sep = "_"),
+         # site_id = case_when(Plot == "Marisma High" ~ "MAR_H",
+         #                     Plot == "Marisma Low" ~ "MAR_L", 
+         #                     T ~ site_id),
+         core_id = case_when(site_id == "Bintuni" ~ paste(site_id, subplot_id, sep = "_"), 
+                             !is.na(subplot_id) ~ paste(site_id, Plot, subplot_id, sep = "_"),
+                             is.na(subplot_id) ~ paste(site_id, Plot, sep = "_")),
+         method_id = "CIFOR",
+         depth_max = trimws(str_remove_all(depth_max, "\\*")),
+         fraction_carbon = round(as.numeric(`Carbon content (%)`)/100, 5),
+         # fraction_nitrogen = as.numeric(`Nitrogen content (%)`)/100
+         dry_bulk_density = round(as.numeric(`Bulk density (g/cm3)`), 5),
+         depth_min = case_when(is.na(depth_min) & `Collected sample depth range (cm)` == "270" ~ "100",
+                               is.na(depth_min) & `Collected sample depth range (cm)` == "170" ~ "100",
+                               is.na(depth_min) & `Collected sample depth range (cm)` == "125" ~ "100",
+                               is.na(depth_min) & `Depth interval (cm)` == ">100" ~ "100",
+                               is.na(depth_min) & !is.na(depth_max) ~ "100",
+                               T ~ depth_min),
+         depth_max = case_when(is.na(depth_max) & `Collected sample depth range (cm)` == "270" ~ "270",
+                               is.na(depth_max) & `Collected sample depth range (cm)` == "170" ~ "170",
+                               is.na(depth_max) & `Collected sample depth range (cm)` == "125" ~ "125",
+                               depth_max == ">100" & !is.na(`Collected sample depth/depth range (cm)`) ~ `Collected sample depth/depth range (cm)`,
+                               depth_max == ">100" & !is.na(`Soil organic matter depth (cm)`) ~ `Soil organic matter depth (cm)`,
+                               depth_max == "1233" ~ "123", # could be 233, but better to be conservative
+                               T ~ depth_max)) %>% 
+  drop_na(depth_min) %>% 
+  filter(!(depth_max == ">100" & is.na(fraction_carbon) & is.na(dry_bulk_density))) %>% 
+  mutate(depth_interval_notes = ifelse(depth_max == ">100", "interval depth max is an estimate because author provided depth max as >100", NA),
+         depth_max = case_when(depth_max == ">100" ~ "150", T ~ depth_max)) %>% 
+  select(study_id, site_id, core_id, method_id, everything()) %>% 
+  select(-c(contains("Mg C /ha"), contains("_Typology"), ...22, contains(" density"), contains("content"),
+            `Carbon stocks (Mg/ha)`, `Soil N (Mg/ha)`, `C/N ratio`, contains("weight"), `Depth interval (cm)`, 
+            `Auger volume (cm3)`, contains("Collected"), `Soil organic matter depth (cm)`, `Bag. No`, filename))
+# need dates, coords, and core_id
 
-cifor_depthseries3 <- cifor_soil %>% 
-  filter(!is.na(`Collected sample depth range (cm)`)) %>% 
-  separate(`Collected sample depth range (cm)`, c("depth_min", "depth_max"), sep = "-", remove = FALSE) %>% 
-  mutate(depth_interval_notes = ifelse(is.na(depth_min), "Reported depth interval categorized as depth_max", NA),
-         depth_min = case_when(depth_min == "270" ~100, 
-                               depth_min == "125" ~ 100,
-                               depth_min == "170" ~ 100,
-                               TRUE ~ as.numeric(depth_min)),
-         depth_max = case_when(`Collected sample depth range (cm)` == "270" ~ 270, 
-                               `Collected sample depth range (cm)` == "125" ~ 125,
-                               `Collected sample depth range (cm)` == "170" ~ 170,
-                               TRUE ~ as.numeric(depth_max))) %>% 
-  drop_na(depth_min) #remove 1 row of "woody debris" data, no core or depth interval
+# View(depthseries %>% filter(is.na(`Sub-plot`)))
+
+cores <- depthseries %>% distinct(study_id, site_id, core_id, Plot, subplot_id, core_latitude, core_longitude) %>% 
+  left_join(coords) # need to sort out marisma
+
+# cifor_depthseries3 <- cifor_soil %>% 
+#   filter(!is.na(`Collected sample depth range (cm)`)) %>% 
+#   separate(`Collected sample depth range (cm)`, c("depth_min", "depth_max"), sep = "-", remove = FALSE) %>% 
+#   mutate(depth_interval_notes = ifelse(is.na(depth_min), "Reported depth interval categorized as depth_max", NA),
+#          depth_min = case_when(depth_min == "270" ~ 100, 
+#                                depth_min == "125" ~ 100,
+#                                depth_min == "170" ~ 100,
+#                                TRUE ~ as.numeric(depth_min)),
+#          depth_max = case_when(`Collected sample depth range (cm)` == "270" ~ 270, 
+#                                `Collected sample depth range (cm)` == "125" ~ 125,
+#                                `Collected sample depth range (cm)` == "170" ~ 170,
+#                                TRUE ~ as.numeric(depth_max))) %>% 
+#   drop_na(depth_min) #remove 1 row of "woody debris" data, no core or depth interval
 
 
-cifor_depthseries2 <- cifor_soil %>% 
-  filter(!grepl("-",`Depth interval (cm)`)) %>% filter(is.na(`Collected sample depth range (cm)`)) %>% 
-  mutate(`Depth interval (cm)` = str_remove_all(`Depth interval (cm)`, ">"),
-         depth_interval_notes = "Recorded depth interval categorized as depth_max", 
-         depth_max = as.numeric(`Depth interval (cm)`),
-         depth_min = case_when(depth_max == 100 ~ 50,
-                               depth_max == 300 ~ 100,
-                               depth_max == 270 ~ 100,
-                               TRUE ~ depth_max - 50))
+# cifor_depthseries2 <- cifor_soil %>% 
+#   filter(!grepl("-",`Depth interval (cm)`)) %>% filter(is.na(`Collected sample depth range (cm)`)) %>% 
+#   mutate(`Depth interval (cm)` = str_remove_all(`Depth interval (cm)`, ">"),
+#          depth_interval_notes = "Recorded depth interval categorized as depth_max", 
+#          depth_max = as.numeric(`Depth interval (cm)`),
+#          depth_min = case_when(depth_max == 100 ~ 50,
+#                                depth_max == 300 ~ 100,
+#                                depth_max == 270 ~ 100,
+#                                TRUE ~ depth_max - 50))
 
 #join
-depthseries_join <- rbind(cifor_depthseries, cifor_depthseries2, cifor_depthseries3) 
+# depthseries_join <- rbind(cifor_depthseries, cifor_depthseries2, cifor_depthseries3) 
 
 #create core id and standardize variable names
 depthseries_core_id <- depthseries_join %>% 
@@ -163,17 +303,6 @@ latlong.full <- left_join(latlong.soil, latlong.biomass, by = c("Site ID", "Plot
                        site_id = `Site ID`) %>% 
                 select(-Latitude.x, -Latitude.y, -Longitude.x, -Longitude.y) %>% distinct()
 
-
-
-                  #formatting function
-                  #formatCores <- function(soil){
-                   # soil %>% mutate(core_id = paste(`Site ID`, Plot, `Sub-plot`, sep = "_")) %>% #pull year from study id? 
-                      #          rename(latitude = Latitude, 
-                      #                 longitude = Longitude,
-                       #                site_id = `Site ID`) %>% 
-                       #         select(-Plot, -`Sub-plot`) %>% distinct()
-                  #}
-
 cifor_cores <- latlong.full %>% 
   mutate(latitude = case_when(site_id == "DEM" ~ "-6.75938056",
                               site_id == "TIM" ~ "-6.90485278",
@@ -186,7 +315,6 @@ cifor_cores <- latlong.full %>%
                                site_id == "FURO" ~ "W046 38.316",
                                TRUE ~ longitude)) %>% 
       select(filename, site_id,latitude, longitude, Plot, `Sub-plot`, core_id) %>% distinct()
-
 
 
 #Convert and standardize all coords to lat long
@@ -297,187 +425,189 @@ cores <- cores %>%
 cores <- reorderColumns("cores", cores) 
 
 
-## 5. Biomass #####
-#curate plot_summary, plant_plot_detail, and plant table - structure based on current draft biomass structure 7/24
+## Write Brazil Data for Workshop ####
 
-#extract dates, multiple formats
-curate_veg <- cifor_veg %>% 
-  rename(study_id = filename,
-         site_id = `Site ID`, 
-         plot_id = Plot, 
-         subplot_id = `Sub-plot`, 
-         latitude = Latitude, 
-         longitude = Longitude, 
-         dbh_cm = `DBH (cm)`,
-         tree_id = `No ID`,
-         species_code = `Species name (scientific)`,
-         subplot_area_ha = `Sub-plot area (ha)`,
-         plot_notes = notes) %>% 
-  left_join(brazil_coords |> filter(site_id != "MAR")) |> 
-  mutate(year = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ year(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
-                          grepl("/", `Data collection date (dd/mm/yyyy)`) ~ year(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
-                          T ~ as.numeric(`Data collection date (dd/mm/yyyy)`)), # says there's NA coercion but all the years are there
-         month = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ month(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
-                           grepl("/", `Data collection date (dd/mm/yyyy)`) ~ month(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
-                           T ~ NA),
-         day = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
-                         grepl("/", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
-                         T ~ NA),
-         dead_decay_class = case_when(`Status (live/1/2/3)` %in% c("1", "2", "3") ~ paste0("dc", `Status (live/1/2/3)`), T ~ NA),
-         condition_live_or_dead = case_when(`Status (live/1/2/3)` %in% c("live", "L") ~ "live", 
-                                            `Status (live/1/2/3)` %in% c("1", "2", "3", "D") ~ "dead",
-                                            T ~ NA),
-         
-         
-         latitude = case_when(is.na(latitude) ~ latitude_brazil, T ~ latitude), 
-         longitude = case_when(is.na(longitude) ~ latitude_longitude, T ~ longitude), 
-         subplot_area_ha = case_when(subplot_area_ha == "Circular 2m diamter" ~ (pi*2^2)/10000, # they mean radius, not diameter
-                                     subplot_area_ha == "Circular 2m diamter" ~ (pi*7^2)/10000, 
-                                     T ~ round(as.numeric(subplot_area_ha), 5)),
-         species_code = str_to_sentence(gsub("-|+C", "", gsub("[[:digit:]]", "", species_code))),
-         species_code = case_when(grepl("Acanthus ilicifolius", species_code) ~ "Acanthus ilicifolius",
-                                  # grepl("Avicennia alba", species_code) ~ "Avicennia alba",
-                                  # grepl("Bruguiera cylindrica", species_code) ~ "Bruguiera cylindrica",
-                                  # grepl("Ceriops decandra", species_code) ~ "Ceriops decandra",
-                                  T ~ species_code)) |>  
-  select(-c(contains("summed"), contains("source"), contains("AGB"), contains("AGC"), contains("BGB"), contains("Typology"),
-            contains("BGC"), contains("Basal"), `wood density (g/cm3)`, `volume (cm3)`, `Wood Mass AG (kg)`, `BG root mass (kg)`, 
-            `Species name (local)`, `Data collection date (dd/mm/yyyy)`, `Status (live/1/2/3)`, Site)) |> 
-  select(study_id, site_id, plot_id, subplot_id, year, month, day, latitude, longitude, subplot_area_ha, everything())
+brazil_cifor <- plants %>% filter(longitude < -23)
+write_csv(brazil_cifor, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_forest_structure.csv")
 
-  
+# these study ID's wont match now..
+dois <- data.frame(study_id = "SWAMP_Data_Trees_Acarau_Boca_Brazil_2016",
+                   doi = "10.17528/CIFOR/DATA.00140") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Barreto_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00132") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Maruipe_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00125") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Caetano_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00130") %>%
+  add_row(study_id = "SWAMP_Data_Trees_Furo_do_Chato_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00128") %>%
+  add_row(study_id = "SWAMP_Data_Trees_Furo_Grande_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00127") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Manginho_Brazil_2016",
+          doi = "10.17528/CIFOR/DATA.00139") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Mangue_Sul_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00126") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Manguezal_Cauassu_Brazil_2016",
+          doi = "10.17528/CIFOR/DATA.00134") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Boca_Grande_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00131") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Rego_Oscuro_Brazil_2016",
+          doi = "10.17528/CIFOR/DATA.00135") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Salinas_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00124") %>% 
+  add_row(study_id = "SWAMP_Data_Trees_Caet__Mangrove_Brazil_2017",
+          doi = "10.17528/CIFOR/DATA.00129") %>% 
+  mutate(doi = tolower(doi))
+
+data_bib_list <- lapply(dois$doi, function(x) as.data.frame(GetBibEntryWithDOI(x))) 
+
+article_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>% 
+  mutate(bibliography_id = "Kauffman_et_al_2018_article",
+         month = "Sep")
+
+brazil_bibs <- do.call(rbind, data_bib_list) %>% 
+  full_join(dois) %>% 
+  mutate(bibliography_id = paste0(study_id, "_data")) %>% 
+  bind_rows(article_bib) %>% 
+  select(bibliography_id, study_id, everything()) %>% 
+  remove_rownames()
+
+write_csv(brazil_bibs, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_associated_sources.csv")
+
+###########
+
 #pull site locations not included in cifor_veg 
-site_locations <- latlong.full %>% 
-  rename(plot_id = Plot) %>% 
-  mutate(sub_plot_id = paste0(plot_id, "_", `Sub-plot`),
-         latitude = as.numeric(latitude),
-         longitude = as.numeric(longitude)) %>% 
-  select(site_id, plot_id, sub_plot_id, latitude, longitude) %>% 
-  filter(!is.na(longitude)) %>% 
-  filter(!is.na(latitude))
+# site_locations <- latlong.full %>% 
+#   rename(plot_id = Plot) %>% 
+#   mutate(sub_plot_id = paste0(plot_id, "_", `Sub-plot`),
+#          latitude = as.numeric(latitude),
+#          longitude = as.numeric(longitude)) %>% 
+#   select(site_id, plot_id, sub_plot_id, latitude, longitude) %>% 
+#   filter(!is.na(longitude)) %>% 
+#   filter(!is.na(latitude))
 
 
 #curate plot summary table 
-plot_summary <- curate_veg %>%  
-            mutate(position_method = "other low resolution",
-                   position_notes = "plot level position",
-                   harvest_or_allometry = "allometry",
-                   plot_id = paste0(site_id, "_", Plot),
-                   plot_shape = "circular",
-                   plot_radius = 3.5,
-                   plant_plot_detail_present = "yes",
-                   coordinate_obscured_flag = "no obscuring",
-                   field_or_manipulation_code = "field",
-                   habitat = "mangrove",
-                   basal_area_unit = ifelse(!is.na(`Basal area (m2/ha) summed per plot`), "m2/ha", NA),
-                   stand_age = case_when(grepl("5 years", notes) ~ 5,
-                                         grepl("50 year old", notes) ~ 50,
-                                         grepl("25 years old", notes) ~ 25,
-                                         grepl("10 years old", notes) ~ 10,
-                                         notes == "Regenerated forest (15 years old)" ~ 15,
-                                         TRUE ~ NA)) %>% 
-             #'soil_core_present' --> if matching study id in 'cores'
-            rename(aboveground_biomass = `AGB summed per plot (Mg/ha)`,
-                   belowground_biomass = `BGB summed per plot (Mg/ha)`,
-                   aboveground_carbon = `AGC summed per plot (MgC/ha)`,
-                   belowground_carbon = `BGC summed per plot (MgC/ha)`,
-                   basal_area = `Basal area (m2/ha) summed per plot`) %>% 
-  select(study_id, site_id, plot_id, plot_shape, plot_radius, coordinate_obscured_flag, year, 
-         month, day, stand_age, field_or_manipulation_code, habitat, plant_plot_detail_present, aboveground_biomass,
-         belowground_biomass, aboveground_carbon, belowground_carbon, basal_area, basal_area_unit,
-         plant_plot_detail_present) %>% distinct() 
+#' plot_summary <- curate_veg %>%  
+#'             mutate(position_method = "other low resolution",
+#'                    position_notes = "plot level position",
+#'                    harvest_or_allometry = "allometry",
+#'                    plot_id = paste0(site_id, "_", Plot),
+#'                    plot_shape = "circular",
+#'                    plot_radius = 3.5,
+#'                    plant_plot_detail_present = "yes",
+#'                    coordinate_obscured_flag = "no obscuring",
+#'                    field_or_manipulation_code = "field",
+#'                    habitat = "mangrove",
+#'                    basal_area_unit = ifelse(!is.na(`Basal area (m2/ha) summed per plot`), "m2/ha", NA),
+#'                    stand_age = case_when(grepl("5 years", notes) ~ 5,
+#'                                          grepl("50 year old", notes) ~ 50,
+#'                                          grepl("25 years old", notes) ~ 25,
+#'                                          grepl("10 years old", notes) ~ 10,
+#'                                          notes == "Regenerated forest (15 years old)" ~ 15,
+#'                                          TRUE ~ NA)) %>% 
+#'              #'soil_core_present' --> if matching study id in 'cores'
+#'             rename(aboveground_biomass = `AGB summed per plot (Mg/ha)`,
+#'                    belowground_biomass = `BGB summed per plot (Mg/ha)`,
+#'                    aboveground_carbon = `AGC summed per plot (MgC/ha)`,
+#'                    belowground_carbon = `BGC summed per plot (MgC/ha)`,
+#'                    basal_area = `Basal area (m2/ha) summed per plot`) %>% 
+#'   select(study_id, site_id, plot_id, plot_shape, plot_radius, coordinate_obscured_flag, year, 
+#'          month, day, stand_age, field_or_manipulation_code, habitat, plant_plot_detail_present, aboveground_biomass,
+#'          belowground_biomass, aboveground_carbon, belowground_carbon, basal_area, basal_area_unit,
+#'          plant_plot_detail_present) %>% distinct() 
 
 #curate plant plot detail 
-plant_plot_detail <- curate_veg %>%
-  rename(species = `Species name (scientific)`,
-         sub_plot_area = `Sub-plot area (ha)`,
-         longitude = Longitude,
-         latitude = Latitude) %>% 
-  separate(species, into = c("genus", "species"), sep = " ") %>% #species not categorized per sub-plot, included in `plant`
-  mutate(plot_id = paste0(site_id, "_", Plot),
-         plot_shape = "circular",
-         plot_radius = 3.5,
-         area_unit = "m",
-         alive_or_dead = ifelse(`Status (live/1/2/3)` == "live", "live", "dead"),
-         harvest_or_allometry = "allometry",
-         sub_plot_id = paste0(plot_id, "_", `Sub-plot`),
-         allometric_eq_present = "yes",
-         plant_measurements_present = "yes") %>% 
-  select(study_id, site_id, plot_id, sub_plot_id, sub_plot_area, area_unit, longitude, latitude,
-         year, month, day, genus, species, harvest_or_allometry, alive_or_dead, allometric_eq_present, plant_measurements_present) %>% distinct() 
+# plant_plot_detail <- curate_veg %>%
+#   rename(species = `Species name (scientific)`,
+#          sub_plot_area = `Sub-plot area (ha)`,
+#          longitude = Longitude,
+#          latitude = Latitude) %>% 
+#   separate(species, into = c("genus", "species"), sep = " ") %>% #species not categorized per sub-plot, included in `plant`
+#   mutate(plot_id = paste0(site_id, "_", Plot),
+#          plot_shape = "circular",
+#          plot_radius = 3.5,
+#          area_unit = "m",
+#          alive_or_dead = ifelse(`Status (live/1/2/3)` == "live", "live", "dead"),
+#          harvest_or_allometry = "allometry",
+#          sub_plot_id = paste0(plot_id, "_", `Sub-plot`),
+#          allometric_eq_present = "yes",
+#          plant_measurements_present = "yes") %>% 
+#   select(study_id, site_id, plot_id, sub_plot_id, sub_plot_area, area_unit, longitude, latitude,
+#          year, month, day, genus, species, harvest_or_allometry, alive_or_dead, allometric_eq_present, plant_measurements_present) %>% distinct() 
 
 
 #curate plant 
-plant_curate <- curate_veg %>%
-  janitor::remove_empty(which = "cols") %>% 
-  rename(latitude = Latitude,
-         longitude = Longitude,
-         diameter = `DBH (cm)`,
-         sub_plot_area = `Sub-plot area (ha)`,
-         decay_class = `Status (live/1/2/3)`,
-         wood_mass = `Wood Mass AG (kg)`,
-         wood_density = `wood density (g/cm3)`,
-         wood_density_source = `source for density`,
-         allometric_eq_id = `source for allometry`,
-         aboveground_biomass = `Total AGB (kg)`, 
-         root_mass = `BG root mass (kg)`) %>% 
-  separate(`Species name (scientific)`, into = c("genus", "species"), sep = " ") %>% 
-  mutate(plot_id = paste0(site_id, "_", Plot),
-         sub_plot_id = paste0(plot_id, "_", `Sub-plot`),
-         basal_area = ifelse(!is.na(`Basal area per ha (m2)`), `Basal area per ha (m2)`, `Basal area per ha`),
-         basal_area_unit = ifelse(!is.na(basal_area), "m2", NA),
-         decay_class = case_when(decay_class == "live" ~ NA,
-                                 decay_class == "L" ~ NA,
-                                 TRUE ~ decay_class),
-         diameter_method = "dbh",
-         diameter_unit = "cm",
-         wood_density_unit = "g/cm3",
-         alive_or_dead = ifelse(is.na(decay_class), "live", "dead")) %>%
-  group_by(site_id, plot_id, sub_plot_id) %>% 
-  mutate(plant_rep = 1:n()) %>% 
-  ungroup() %>% 
-  mutate(plant_id = paste0(sub_plot_id, "_", plant_rep),
-         n_plants = 1) %>% # each measurement represents 1 plant 
-  select(-`Data collection date (dd/mm/yyyy)`, -`No ID`, -`Sub-plot`, -`AGB summed per plot (Mg/ha)`,
-         -`BGB summed per plot (Mg/ha)`, -`AGC summed per plot (MgC/ha)`, -`BGC summed per plot (MgC/ha)`, -plant_rep,
-         -`Basal area (m2/ha) summed per plot`, -notes, -`Sub-plot design`, -Macroscale_Typology, -Hydroperiod_Typology)
+# plant_curate <- curate_veg %>%
+#   janitor::remove_empty(which = "cols") %>% 
+#   rename(latitude = Latitude,
+#          longitude = Longitude,
+#          diameter = `DBH (cm)`,
+#          sub_plot_area = `Sub-plot area (ha)`,
+#          decay_class = `Status (live/1/2/3)`,
+#          wood_mass = `Wood Mass AG (kg)`,
+#          wood_density = `wood density (g/cm3)`,
+#          wood_density_source = `source for density`,
+#          allometric_eq_id = `source for allometry`,
+#          aboveground_biomass = `Total AGB (kg)`, 
+#          root_mass = `BG root mass (kg)`) %>% 
+#   separate(`Species name (scientific)`, into = c("genus", "species"), sep = " ") %>% 
+#   mutate(plot_id = paste0(site_id, "_", Plot),
+#          sub_plot_id = paste0(plot_id, "_", `Sub-plot`),
+#          basal_area = ifelse(!is.na(`Basal area per ha (m2)`), `Basal area per ha (m2)`, `Basal area per ha`),
+#          basal_area_unit = ifelse(!is.na(basal_area), "m2", NA),
+#          decay_class = case_when(decay_class == "live" ~ NA,
+#                                  decay_class == "L" ~ NA,
+#                                  TRUE ~ decay_class),
+#          diameter_method = "dbh",
+#          diameter_unit = "cm",
+#          wood_density_unit = "g/cm3",
+#          alive_or_dead = ifelse(is.na(decay_class), "live", "dead")) %>%
+#   group_by(site_id, plot_id, sub_plot_id) %>% 
+#   mutate(plant_rep = 1:n()) %>% 
+#   ungroup() %>% 
+#   mutate(plant_id = paste0(sub_plot_id, "_", plant_rep),
+#          n_plants = 1) %>% # each measurement represents 1 plant 
+#   select(-`Data collection date (dd/mm/yyyy)`, -`No ID`, -`Sub-plot`, -`AGB summed per plot (Mg/ha)`,
+#          -`BGB summed per plot (Mg/ha)`, -`AGC summed per plot (MgC/ha)`, -`BGC summed per plot (MgC/ha)`, -plant_rep,
+#          -`Basal area (m2/ha) summed per plot`, -notes, -`Sub-plot design`, -Macroscale_Typology, -Hydroperiod_Typology)
 
 #spot fix species name --> correcting spelling and fill in genus names 
-plant <- plant_curate %>% 
-  mutate(allometric_eq_present = ifelse(!is.na(allometric_eq_id), "yes", "no"),
-         genus = case_when(grepl("marina", species) ~ "Avicennia",
-                           grepl("agolocha", species) & genus == "A" ~ "Aquilaria",
-                           grepl("agolocha", species) & genus == "E" ~ "Excoecaria",
-                           grepl("alba", species) ~ "Avicennia",
-                           grepl("apiculata", species) ~ "Rhizophora", 
-                           grepl("conniculatum", species) ~ "Aegiceras", #spell check 
-                           grepl("agalorcha", species) ~ "Aquilaria",
-                           grepl("trifoliata", species) |grepl("trifuliata", species) ~ "Derris",
-                           grepl("spinosa", species) ~ "Delbergia",
-                           grepl("decandra", species) ~ "Ceriops",
-                           grepl("Achanhus", genus) ~ "Acanthus",
-                           grepl("Hibicus", genus) ~ "Hibiscus",
-                           grepl("agalocha", species) ~ "Excoecaria",
-                           grepl("A", genus) & grepl("cormiculatum", species) ~ "Aegiceras",
-                           genus == "Unidentified"| genus == "Unrecorded" ~ NA,
-                           TRUE ~ genus),
-         species = case_when(grepl("officinalis", species) ~ "officinalis",
-                             grepl("ilicifolius", species) ~ "ilicifolius",
-                             grepl("decandra", species) ~ "decandra",
-                             grepl("alba", species) ~ "alba",
-                             grepl("cormiculatum", species) ~ "corniculatum",
-                             grepl("trifuliata", species) ~ "trifoliata",
-                             TRUE ~ species)) %>% 
-  select(study_id, site_id, plot_id, sub_plot_id, plant_id, year, month, day, genus, species, alive_or_dead, n_plants,
-         diameter, diameter_method, diameter_unit, basal_area, basal_area_unit, wood_density, wood_density_unit,
-         wood_density_source, wood_mass, allometric_eq_id, allometric_eq_present)
+# plant <- plant_curate %>% 
+#   mutate(allometric_eq_present = ifelse(!is.na(allometric_eq_id), "yes", "no"),
+#          genus = case_when(grepl("marina", species) ~ "Avicennia",
+#                            grepl("agolocha", species) & genus == "A" ~ "Aquilaria",
+#                            grepl("agolocha", species) & genus == "E" ~ "Excoecaria",
+#                            grepl("alba", species) ~ "Avicennia",
+#                            grepl("apiculata", species) ~ "Rhizophora", 
+#                            grepl("conniculatum", species) ~ "Aegiceras", #spell check 
+#                            grepl("agalorcha", species) ~ "Aquilaria",
+#                            grepl("trifoliata", species) |grepl("trifuliata", species) ~ "Derris",
+#                            grepl("spinosa", species) ~ "Delbergia",
+#                            grepl("decandra", species) ~ "Ceriops",
+#                            grepl("Achanhus", genus) ~ "Acanthus",
+#                            grepl("Hibicus", genus) ~ "Hibiscus",
+#                            grepl("agalocha", species) ~ "Excoecaria",
+#                            grepl("A", genus) & grepl("cormiculatum", species) ~ "Aegiceras",
+#                            genus == "Unidentified"| genus == "Unrecorded" ~ NA,
+#                            TRUE ~ genus),
+#          species = case_when(grepl("officinalis", species) ~ "officinalis",
+#                              grepl("ilicifolius", species) ~ "ilicifolius",
+#                              grepl("decandra", species) ~ "decandra",
+#                              grepl("alba", species) ~ "alba",
+#                              grepl("cormiculatum", species) ~ "corniculatum",
+#                              grepl("trifuliata", species) ~ "trifoliata",
+#                              TRUE ~ species)) %>% 
+#   select(study_id, site_id, plot_id, sub_plot_id, plant_id, year, month, day, genus, species, alive_or_dead, n_plants,
+#          diameter, diameter_method, diameter_unit, basal_area, basal_area_unit, wood_density, wood_density_unit,
+#          wood_density_source, wood_mass, allometric_eq_id, allometric_eq_present)
 
 #list(unique(plant$genus))
 
 ## allometric_eq table 
-allometric_eq <- plant %>% 
-  select(study_id, allometric_eq_id, genus, species, alive_or_dead) %>% distinct() %>% 
-  filter(!is.na(allometric_eq_id))
+# allometric_eq <- plant %>% 
+#   select(study_id, allometric_eq_id, genus, species, alive_or_dead) %>% distinct() %>% 
+#   filter(!is.na(allometric_eq_id))
 
 
 #Allometric equations cited- 
@@ -508,7 +638,7 @@ methods <- cores %>% select(study_id) %>% distinct() %>%
              dry_bulk_density_flag = "to constant mass",
              carbon_measured_or_modeled = "measured",
              fraction_carbon_method = "EA",
-             fraction_carbon_type = "total carbon", 
+             fraction_carbon_type = "total carbon", # DOUBLE CHECK
              carbonates_removed = "FALSE",
              carbonate_removal_method = "none specified") 
 

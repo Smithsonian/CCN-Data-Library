@@ -19,6 +19,7 @@ source("scripts/1_data_formatting/qa_functions.R") # For QAQC
 coredat <- read_xlsx("data/primary_studies/Krause_et_al_2025/original/Seagrass_C_stocks_database.xlsx", 
                      sheet = "Core data", guess_max = 19595)
 
+# source: https://doi.org/10.6084/m9.figshare.27198915
 stocks_data <- read_xlsx("data/primary_studies/Krause_et_al_2025/original/Seagrass_C_stocks_database.xlsx",
                          sheet = "Carbon stocks", guess_max = 19595) %>% 
   rename(`Core ID` = `Additional identification`, `Site name` = `Study site`)
@@ -139,7 +140,7 @@ cores <- novel_coredat %>%
 # new_krause_final <- new_krause %>% 
 #   select(study_id, site_id, core_id, latitude, longitude, depth_min, depth_max, dry_bulk_density, fraction_organic_matter, fraction_carbon) 
 
-# write_csv(new_krause_final, "temp/tamalavage/Krauss_CCN_format.csv")
+# write_csv(new_krause_final, "temp/tamalavage/Krause_CCN_format.csv")
 
 # Map the cores with the CCN ones
 leaflet() %>%
