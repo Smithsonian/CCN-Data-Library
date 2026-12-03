@@ -38,25 +38,32 @@ methods <- raw_methods %>%
 ## ...Plots ####
 plots <- raw_plots %>% 
   mutate(plot_id = paste(site_id, plot_id, sep = "_"),
-         plot_shape = "circular", 
+         impact_class = recode(land_use_class, 
+                               "no disturbance" = "natural", 
+                               # generalize
+                               "firewood extraction" = "wood harvesting",
+                               "bark extraction" = "wood harvesting"),
          habitat = "mangrove") %>% 
-  rename(
-    # plant_plot_carbon = total_C_trees,
-         # sapling_carbon = total_C_saplings,
-         aboveground_plant_carbon = AGC_total,
-         belowground_plant_carbon = root_carbon) %>% 
   select(-c(AGC_saplings, BGC_saplings, total_C_saplings, AGC_trees, BGC_trees, total_C_trees,
-            soil_carbon_50cm, BGC_50cm:TEC_300cm))
+            land_use_class,  AGC_total, plot_basal_density, contains("_carbon"), BGC_50cm:TEC_300cm))
 
 ## ... Vegetation ####
 
 plants <- raw_plants %>% 
   mutate(plot_id = paste(site_id, plot_id, sep = "_")) %>% 
-  rename(plant_belowground_mass = plant_BGB_kg,
-         plant_aboveground_mass = plant_AGB_kg) %>% 
-  select(-c(family, plant_AGB_MgHa:plant_total_carbon)) 
+  rename(dbh_cm = diameter,
+         species_code = species,
+         tree_height_m = height, 
+         condition_live_or_dead = alive_or_dead,
+         dead_decay_class = decay_class) %>% 
+  left_join(plots) %>%
+  mutate(plot_area_ha = plotAreaHa(plot_radius),
+         dead_decay_class = ifelse(!is.na(dead_decay_class), paste0("dc", dead_decay_class), NA),
+         condition_live_or_dead = recode(condition_live_or_dead, "alive" = "live")) %>% 
+  select(-c(family, plant_BGB_kg, plant_AGB_kg, wood_density, contains("carbon"), plot_radius,
+            contains("basal"), plant_AGB_MgHa:plant_total_carbon)) 
   
-equation_input <- raw_plants %>% distinct(species, wood_density, carbon_conversion_factor)
+# equation_input <- raw_plants %>% distinct(species, wood_density, carbon_conversion_factor)
 
 ## ... Core Depthseries ####
 
@@ -76,8 +83,7 @@ cores <- plots %>%
   select(study_id, site_id, plot_id, core_id, latitude, longitude, position_method, position_notes, year) %>% 
   mutate(habitat = "mangrove",
          vegetation_class = "forested",
-         vegetation_method = "measurement") %>% 
-  select(-plot_id)
+         vegetation_method = "measurement") 
 
 #get site level latitude and longitude
 # latlong <- raw_plots %>% 
@@ -105,26 +111,17 @@ cores <- plots %>%
 #   select(site_id, plot_id, core_id)
 
 impacts <- plots %>% 
-  select(study_id, site_id, plot_id, land_use_class) %>% 
+  select(study_id, site_id, plot_id, impact_class) %>% 
   # right_join(core.list, by = c("site_id", "plot_id")) %>% 
-  mutate(core_id = plot_id,
-         impact_class = recode(land_use_class, 
-                               "no disturbance" = "natural",
-                               # generalize harvesting impact
-                               "firewood extraction" = "wood harvesting",
-                               "bark extraction" = "wood harvesting")) %>% 
-  select(-land_use_class, -plot_id)
+  mutate(core_id = plot_id) %>% 
+  select(-plot_id)
 
-# impacts <- reorderColumns("impacts", impacts)
-  
-          ## need to recategorize the rest of listed impact classes 
 
 ## Species ####
 
 species <- plants %>% 
-  distinct(study_id, site_id, plot_id, species) %>% 
-  rename(core_id = plot_id,
-         species_code = species) %>% 
+  distinct(study_id, site_id, plot_id, species_code) %>% 
+  rename(core_id = plot_id) %>% 
   mutate(code_type = "Genus species")
 
 ## 2. QAQC ####
