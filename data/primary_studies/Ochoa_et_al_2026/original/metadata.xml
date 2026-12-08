@@ -1,0 +1,1222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="b0c56539-b0e1-4f7f-848f-0288109eaff3" system="uuid" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <dataset>
+    <title>Dataset: Mangrove wetland productivity and carbon stocks in an arid zone of the Gulf of California</title>
+    <creator>
+      <individualName>
+        <givenName>Jonathan</givenName>
+        <surName>Ochoa-Gómez</surName>
+      </individualName>
+      <electronicMailAddress>jochoa84@gmail.com</electronicMailAddress>
+    </creator>
+    <associatedParty>
+      <individualName>
+        <givenName>Jonathan</givenName>
+        <surName>Ochoa-Gómez</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Joanna</givenName>
+        <surName>Acosta-Velázquez</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Salvador E.</givenName>
+        <surName>Lluch-Cota</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Víctor H.</givenName>
+        <surName>Rivera-Monroy</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Daniel B.</givenName>
+        <surName>Lluch-Cota</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Enrique</givenName>
+        <surName>Troyo-Diéguez</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Walter</givenName>
+        <surName>Oechel</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Elisa</givenName>
+        <surName>Serviere-Zaragoza</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Rosela</givenName>
+        <surName>Pérez-Ceballos</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Enrico</givenName>
+        <surName>Yépez-González</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Paulina</givenName>
+        <surName>Martinetto</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <pubDate>2026</pubDate>
+    <abstract>
+Biometric data and soil samples were collected at different depths for physicochemical analysis during 2019–2020 in the Northwest region of Mexico. The objective was to structurally and functionally evaluate carbon stocks along a latitudinal gradient in the mangroves of Northwest Mexico and the Gulf of California.
+</abstract>
+    <keywordSet>
+      <keyword>mangrove</keyword>
+      <keyword>forest structure</keyword>
+      <keyword>blue carbon</keyword>
+      <keyword>Mexico</keyword>
+    </keywordSet>
+    <intellectualRights>This dataset is listed under a Creative Commons BY 4.0 and can be used with attribution. https://creativecommons.org/licenses/by/4.0/</intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Altata</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-107.999732669296</westBoundingCoordinate>
+          <eastBoundingCoordinate>-107.922182369273</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.6558211154168</northBoundingCoordinate>
+          <southBoundingCoordinate>24.6084229179602</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bahía Kino</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-111.927445776999</westBoundingCoordinate>
+          <eastBoundingCoordinate>-111.919044497967</eastBoundingCoordinate>
+          <northBoundingCoordinate>28.8129851660362</northBoundingCoordinate>
+          <southBoundingCoordinate>28.8008374579999</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Balandra</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.3229089269</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.315483711238</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.3230158062981</northBoundingCoordinate>
+          <southBoundingCoordinate>24.3128552441834</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Campo René</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-113.486542180107</westBoundingCoordinate>
+          <eastBoundingCoordinate>-113.467162001685</eastBoundingCoordinate>
+          <northBoundingCoordinate>26.812707990613</northBoundingCoordinate>
+          <southBoundingCoordinate>26.8091908596644</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Cocos</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-111.901809642704</westBoundingCoordinate>
+          <eastBoundingCoordinate>-111.898815109667</eastBoundingCoordinate>
+          <northBoundingCoordinate>26.745425509479</northBoundingCoordinate>
+          <southBoundingCoordinate>26.7441895488935</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Comitán</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.423115527736</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.419083298913</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.1318171874056</northBoundingCoordinate>
+          <southBoundingCoordinate>24.1130453740766</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Conchalito</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.347786798913</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.345957629936</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.1411981628514</northBoundingCoordinate>
+          <southBoundingCoordinate>24.1386463202278</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Costa Azul</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-108.132618540369</westBoundingCoordinate>
+          <eastBoundingCoordinate>-108.13184200149</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.1164770385433</northBoundingCoordinate>
+          <southBoundingCoordinate>25.1136596654413</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>El Gallo</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.358102021253</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.356752062612</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.471569941923</northBoundingCoordinate>
+          <southBoundingCoordinate>24.4675288479624</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>El Mogote</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.36741575862</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.326546719093</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.1708062595225</northBoundingCoordinate>
+          <southBoundingCoordinate>24.1498018400135</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Enfermería</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.306388</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.306388</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.230926</northBoundingCoordinate>
+          <southBoundingCoordinate>24.230926</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ensenada Falsa</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.312291314378</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.310330746983</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.2611230706531</northBoundingCoordinate>
+          <southBoundingCoordinate>24.258880070215</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Eréndira</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.30950403828</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.307491601428</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.2395616986744</northBoundingCoordinate>
+          <southBoundingCoordinate>24.2388283759598</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Huatabampito</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-109.580025906468</westBoundingCoordinate>
+          <eastBoundingCoordinate>-109.578325697815</eastBoundingCoordinate>
+          <northBoundingCoordinate>26.6949563928858</northBoundingCoordinate>
+          <southBoundingCoordinate>26.6939711802849</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>La Bocana</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-113.680981945837</westBoundingCoordinate>
+          <eastBoundingCoordinate>-113.654249185098</eastBoundingCoordinate>
+          <northBoundingCoordinate>26.7906836094035</northBoundingCoordinate>
+          <southBoundingCoordinate>26.7717156412119</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>La Gallina</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.358050590016</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.353951897629</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.4591527575219</northBoundingCoordinate>
+          <southBoundingCoordinate>24.4543157404617</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>López Mateos</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-112.124440578443</westBoundingCoordinate>
+          <eastBoundingCoordinate>-112.101169613453</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.2977950536722</northBoundingCoordinate>
+          <southBoundingCoordinate>25.1905719076953</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Merito B</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.32703847853</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.326403627905</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.3020103794151</northBoundingCoordinate>
+          <southBoundingCoordinate>24.3009328151084</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Palmira</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.301764305254</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.300431659235</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.1812828103272</northBoundingCoordinate>
+          <southBoundingCoordinate>24.1806296105248</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Pichilingue</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.323479936806</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.321843365209</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.2694538187512</northBoundingCoordinate>
+          <southBoundingCoordinate>24.2679657019435</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Playa Las Coloradas</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-108.329378601282</westBoundingCoordinate>
+          <eastBoundingCoordinate>-108.325840518947</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.2856281266957</northBoundingCoordinate>
+          <southBoundingCoordinate>25.2817132880869</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puerto Chale</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-111.562121774959</westBoundingCoordinate>
+          <eastBoundingCoordinate>-111.558867567805</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.4434345807422</northBoundingCoordinate>
+          <southBoundingCoordinate>24.4074535376327</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puerto Gato</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.314860321686</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.312270058906</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.2506101661254</northBoundingCoordinate>
+          <southBoundingCoordinate>24.2494441528334</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puerto Lobos</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-112.856290813634</westBoundingCoordinate>
+          <eastBoundingCoordinate>-112.856008387229</eastBoundingCoordinate>
+          <northBoundingCoordinate>30.2698866874582</northBoundingCoordinate>
+          <southBoundingCoordinate>30.2697914512705</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>San Carlos</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-112.11165798653</westBoundingCoordinate>
+          <eastBoundingCoordinate>-112.071359267448</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.8057162337844</northBoundingCoordinate>
+          <southBoundingCoordinate>24.7906742009059</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>San Gabriel</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.362654017307</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.345598086646</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.4374826429659</northBoundingCoordinate>
+          <southBoundingCoordinate>24.4326698525759</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>San José</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.633351190909</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.588040760266</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.045337350499</northBoundingCoordinate>
+          <southBoundingCoordinate>24.8656824400445</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Seris</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-112.198654383772</westBoundingCoordinate>
+          <eastBoundingCoordinate>-112.196700296308</eastBoundingCoordinate>
+          <northBoundingCoordinate>29.0098477639564</northBoundingCoordinate>
+          <southBoundingCoordinate>29.0074748484366</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Topolobampo</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-109.108604886444</westBoundingCoordinate>
+          <eastBoundingCoordinate>-109.064581775867</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.6118735804189</northBoundingCoordinate>
+          <southBoundingCoordinate>25.5880458508867</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Zacatal</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.353706634958</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.345124250314</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.1222784433642</northBoundingCoordinate>
+          <southBoundingCoordinate>24.1122174855307</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Zacatecas</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-110.4362</westBoundingCoordinate>
+          <eastBoundingCoordinate>-110.4362</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.17468</northBoundingCoordinate>
+          <southBoundingCoordinate>24.17468</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2015-05-01</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2020-01-17</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Avicennia germinans</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Rhizophora mangle</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Laguncularia racemosa</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Conocarpus erectus</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <contact>
+      <individualName>
+        <givenName>Jonathan</givenName>
+        <surName>Ochoa-Gómez</surName>
+      </individualName>
+      <electronicMailAddress>jochoa84@gmail.com</electronicMailAddress>
+    </contact>
+    <dataTable>
+      <entityName>Ochoa-Gómez_et_al_2026_plants</entityName>
+      <entityDescription>plants information for study</entityDescription>
+      <physical>
+        <objectName>Ochoa-Gómez_et_al_2026_plants.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>state</attributeName>
+          <attributeDefinition>Administrative division in which data was collected.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author's family name, as well as the second author's family name or et al. if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_description</attributeName>
+          <attributeDefinition>Site description including relevant study details and political geographic units. Some of these descriptions can be automated by the ingestion code.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>year</attributeName>
+          <attributeDefinition>Year of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>month</attributeName>
+          <attributeDefinition>Numeric month of year of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>nominalMonth</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>day</attributeName>
+          <attributeDefinition>Numeric day of month of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalDay</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>latitude</attributeName>
+          <attributeDefinition>Latitude coordinate for the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>longitude</attributeName>
+          <attributeDefinition>Longitude coordinate for the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>position_method</attributeName>
+          <attributeDefinition>Code indicating how latitude and longitude were determined.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>handheld</code>
+                    <definition>Conventional Commercially available hand-held GPS</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>other low resolution</code>
+                    <definition>Any other technique resulting in positional error &gt; 30 meters.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_id</attributeName>
+          <attributeDefinition>Site identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>estuary_or_basin_id</attributeName>
+          <attributeDefinition>Estuary or basin identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>plot_id</attributeName>
+          <attributeDefinition>Plot identification code.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>plot_area_ha</attributeName>
+          <attributeDefinition>Surface area of the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>hectare</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>species_code</attributeName>
+          <attributeDefinition>Code associated with a species identifying trees at species-level</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>condition_live_or_dead</attributeName>
+          <attributeDefinition>Condition or each tree (or stems) inside the plot</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>live</code>
+                    <definition>tree (or stem) is alive</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dbh_cm</attributeName>
+          <attributeDefinition>Diameter at breast heigth, taken at aproximately 1.3 meters above soil surface</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dalt_cm</attributeName>
+          <attributeDefinition>Alternative diameter, taken at specific heights depending on tree archtecture</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dalt_height_cm</attributeName>
+          <attributeDefinition>Height above soil surface at which alternative diameter is taken</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>tree_height_m</attributeName>
+          <attributeDefinition>Height of tree above soil surface</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>tree_notes</attributeName>
+          <attributeDefinition>Specific notes about the tree measured.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable>
+      <entityName>Ochoa-Gómez_et_al_2026_depthseries</entityName>
+      <entityDescription>depthseries information for study</entityDescription>
+      <physical>
+        <objectName>Ochoa-Gómez_et_al_2026_depthseries.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>core_id</attributeName>
+          <attributeDefinition>Core identification code unique to each site.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>state</attributeName>
+          <attributeDefinition>Administrative division in which data was collected.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>depth_min</attributeName>
+          <attributeDefinition>Minimum depth of a sampling increment.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>depth_max</attributeName>
+          <attributeDefinition>Maximum depth of a sampling increment.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sample_id</attributeName>
+          <attributeDefinition>Sample identification unique to the core. This should be used in the case that there are relevant lab specific sample codes, or in the case that there are multiple replicate samples.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dry_bulk_density</attributeName>
+          <attributeDefinition>Dry mass per unit volume of a soil sample. This does not include ash free bulk density.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramsPerCubicCentimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>fraction_organic_matter</attributeName>
+          <attributeDefinition>Mass of organic matter relative to sample dry mass. Ash free bulk density should not be used here but should be expressed as a loss on ignition fraction.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>depth_interval_notes</attributeName>
+          <attributeDefinition>Any other submitter generated notes specific to the depth interval.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author's family name, as well as the second author's family name or et al. if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>year</attributeName>
+          <attributeDefinition>Year of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>month</attributeName>
+          <attributeDefinition>Numeric month of year of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>nominalMonth</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>day</attributeName>
+          <attributeDefinition>Numeric day of month of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalDay</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>latitude</attributeName>
+          <attributeDefinition>Latitude coordinate for the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>longitude</attributeName>
+          <attributeDefinition>Longitude coordinate for the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>position_method</attributeName>
+          <attributeDefinition>Code indicating how latitude and longitude were determined.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>handheld</code>
+                    <definition>Conventional Commercially available hand-held GPS</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_id</attributeName>
+          <attributeDefinition>Site identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>estuary_or_basin_id</attributeName>
+          <attributeDefinition>Estuary or basin identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>plot_id</attributeName>
+          <attributeDefinition>Plot identification code.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>fraction_carbonate</attributeName>
+          <attributeDefinition>Mass of carbonate relative to sample dry mass.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable>
+      <entityName>Ochoa-Gómez_et_al_2026_methods</entityName>
+      <entityDescription>methods information for study</entityDescription>
+      <physical>
+        <objectName>Ochoa-Gómez_et_al_2026_methods.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>coring_method</attributeName>
+          <attributeDefinition>Code indicating what type of device was used to collect soil depth profiles.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>none specified</code>
+                    <definition>No coring device was specified</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sediment_sieved_flag</attributeName>
+          <attributeDefinition>Code indicating whether or not sediment was sieved prior to carbon measurements.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>sediment sieved</code>
+                    <definition>Sediment was sieved prior to analysis for organics</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sediment_sieve_size</attributeName>
+          <attributeDefinition>If sediment was sieved, the size of sieve used.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>millimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>compaction_flag</attributeName>
+          <attributeDefinition>Code indicating how the authors qualified or quantified compaction of the core.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>Compaction was not specified.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dry_bulk_density_temperature</attributeName>
+          <attributeDefinition>Temperature at which samples were dried to measure dry bulk density. This can include either samples that were freeze dried or oven dried.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>celsius</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dry_bulk_density_flag</attributeName>
+          <attributeDefinition>Any notable codes regarding how the authors quantified dry bulk density.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>No additional details regarding bulk density methodology were provided</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>to constant mass</code>
+                    <definition>Bulk density methodology did not specify drying temperature or length, only that samples were dried to a constant mass</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>loss_on_ignition_temperature</attributeName>
+          <attributeDefinition>Temperature at which samples were combusted to estimate fraction organic matter.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>celsius</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>carbon_profile_notes</attributeName>
+          <attributeDefinition>Any other submitter defined notes describing methodologies for determining dry bulk density, organic matter fraction, and carbon fraction.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author's family name, as well as the second author's family name or et al. if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>core_diameter</attributeName>
+          <attributeDefinition>Diameter of the soil coring apparatus.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <unit id="nominalMonth" multiplierToSI="2628000" name="nominalMonth" parentSI="second" unitType="time">
+          <description>one month excluding leap seconds and leap days, 2628000 seconds</description>
+        </unit>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

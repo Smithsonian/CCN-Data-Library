@@ -4,8 +4,7 @@
 # This script contains simple functions built to curate datasets
 
 ## Remove all empty columns 
-# https://stackoverflow.com/questions/2643939/remove-columns-from-dataframe-where-all-values-are-na
-notAllNA <- function(x) any(!is.na(x))
+removeEmptyCols <- function(df){df %>% select(where(~!all(is.na(.))))}
 
 ## Calculate plot area from the radius of a circular plot
 plotAreaHa <- function(radius_m){round((pi*(as.numeric(radius_m)^2))/10000, 5)}
