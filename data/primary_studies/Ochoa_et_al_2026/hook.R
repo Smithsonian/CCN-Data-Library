@@ -14,31 +14,42 @@ source("scripts/1_data_formatting/curation_functions.R") # For curation
 source("scripts/1_data_formatting/qa_functions.R") # For QAQC
 
 ## Read in data
-raw_plants <- read_csv("data/primary_studies/Ochoa_et_al_2026/original/Deshar_et_al_2026_forest_structure.csv")
-raw_biomass <- read_csv("data/primary_studies/Deshar_et_al_2026/original/Deshar_et_al_2026_tree_biomass.csv")
-# not synthesizing harvest data yet
+raw_plants <- read_csv("data/primary_studies/Ochoa_et_al_2026/original/Ochoa-Gómez_et_al_2026_forest_structure.csv")
+raw_ds <- read_csv("data/primary_studies/Ochoa_et_al_2026/original/Ochoa-Gómez_et_al_2026_depthseries.csv")
+raw_methods <- read_csv("data/primary_studies/Ochoa_et_al_2026/original/Ochoa-Gómez_et_al_2026_soil_methods.csv")
 
 ## 1. Curation ####
 
-## ...Plots ####
-# plots <- raw_plants |> 
-#   drop_na(latitude) |> 
-#   removeEmptyCols() |>  
-#   distinct(study_id, country_or_territory_id, site_id, plot_id, year, month, latitude, longitude, position_method, position_notes) |> 
-#   mutate(habitat = "mangrove")
-
 ## ... Vegetation ####
 
-plants <- raw_plants |> drop_na(latitude) |> 
-  mutate(plot_id = paste(site_id, plot_id, sep = " "),
-         habitat = "mangrove") |> 
-  removeEmptyCols() |> select(-hl_cm)
-# select(-c(country_or_territory_id, year, month, latitude, longitude, position_method, position_notes, hl_cm))
+# still deciding whether to break things into plots here or after the synthesis
+# plots <- raw_plants |>
+#   drop_na(latitude) |>
+#   removeEmptyCols() |>
+#   select(-c(plot_area_ha:tree_notes)) |> 
+#   distinct() |> 
+#   mutate(habitat = "mangrove")
 
+plants <- raw_plants |> 
+  removeEmptyCols() |> mutate(habitat = "mangrove")
+# in the case that this info will live in a plot-level table
+  # select(-c(year, month, day, state, estuary_or_basin_id, latitude, longitude, position_method)) 
+
+## ... Soils ####
+
+cores <- raw_ds |> 
+  distinct(study_id, site_id, plot_id, core_id, year, month, day, latitude, longitude, position_method) |> 
+  mutate(habitat = "mangrove")
+
+depthseries <- raw_ds |> 
+  select(-c(plot_id, year, month, day, latitude, longitude, position_method, fraction_carbonate))
+
+methods <- raw_methods
 
 ## 2. QAQC ####
 
 # Conducted for data release
+testIDs(cores, plants, id_var = "site_id")
 
 # Check col and varnames
 # testTableCols(table_names)
@@ -50,25 +61,28 @@ plants <- raw_plants |> drop_na(latitude) |>
 
 library(RefManageR)
 
-deshar_bib <- ReadBib("data/primary_studies/Deshar_et_al_2026/original/Deshar_et_al_2026_associated_publications.bib") |> 
+Ochoa_bib <- ReadBib("data/primary_studies/Ochoa_et_al_2026/original/Ochoa-Gómez_et_al_2026_associated_publications.bib") |> 
   as.data.frame() |> 
-  mutate(study_id = "Deshar_et_al_2026", 
-         bibliography_id = case_when(month == "Aug" ~ paste0(word(author, 2,2), "_et_al_", year, "_Aug"),
-                                     T ~ paste0(word(author, 2,2), "_et_al_", year)),
+  rownames_to_column("bibliography_") |> 
+  mutate(study_id = "Ochoa_et_al_2026",
          publication_type = "associated source")
 
-data_bib <- as.data.frame(GetBibEntryWithDOI("10.25573/serc.33969121")) %>% 
-  mutate(bibliography_id = "Deshar_et_al_2026_data", 
-         study_id = "Deshar_et_al_2026", 
+
+data_bib <- as.data.frame(GetBibEntryWithDOI("10.25573/serc.32995916")) %>% 
+  mutate(bibliography_id = "Ochoa_et_al_2026_data", 
+         study_id = "Ochoa_et_al_2026", 
          publication_type = "primary dataset") %>% 
   remove_rownames() %>% 
   select(study_id, bibliography_id, publication_type, everything())
 
-write_csv(bind_rows(deshar_bib, data_bib), "data/primary_studies/Deshar_et_al_2026/derivative/Deshar_et_al_2026_study_citations.csv") 
+write_csv(bind_rows(Ochoa_bib, data_bib), "data/primary_studies/Ochoa_et_al_2026/derivative/Ochoa_et_al_2026_study_citations.csv") 
 
 ## 4. Write files ####
 
 # Adjust the filepaths to output to the correct derivative folder
-# write_excel_csv(plots, "data/primary_studies/Deshar_et_al_2026/derivative/Deshar_et_al_2026_plots.csv")
-write_excel_csv(plants, "data/primary_studies/Deshar_et_al_2026/derivative/Deshar_et_al_2026_forest_structure.csv")
+# write_excel_csv(plots, "data/primary_studies/Ochoa_et_al_2026/derivative/Ochoa_et_al_2026_plots.csv")
+write_excel_csv(plants, "data/primary_studies/Ochoa_et_al_2026/derivative/Ochoa_et_al_2026_plants.csv")
+write_excel_csv(depthseries, "data/primary_studies/Ochoa_et_al_2026/derivative/Ochoa_et_al_2026_depthseries.csv")
+write_excel_csv(cores, "data/primary_studies/Ochoa_et_al_2026/derivative/Ochoa_et_al_2026_cores.csv")
+write_excel_csv(methods, "data/primary_studies/Ochoa_et_al_2026/derivative/Ochoa_et_al_2026_methods.csv")
 

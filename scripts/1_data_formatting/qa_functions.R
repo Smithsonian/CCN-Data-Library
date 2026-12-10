@@ -485,32 +485,23 @@ testTaxa <- function(table_names) {
   }
 }
 
-## Check core/site relationships ####
+## Test Relational Tables ####
 
-# Combine core and site ID testing functions
-# specify which ID value to test
-testIDs <- function(table1, table2, by) {
+# Generalized function for testing relational tables
+# specify two tables at a time and which ID variable to test
+testIDs <- function(table1, table2, id_var) {
   # perform anti joins for the specified tables and id types
-  switch(by,
-         "core" = {
-           # this will return any site IDs that do not have a match in the two tables
-           results <- (anti_join(table1, table2, by="core_id"))$core_id
-           results2 <- (anti_join(table2, table1, by="core_id"))$core_id
-         },
-         "site" = {
-           # this will return any site IDs that do not have a match in the two tables
-           results <- (anti_join(table1, table2, by="site_id"))$site_id
-           results2 <- (anti_join(table2, table1, by="site_id"))$site_id
-         }
-  )
+  
+  results1 <- anti_join(table1, table2, by = id_var) %>% distinct(!!sym(id_var)) %>% pull(!!sym(id_var))
+  results2 <- anti_join(table2, table1, by = id_var) %>% distinct(!!sym(id_var)) %>% pull(!!sym(id_var))
   
   # return results
-  if(length(results) == 0 & length(results2) == 0) {
-    print("Passed! All IDs match.")
+  if(length(results1) == 0 & length(results2) == 0) {
+    print("IDs match.")
   }
-  if(length(results) > 0){
+  if(length(results1) > 0){
     print("The following IDs are absent from the second table:")
-    print(results)
+    print(results1)
   }
   if(length(results2) > 0){
     print("The following IDs are absent from the first table:")

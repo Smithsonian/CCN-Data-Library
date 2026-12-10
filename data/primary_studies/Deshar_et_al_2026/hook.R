@@ -70,5 +70,5 @@ write_csv(bind_rows(deshar_bib, data_bib), "data/primary_studies/Deshar_et_al_20
 
 # Adjust the filepaths to output to the correct derivative folder
 # write_excel_csv(plots, "data/primary_studies/Deshar_et_al_2026/derivative/Deshar_et_al_2026_plots.csv")
-write_excel_csv(plants, "data/primary_studies/Deshar_et_al_2026/derivative/Deshar_et_al_2026_forest_structure.csv")
+write_excel_csv(plants, "data/primary_studies/Deshar_et_al_2026/derivative/Deshar_et_al_2026_plants.csv")
 

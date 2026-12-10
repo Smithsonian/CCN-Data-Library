@@ -1,0 +1,335 @@
+﻿"study_id","region","site_id","core_id","latitude","longitude","water_depth","coastal_geomorfology","habitat","genera","species","mud_percent","diff_delta_c13","soil_carbon_percent","Pb210_profile_flag","mar","mar_se","calculated_car","calculated_car_se","published_car","published_car_se","used_car","used_car_se"
+"Marba_et_al_2018","North Atlantic","Ameralik","A-D2",64.18667,-50.727029,3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,21.3,0.088,3,0.045,0.028,0.39,0.25,1.3,0.55,1.3,0.55
+"Marba_et_al_2018","North Atlantic","Kapisilit","KP-C1",64.468091,-50.228991,3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,17.7,0.533,1,0.296,0.08,15.79,4.27,10.53,NA,10.53,4.27
+"Marba_et_al_2018","North Atlantic","Kobbefjord","KF-D2",64.146891,-51.606767,3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,23,0.519,2,0.12,0.025,6.23,1.3,3.6,0.81,3.6,0.81
+"Jankowska_et_al_2016","North Atlantic","Puck Bay","Inner Puck Bay",54.73097,18.550421,1.5,"Lagoons","seagrass","Zostera","Zostera marina",NA,12.9,0.968,2,0.24,NA,23.24,NA,41,27,41,27
+"Novak_et_al_2020","North Atlantic","Portland, Maine","PM",43.66945,-70.23966,NA,"Tidal systems","seagrass","Zostera","Zostera marina",49.6,11.1,1.671,3,0.16,0.09,26.73,15.04,48,25,48,25
+"Novak_et_al_2020","North Atlantic","Great Bay","GB",43.07416667,-70.87515,3,"Tidal systems","seagrass","Zostera","Zostera marina",56,10.9,1.957,2,1.19,0.15,232.87,29.35,230,30,230,30
+"Novak_et_al_2020","North Atlantic","Cohasset","CT",42.249611,-70.775028,2,"Tidal systems","seagrass","Zostera","Zostera marina",38.9,9,0.575,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Novak_et_al_2020","North Atlantic","Niles Beach","NB",42.59758333,-70.65646667,5,"Tidal systems","seagrass","Zostera","Zostera marina",14.6,9.6,1.386,2,0.121,0.008,16.77,1.11,16.7,1.1,16.7,1.1
+"Novak_et_al_2020","North Atlantic","Pleasant Bay","PB",41.75148,-69.9549,1,"Tidal systems","seagrass","Zostera","Zostera marina",27.7,6.9,0.316,3,0.27,0.08,8.52,2.52,8,2,8,2
+"Novak_et_al_2020","North Atlantic","Pirates Cove","PC",42.42046,-70.91579,2,"Tidal systems","seagrass","Zostera","Zostera marina",25.9,8.7,0.668,3,0.291,0.075,19.45,5.01,20,5,20,5
+"Novak_et_al_2020","North Atlantic","Boston Harbour","BH",42.32802,-70.96194,NA,"Tidal systems","seagrass","Zostera","Zostera marina",53.2,10.6,0.657,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Novak_et_al_2020","North Atlantic","Martha's Vineyard","MV",41.45679722,-70.59535556,1,"Tidal systems","seagrass","Zostera","Zostera marina",39.8,9.9,0.454,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Novak_et_al_2020","North Atlantic","West Falmouth","WF",41.6068,-70.64796667,1,"Tidal systems","seagrass","Zostera","Zostera marina",10.7,9.2,0.452,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Novak_et_al_2020","North Atlantic","Ninigret Pond","NP",41.37026667,-71.6373,2,"Tidal systems","seagrass","Zostera","Zostera marina",75.1,10.3,3.603,2,0.26,0.03,93.67,10.81,89,10,89,10
+"Novak_et_al_2020","North Atlantic","Prudence Island","PI",41.5806,-71.321,NA,"Tidal systems","seagrass","Zostera","Zostera marina",15.7,11.4,0.397,3,0.14,0.02,5.55,0.79,8.9,1.2,8.9,1.2
+"Green_2020","North Atlantic","Fleet lagoon","Gore Cove",50.628913,-2.555091,0.8,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,3.584,1,0.037,0.02,13.28,7.03,9.09,0.51,9.09,0.51
+"Martins_et_al_2021","North Atlantic","Ria Formosa","ZN1",36.9833,-7.88896,NA,"Small deltas","seagrass","Zostera","Zostera noltii",32.7,NA,0.753,3,0.31,0.02,23.35,1.51,23.06,1.65,23.06,1.65
+"Martins_et_al_2021","North Atlantic","Ria Formosa","ZN2",36.9888,-7.87572,NA,"Small deltas","seagrass","Zostera","Zostera noltii",22.7,NA,0.563,3,0.216,NA,12.15,NA,15.2,NA,15.2,NA
+"Martins_et_al_2021","North Atlantic","Ria Formosa","ZN3",36.9974,-7.8797,NA,"Small deltas","seagrass","Zostera","Zostera noltii",78,NA,1.711,2,0.77,0.04,131.77,6.85,121.97,5.82,121.97,5.82
+"Martins_et_al_2021","North Atlantic","Ria Formosa","ZN4",37.0029,-7.88439,NA,"Small deltas","seagrass","Zostera","Zostera noltii",86.9,NA,1.747,2,0.265,0.077,46.29,13.45,39.25,4.14,39.25,4.14
+"Leiva-Dueñas_et_al_2023","North Atlantic","Thurøbund","SouthFunen_inside_vegetated_dated",55.038966,10.69103058,2.25,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,4.9,8.758,2,0.049,0.005,42.91,4.38,134,8.6,42.91,4.38
+"Leiva-Dueñas_et_al_2023","North Atlantic","Frederikssund","Roskilde_outside_vegetated_dated",55.88582,12.02094,3.3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,6.1,1.656,1,0.092,0.007,15.23,1.16,35,5,35,5
+"Leiva-Dueñas_et_al_2023","North Atlantic","Bognæs","Roskilde_inside_vegetated_dated",55.70641,12.01412,2.4,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,9.1,1.941,1,0.02,0.009,3.88,1.8,5.2,2.4,5.2,2.4
+"Mazarrasa_et_al_2023","North Atlantic","Oyambre estuary","N_P2",43.383328,-4.317465,NA,"Tidal systems","seagrass","Zostera","Zostera noltii",79.2,13.7,1.467,2,0.286,0.025,41.97,3.64,45.57,3.95,41.97,3.64
+"Mazarrasa_et_al_2023","North Atlantic","Santoña Marshes","MS2_C3",43.419456,-3.479795,NA,"Tidal systems","seagrass","Zostera","Zostera noltii",44.8,NA,0.7,2,0.211,0.02,14.77,1.4,13.23,1.25,14.77,1.4
+"Dahl_et_al_2023","North Atlantic","Getevik","Getevik",58.27388889,11.50527778,2.5,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,6,10.985,3,0.015,0.001,16.48,1.1,15.3,0.5,15.3,0.5
+"Dahl_et_al_2023","North Atlantic","Gåsö","Gåsö N",58.2417459,11.4100965,3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,6.2,6.42,1,0.019,0.007,12.2,4.49,12.2,0.4,12.2,0.4
+"Dahl_et_al_2023","North Atlantic","Gåsö","Gåsö S",58.2313112,11.3990442,1.8,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,5.9,5.313,1,0.017,0.001,9.03,0.53,10.9,0.7,10.9,0.7
+"Dahl_et_al_2023","North Atlantic","Kristineberg","Kristineberg 1",58.2485846,11.4472229,4.3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,7.6,3.983,3,0.074,0.006,29.48,2.39,24.5,1.9,24.5,1.9
+"Dahl_et_al_2023","North Atlantic","Kristineberg","Kristineberg 2",58.2485846,11.4472229,4.5,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,7.6,3.152,2,0.069,0.001,21.75,0.32,12.7,1.4,12.7,1.4
+"Prentice_et_al_2019","North Pacific","Pruth Bay","PB1",51.64532,-128.119,-0.88,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",6,5.7,0.765,2,0.442,0.263,33.81,20.12,29.42,NA,29.42,20.12
+"Prentice_et_al_2019","North Pacific","McMullins North","MC",52.06138,-128.413,1.74,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",0.4,10.9,0.593,2,0.451,NA,26.79,NA,22.28,NA,22.28,NA
+"Prentice_et_al_2019","North Pacific","Koeye","KY",51.78032,-127.871,0.14,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",0.7,9.8,0.182,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Prentice_et_al_2019","North Pacific","Choked Pass","CP",51.67349,-128.118,4.27,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",0.1,7.6,0.153,2,0.618,NA,9.48,NA,4.63,NA,4.63,NA
+"Prentice_et_al_2019","North Pacific","Triquet Bay","TB",51.80869,-128.236,0.71,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",1,7,0.936,2,0.398,NA,37.23,NA,33.05,NA,33.05,NA
+"Short_et_al_2017","North Pacific","Pruth Bay","PB2",51.646,-128.119,-0.88,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,NA,0.573,2,0.189,NA,10.84,NA,6.47,NA,6.47,NA
+"Short_et_al_2017","North Pacific","Valino Island","SS1",43.3112,-124.32,NA,"Small deltas","seagrass","Zostera","Zostera marina",NA,NA,1.08,3,0.163,NA,17.6,NA,16.5,NA,16.5,NA
+"Short_et_al_2017","North Pacific","Hidden Channel","SS2",43.3112,-124.32,NA,"Small deltas","seagrass","Zostera","Zostera marina",NA,NA,1.671,2,0.197,NA,32.89,NA,29.6,NA,29.6,NA
+"Lutz_2018","North Pacific","Padilla Bay","pb2a",48.5044,-122.5263,NA,"Tidal systems","seagrass","Zostera","Zostera marina",9.9,NA,0.429,3,0.811,0.014,34.75,0.61,29.45,NA,29.45,0.61
+"Lutz_2018","North Pacific","Padilla Bay","pb3a",48.54827,-122.5553889,1.75,"Tidal systems","seagrass","Zostera","Zostera marina",14,NA,0.454,3,1.001,0.012,45.43,0.54,40.14,NA,40.14,0.54
+"Lutz_2018","North Pacific","Padilla Bay","pb3b",48.54827778,-122.5553889,1.8,"Tidal systems","seagrass","Zostera","Zostera marina",10.4,NA,0.547,3,0.932,0.006,50.95,0.31,40.95,NA,40.95,0.31
+"Lutz_2018","North Pacific","Padilla Bay","pb4b",48.56202,-122.5145,-0.78,"Tidal systems","bare",NA,NA,32,NA,0.44,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lutz_2018","North Pacific","Samish Bay","s1a",48.57888,-122.5406,0.58,"Tidal systems","seagrass","Zostera","Zostera marina",7.2,NA,0.329,3,0.415,0.16,13.68,5.26,13.9,NA,13.9,5.26
+"Lutz_2018","North Pacific","Samish Bay","s2a",48.59956389,-122.50275,0.48,"Tidal systems","seagrass","Zostera","Zostera marina",11.1,NA,0.381,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lutz_2018","North Pacific","Skagit Bay","sk1a",48.35106667,-122.5344,0.5,"Tidal systems","seagrass","Zostera","Zostera marina",31,NA,0.581,3,0.875,0.094,50.84,5.48,44.44,NA,44.44,5.48
+"Lutz_2018","North Pacific","Skagit Bay","sk1b",48.35106667,-122.5344,0.4,"Tidal systems","bare",NA,NA,22.1,NA,0.346,3,1.311,0.028,45.37,0.98,45.27,NA,45.27,0.98
+"Lutz_2018","North Pacific","Skagit Bay","sk2a",48.32824722,-122.5015389,0.386,"Tidal systems","seagrass","Zostera","Zostera marina",26.2,NA,1.251,3,1.03,0.007,128.9,0.81,93.04,NA,93.04,0.81
+"Cuellar-Martinez_et_al_2019","North Pacific","San Quentin Bay","P1",30.438333,-116.011944,NA,"Arheic","seagrass","Zostera","Zostera marina",NA,NA,0.585,3,1.02,0.48,59.64,28.07,58.5,31.7,58.5,31.7
+"Cuellar-Martinez_et_al_2019","North Pacific","San Quentin Bay","P2",30.45,-116.022222,NA,"Arheic","seagrass","Zostera","Zostera marina",NA,NA,1.286,3,0.46,0.31,59.15,39.86,57.9,12.9,57.9,12.9
+"Watanabe_et_al_2019","North Pacific","Furen Lagoon","F8",43.3547,145.2435,1,"Small deltas","seagrass","Zostera","Zostera marina",30.3,12.5,1.597,2,0.074,0.015,11.85,2.37,11.7,3.5,11.7,3.5
+"Watanabe_et_al_2019","North Pacific","Furen Lagoon","F41",43.32728333,145.2626333,1,"Small deltas","seagrass","Zostera","Zostera marina",33,12.9,0.992,3,0.07,0.023,6.96,2.32,7.5,3.1,7.5,3.1
+"Watanabe_et_al_2019","North Pacific","Furen Lagoon","F25",43.29441667,145.3681389,1,"Small deltas","seagrass","Zostera","Zostera marina",31.6,6.5,0.916,3,0.478,0.098,43.78,8.94,41.6,7.7,41.6,7.7
+"Watanabe_et_al_2019","North Pacific","Hichirippu Lagoon","H15",43.05423611,144.9920917,0.65,"Small deltas","seagrass","Zostera","Zostera japonica",68.8,13.1,3.979,1,0.079,0.017,31.33,6.6,31,7,31,7
+"Watanabe_et_al_2019","North Pacific","Hichirippu Lagoon","H7",43.0411,145.017,0.65,"Small deltas","seagrass","Zostera","Zostera japonica",28.3,10.2,0.568,3,0.027,0.014,1.54,0.77,5.1,5.6,5.1,5.6
+"Watanabe_et_al_2019","North Pacific","Hichirippu Lagoon","H12",43.054,145.01,0.65,"Small deltas","seagrass","Zostera","Zostera japonica",51.1,12.8,1.516,3,0.151,0.01,22.91,1.53,11.7,4,11.7,4
+"Fu_et_al_2020","North Pacific","Long Island, Hebei","S2",39.0719,118.6746,NA,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.227,3,2.036,NA,46.26,NA,24,NA,24,NA
+"Fu_et_al_2020","North Pacific","Yellow River Delta, Shandong","S3",37.8058,119.163,NA,"Lagoons","seagrass","Zostera","Zostera japonica",NA,NA,0.276,3,1.605,NA,44.27,NA,40,NA,40,NA
+"Fu_et_al_2020","North Pacific","Swan Lake, Shandong","S6",37.3547,122.5646,NA,"Tidal systems","seagrass","Zostera","Zostera japonica",NA,NA,4.296,3,2.788,NA,1197.82,NA,976,NA,976,132
+"Fu_et_al_2020","Tropical Indo-Pacific","Liusha Bay, Guangdong","S9",20.4363,109.95,NA,"Tidal systems","seagrass","Halophila","Halophila ovalis",NA,NA,0.185,2,2.005,NA,37.14,NA,45,NA,45,NA
+"Werner_et_al_unpublished","North Pacific","Omishima Island","Japan 1",35.25734,132.97795,4,"Small deltas","seagrass","Zostera","Zostera marina",95.6,NA,0.953,2,0.17,0.072,16.21,6.9,NA,NA,16.21,6.9
+"Werner_et_al_unpublished","North Pacific","Omishima Island","Japan 2",34.23415,132.97342,4,"Small deltas","seagrass","Zostera","Zostera marina",86.4,NA,0.889,3,0.22,0.015,19.57,1.33,NA,NA,19.57,1.33
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","1_2J",48.549,-122.509,0.37,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.339,1,0.243,0.094,8.22,3.2,7.51,NA,7.51,3.2
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","2_3F",48.549,-122.514,0.18,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.577,1,0.237,0.083,13.69,4.79,13.38,NA,13.38,4.79
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","3_4F",48.549,-122.523,-0.03,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.556,1,0.103,0,5.71,0,5.03,NA,5.03,0
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","4_5B",48.549,-122.529,-0.13,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.393,1,0.317,0.053,12.46,2.08,11.88,NA,11.88,2.08
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","5_5F",48.55,-122.536,-0.35,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.321,3,0.288,0.206,9.24,6.6,8.52,NA,8.52,6.6
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","6_5J",48.55,-122.544,-0.79,"Tidal systems","seagrass","Zostera","Zostera marina",NA,NA,0.255,3,0.73,0.194,18.57,4.93,21.72,NA,21.72,4.93
+"Poppe_and_Rybczyk_2018","North Pacific","Padilla Bay","Mud_1G",48.549,-122.501,0.69,"Tidal systems","bare",NA,NA,NA,NA,1.097,1,0.168,0.075,18.46,8.21,13.57,NA,13.57,8.21
+"Apostolaki_et_al_2019","Mediterranean","Crete Island, Chania","Chania_Halophila",35.56527778,24.08,16,"Small deltas","seagrass","Halophila","Halophila stipulacea",8.5,8.5,0.474,1,0.359,NA,17.01,NA,14.78,NA,14.78,NA
+"Apostolaki_et_al_2019","Mediterranean","Crete Island, Chania","Chania_Cymodocea",35.56527778,24.08,16,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",2.1,10.8,0.192,2,0.239,NA,4.59,NA,6.46,NA,6.46,NA
+"Apostolaki_et_al_2019","Mediterranean","Crete Island, Chania","Chania_Bare",35.56527778,24.08,16,"Small deltas","bare",NA,NA,4,7.2,0.218,2,0.33,NA,7.19,NA,4.91,NA,4.91,NA
+"Apostolaki_et_al_unpublished","Mediterranean","Crete Island, Chania","Chania_Posidonia",35.56555556,24.08,21,"Small deltas","seagrass","Posidonia","Posidonia oceanica",6.7,NA,0.37,3,0.347,NA,12.84,NA,NA,NA,12.84,NA
+"Apostolaki_et_al_unpublished","Mediterranean","Crete Island, Lendas","Lendas",34.92833333,24.91305556,11,"Small deltas","seagrass","Posidonia","Posidonia oceanica",0.9,NA,0.11,2,0.58,NA,6.38,NA,NA,NA,6.38,NA
+"Apostolaki_et_al_unpublished","Mediterranean","Crete Island, Elounda","Elounda",35.29638889,25.73638889,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",11.7,NA,1.35,2,0.133,NA,18,NA,NA,NA,18,NA
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Pollença","D0",39.896533,3.09205,4,"Small deltas","bare",NA,NA,48.3,4.3,5.3,1,0.076,0.005,40.28,2.65,NA,NA,40.28,2.65
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Pollença","D50",39.896533,3.09205,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",50.3,3.9,6.01,1,0.065,0.003,39.06,1.8,NA,NA,39.06,1.8
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Pollença","D100",39.896533,3.09205,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",41.8,4.2,4.827,2,0.058,0.002,28,0.97,NA,NA,28,0.97
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Pollença","D210",39.896533,3.09205,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",47.6,4.2,5.84,1,0.096,0.004,56.06,2.34,NA,NA,56.06,2.34
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Pollença","D425",39.896533,3.09205,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",59.7,4.5,5.325,1,0.066,0.003,35.14,1.6,NA,NA,35.14,1.6
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Pollença","D850",39.896533,3.09205,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",51.2,4.1,5.552,1,0.069,0.004,38.31,2.22,NA,NA,38.31,2.22
+"Arias-Ortiz_et_al_unpublished","Mediterranean","Alfacs","Punta",40.59065,0.6155,0.5,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",0.9,NA,0.789,1,0.154,0.012,12.15,0.95,NA,NA,12.15,0.95
+"Belshe_et_al_2019","Mediterranean","Santa Maria","SM05",39.15012,2.94919,5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",1.3,5.4,3.2,1,0.18,0.01,57.6,3.2,NA,NA,57.6,3.2
+"Belshe_et_al_2019","Mediterranean","Santa Maria","SM10",39.151,2.949,10,"Small deltas","seagrass","Posidonia","Posidonia oceanica",1.1,5.6,1.559,2,0.16,0.01,24.94,1.56,NA,NA,24.94,1.56
+"Belshe_et_al_2019","Mediterranean","Santa Maria","SM15",39.15177,2.94798,15,"Small deltas","seagrass","Posidonia","Posidonia oceanica",2.2,6,1.652,2,0.18,0.01,29.74,1.65,NA,NA,29.74,1.65
+"Belshe_et_al_2019","Mediterranean","Santa Maria","SM25",39.153,2.945,25,"Small deltas","seagrass","Posidonia","Posidonia oceanica",1.9,8,1.448,3,0.241,NA,34.92,NA,70.8,NA,70.8,NA
+"Belshe_et_al_2019","Mediterranean","Es Port","EP05",39.14496,2.93326,5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",9,10.2,6.12,2,0.122,0.01,74.85,6.12,NA,NA,74.85,6.12
+"Leiva-Dueñas_et_al_2020","Mediterranean","San Juan de los Terreros","TE.S.A 24",37.34972,-1.67499,5.5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",14.6,-0.5,4.431,1,0.066,0.008,29.15,3.55,NA,NA,29.15,3.55
+"Leiva-Dueñas_et_al_2020","Mediterranean","Aguamarga","AG.S_A α",36.937683,-1.93345,4.8,"Small deltas","seagrass","Posidonia","Posidonia oceanica",5.3,0.6,3.651,2,0.194,0.017,70.83,6.21,NA,NA,70.83,6.21
+"Leiva-Dueñas_et_al_2020","Mediterranean","Bajos del Alquian","BA.S_A-α",36.823183,-2.385667,6.8,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",6.7,11.1,0.308,3,0.752,0.23,23.17,7.09,NA,NA,23.17,7.09
+"Leiva-Dueñas_et_al_2020","Mediterranean","Bajos de Roquetas","RO.S_A",36.787639,-2.588917,1.5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",8.2,2,4.888,3,0.151,0.021,73.81,10.27,NA,NA,73.81,10.27
+"Mazarrasa_et_al_2017","Mediterranean","Pollença","PO-3",39.904714,3.092919,5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",42.7,4.1,5.85,1,0.112,0.008,65.52,4.68,52,2,52,2
+"Mazarrasa_et_al_2017","Mediterranean","PortoColom","PC-01",39.417378,3.267092,9,"Small deltas","seagrass","Posidonia","Posidonia oceanica",12.5,5.1,2.251,1,0.181,0.003,40.74,0.68,40,3,40,3
+"Mazarrasa_et_al_2017","Mediterranean","Santa Ponça","SP-05",39.513436,2.469364,5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",13.4,2.1,1.7,1,0.154,0.047,26.17,7.99,23,2,23,2
+"Mazarrasa_et_al_2017","Mediterranean","Cala d'Or","CD-01",39.369125,3.231175,7,"Small deltas","seagrass","Posidonia","Posidonia oceanica",4.9,2.4,0.733,1,0.258,0.019,18.9,1.39,28,2,28,2
+"Mazarrasa_et_al_2017","Mediterranean","Magalluf","MA-04",39.503739,2.543986,6,"Small deltas","seagrass","Posidonia","Posidonia oceanica",6.3,5.9,0.942,2,0.169,0.056,15.92,5.28,9,2,9,2
+"Mazarrasa_et_al_2017","Mediterranean","Es Port","MC-05",39.145947,2.945058,17,"Small deltas","seagrass","Posidonia","Posidonia oceanica",33.2,4.5,2.185,1,0.114,0.005,24.91,1.09,29,2,29,2
+"Mazarrasa_et_al_2017","Mediterranean","Es Castell","CLL-01",39.152758,2.930536,5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",7.8,2.3,0.468,1,0.257,0.018,12.02,0.84,10,1,10,1
+"Mazarrasa_et_al_2017","Mediterranean","Santa Maria","SM02_13m",39.1515,2.94625,13,"Small deltas","seagrass","Posidonia","Posidonia oceanica",7.5,1.3,0.918,2,0.207,0.061,19.01,5.6,20,2,20,2
+"Mazarrasa_et_al_2017","Mediterranean","Ses Illetes","SI-03",38.755769,1.430294,5,"Small deltas","seagrass","Posidonia","Posidonia oceanica",2.5,0.8,1.013,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Mazarrasa_et_al_2017","Mediterranean","Es Pujols","EP 01",38.728378,1.454939,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",3.9,5.4,2.234,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Mazarrasa_et_al_unpublished","Mediterranean","Ischia South","S1_2",40.730517,13.963439,4,"Small deltas","seagrass","Posidonia","Posidonia oceanica",NA,NA,1.791,2,0.236,0.049,42.26,8.78,NA,NA,42.26,8.78
+"Naeher_et_al_2012","Mediterranean","Amvrakikos Gulf","Amvr15",38.948056,20.808611,32,"Lagoons","seagrass","Posidonia","Posidonia oceanica",NA,NA,4.021,1,NA,NA,NA,NA,NA,NA,NA,NA
+"Wesselmann_et_al_2021","Mediterranean","Kalami","CRWC6",35.46981,24.13637,7,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",NA,12.4,0.311,2,0.253,0.04,7.86,1.24,NA,NA,7.86,1.24
+"Wesselmann_et_al_2021","Mediterranean","Kalami","CRWC2",35.46981,24.13637,7,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",NA,NA,0.31,2,0.253,0.04,7.84,1.24,NA,NA,7.84,1.24
+"Wesselmann_et_al_2021","Mediterranean","Maridati","CREC6",35.22183,26.2731,5.5,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",NA,18.3,0.091,3,0.401,0.048,3.63,0.43,NA,NA,3.63,0.43
+"Wesselmann_et_al_2021","Mediterranean","Port","XIPOP6",34.6438,33.01387,6,"Small deltas","seagrass","Posidonia","Posidonia oceanica",NA,9.6,0.326,2,0.36,0.06,11.74,1.96,NA,NA,11.74,1.96
+"Wesselmann_et_al_2021","Mediterranean","Kalami","CRWH1",35.46981,24.13637,7,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,11.1,0.141,3,0.399,0.097,5.61,1.37,NA,NA,5.61,1.37
+"Wesselmann_et_al_2021","Mediterranean","Kalami","CRWH8",35.46981,24.13637,7,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,5.2,0.419,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Wesselmann_et_al_2021","Mediterranean","Maridati","CREH1",35.22183,26.2731,5.5,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,14.1,1.908,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Wesselmann_et_al_2021","Mediterranean","Maridati","CREH7",35.22183,26.2731,5.5,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,NA,2.443,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Wesselmann_et_al_2021","Mediterranean","Port","XIPOH5",34.6438,33.01387,8,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,11.7,0.192,3,0.864,0.12,16.59,2.3,NA,NA,16.59,2.3
+"Wesselmann_et_al_2021","Mediterranean","Port","XIPOH7",34.6438,33.01387,8,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,NA,0.268,3,0.44,0.044,11.8,1.19,NA,NA,11.8,1.19
+"Wesselmann_et_al_2021","Mediterranean","Limassol","XILIH3",34.70913,33.13609,4.3,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,16,0.21,3,0.173,0.01,3.62,0.2,NA,NA,3.62,0.2
+"Wesselmann_et_al_2021","Mediterranean","Limassol","XILIH1",34.70913,33.13609,4.3,"Small deltas","seagrass","Halophila","Halophila stipulacea",NA,NA,0.503,2,0.151,0.009,7.6,0.44,NA,NA,7.6,0.44
+"Díaz-Almela_et_al_unpublished","Mediterranean","San Juan de los Terreros","TE.I-C_B",37.348977,-1.661482,12.5,"Small deltas","bare",NA,NA,6.2,7.9,0.541,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Díaz-Almela_et_al_unpublished","Mediterranean","Palomares","PA.I.Aα",37.221601,-1.783238,10.2,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",4.6,6.1,0.241,3,0.55,0.057,13.24,1.37,NA,NA,13.24,1.37
+"Díaz-Almela_et_al_unpublished","Mediterranean","Aguamarga","AG.I_A-α",36.936167,-1.932033,10.8,"Small deltas","seagrass","Posidonia","Posidonia oceanica",4.4,5.9,1.558,1,0.24,0.019,37.44,2.89,NA,NA,37.44,2.89
+"Díaz-Almela_et_al_unpublished","Mediterranean","Aguamarga","AG.D_Aα",36.933167,-1.9316,18,"Small deltas","seagrass","Posidonia","Posidonia oceanica",27.5,0,2.176,1,0.275,0.021,59.85,4.57,NA,NA,59.85,4.57
+"Xu_et_al_2007","Tropical Atlantic","Florida Bay_Bob Allen Bank","BA0206122",25.027833,-80.681183,0.48,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,2.49,1,0.438,0.006,109.07,1.49,NA,NA,109.07,1.49
+"Xu_et_al_2007","Tropical Atlantic","Florida Bay_Russel Bank","RB0206127",25.064183,-80.62285,0.46,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,2.119,1,1.482,0.024,313.99,5.08,NA,NA,313.99,5.08
+"Xu_et_al_2007","Tropical Atlantic","Florida Bay_Trout Creek","TC0206129",25.210533,-80.532583,0.47,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,10.3,1.747,2,0.347,0.006,60.63,1.08,NA,NA,60.63,1.08
+"Cheng_2009","Tropical Atlantic","Florida Bay_Bob Allen Bank","BA0206124",25.02885,-80.679917,0.48,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,2.4,2.207,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Cheng_2009","Tropical Atlantic","Florida Bay_Russel Bank","RB0206125",25.064517,-80.625017,0.46,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,2,2.169,1,0.7,0.035,151.86,7.59,NA,NA,151.86,7.59
+"Cheng_2009","Tropical Atlantic","Florida Bay_Ninemile Bank","NM0208134",24.952133,-80.89345,0.37,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,3.556,1,0.35,0.001,124.47,0.36,NA,NA,124.47,0.36
+"Cheng_2009","Tropical Atlantic","Florida Bay_Trout Creek","TC02061211",25.2097,-80.5322,0.47,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,1.69,1,0.242,0.032,40.9,5.41,NA,NA,40.9,5.41
+"Fourqurean_et_al_unpublished","Tropical Atlantic","Florida Bay_Ninemile Bank","NM0208132",24.9531,-80.892417,0.37,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,2.7,3.301,1,0.263,0.043,86.82,14.19,NA,NA,86.82,14.19
+"Gonneea_et_al_2004","Tropical Atlantic","Celestun Lagoon, Yucatan, Mx","Celestun_81",20.9254,-90.3446,NA,"Lagoons","seagrass","Halodule","Halodule wrightii, Ruppia maritima",NA,3.5,3.239,1,0.068,NA,22.08,NA,NA,NA,22.08,0.5
+"Holmes_et_al_2001","Tropical Atlantic","Florida Bay_Bob Allen Bank","(FB294 6A)",25.0232,-80.6568,NA,"Karst","seagrass","Thalassia","Thalassia testudinum",87.1,NA,1.731,2,0.577,0.061,99.78,10.64,NA,NA,99.78,10.64
+"Holmes_et_al_2001","Tropical Atlantic","Rabit Key","(FB294 3B)",24.9843,-80.8375,NA,"Karst","seagrass",NA,"not specified",37.3,NA,0.28,3,0.154,0.022,4.31,0.62,NA,NA,4.31,0.62
+"Holmes_et_al_2001","Tropical Atlantic","Johnson Key","(FB294 11A)",25.0517,-80.9065,NA,"Karst","seagrass",NA,"not specified",68.2,NA,2.606,2,0.324,0.035,84.4,9.12,NA,NA,84.4,9.12
+"Holmes_et_al_2001","Tropical Atlantic","Porjoe Key","(FB295 12B)",25.1341,-80.4737,NA,"Karst","seagrass",NA,"not specified",88.4,NA,2.66,2,0.365,0.058,97.14,15.54,NA,NA,97.14,15.54
+"Holmes_et_al_2001","Tropical Atlantic","Crocodile Point","(FB295 16B)",25.1387,-80.7281,NA,"Karst","seagrass",NA,"not specified",89.9,NA,4.92,3,0.205,0.037,100.82,18.33,NA,NA,100.82,18.33
+"Holmes_et_al_2001","Tropical Atlantic","Whipray Basin","(FB294 5G)",25.0712,-80.7385,NA,"Karst","bare",NA,NA,86.8,NA,4.052,1,0.207,0.034,83.88,13.78,NA,NA,83.88,13.78
+"Holmes_et_al_2001","Tropical Atlantic","Florida Bay_Bob Allen Bank","(FB294 6C)",25.0232,-80.6568,NA,"Karst","bare",NA,NA,98.6,NA,1.821,1,0.99,0.092,180.25,16.75,NA,NA,180.25,16.75
+"Holmes_et_al_2001","Tropical Atlantic","Pass Key","FB295 17G",25.1478,-80.57408,NA,"Karst","bare",NA,NA,97.2,NA,1.744,2,5.35,0.55,933.15,95.93,NA,NA,512,22
+"Holmes_et_al_2001","Tropical Atlantic","Florida Bay_Russel Bank","(FB295 19C)",25.0639,-80.6248,NA,"Karst","bare",NA,NA,99,NA,1.769,1,1.02,0.084,180.41,14.86,NA,NA,180.41,14.86
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Perezoso","P.Th.1",9.746328,-82.8183,1.2,"Small deltas","seagrass","Thalassia","Thalassia testudinum",23.7,7.9,0.814,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Perezoso","P.Th.2",9.746328,-82.8183,1.2,"Small deltas","seagrass","Thalassia","Thalassia testudinum",38.8,7.5,0.672,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Perezoso","P.Th+Syr.1",9.746328,-82.8183,1.2,"Small deltas","seagrass","Thalassia","Thalassia testudinum, Syringodium filiforme",38,9.2,0.594,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Perezoso","P.Syr.1",9.746328,-82.8183,1.2,"Small deltas","seagrass","Syringodium","Syringodium filiforme",25.2,13.6,0.525,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Puerto Vargas","PV.Th.1",9.742292,-82.809881,1.5,"Small deltas","seagrass","Thalassia","Thalassia testudinum",5.7,8.4,0.378,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Punta Cahuita","PC.Th.1",9.750417,-82.815772,1.2,"Small deltas","seagrass","Thalassia","Thalassia testudinum",15.7,2.3,1.074,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Punta Cahuita","PC.Th.2",9.750417,-82.815772,1.2,"Small deltas","seagrass","Thalassia","Thalassia testudinum",NA,4.8,0.629,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Samper-Villareal_et_al_2022","Tropical Atlantic","Punta Cahuita","PC.BS.1",9.750417,-82.815772,1.2,"Small deltas","bare",NA,NA,32.1,6.3,0.615,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Trevathan-Tackett_et_al_2018","Tropical Atlantic","Johnson's Beach","B (block 4)",30.304206,-87.414075,NA,"Lagoons","bare",NA,NA,NA,5.6,0.123,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Trevathan-Tackett_et_al_2018","Tropical Atlantic","Johnson's Beach","TtC (block 4)",30.304073,-87.414395,NA,"Lagoons","seagrass","Thalassia","Thalassia testudinum",NA,5.5,0.405,2,0.59,0.08,23.88,3.24,22.4,6.8,22.4,6.8
+"Ruiz-Fernández_et_al_2020","Tropical Atlantic","La Deseada Creek","LTLD1",18.73555,-91.535656,0.7,"Lagoons","seagrass","Syringodium","Syringodium filiforme",49.1,NA,1.621,3,0.197,0.085,31.9,13.75,33,11,33,11
+"Ruiz-Fernández_et_al_2020","Tropical Atlantic","La Deseada Creek","LTLD2",18.731533,-91.540769,0.7,"Lagoons","seagrass","Halodule","Halodule wrightii",49.1,NA,2.228,2,0.098,0.044,21.78,9.84,25,19,25,19
+"Ruiz-Fernández_et_al_2020","Tropical Atlantic","La Deseada Creek","LTLD3",18.742958,-91.538181,0.7,"Lagoons","seagrass","Thalassia","Thalassia testudinum",28.5,NA,1.439,2,0.202,0.095,29.1,13.69,34,16,34,16
+"López-Mendoza_et_al_2020","Tropical Atlantic","Puerto Juarez","CRM1",21.216111,-86.801111,1,"Karst","seagrass","Thalassia","Thalassia testudinum",10.5,NA,0.319,3,0.527,0.278,16.81,8.86,17,12,17,12
+"López-Mendoza_et_al_2020","Tropical Atlantic","Wet & Wild","CRM2",21.024722,-86.811944,2,"Karst","seagrass","Thalassia","Thalassia testudinum",23.1,NA,1.367,3,0.774,0.486,105.8,66.49,95,40,95,40
+"López-Mendoza_et_al_2020","Tropical Atlantic","Punta Caracol","CRM3",20.896861,-86.851306,4,"Lagoons","seagrass","Thalassia","Thalassia testudinum",24.5,NA,0.904,2,0.426,0.056,38.48,5.06,38,11,38,11
+"López-Mendoza_et_al_2020","Tropical Atlantic","Reef Lagoon","CRM4",20.864222,-86.858194,3.5,"Lagoons","seagrass","Thalassia","Thalassia testudinum",11.2,NA,0.33,3,0.274,0.129,9.05,4.27,9,2.2,9,2.2
+"López-Mendoza_et_al_2020","Tropical Atlantic","Turtle Lagoon","CRM5",20.8625,-86.862889,4,"Lagoons","seagrass","Thalassia","Thalassia testudinum",18.3,NA,0.613,3,0.514,0.211,31.48,12.94,33,14,33,14
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Bay_Cross Bank","SF01",25.01058,-80.59208,0.5,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,3.931,2,0.747,0.059,293.54,23.2,NA,NA,293.54,23.2
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Bay_Russel Bank","SF03",25.0675,-80.627605,1.22,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,2.585,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Bay_Sprigger Bank","SF04",24.91213,-80.93812,0.5,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,2.079,2,0.332,0.045,69,9.39,NA,NA,69,9.39
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Gulf of Mexico","284",24.87675,-80.95845,1.8,"Karst","seagrass","Mixed persitent-intermediate","Thalassia testudinum, Syringodium filiforme",NA,NA,5.32,2,0.389,0.053,206.68,28.01,NA,NA,206.68,28.01
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","260",24.62598333,-81.41775,2.7,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,2.841,2,0.367,0.046,104.27,12.94,NA,NA,104.27,12.94
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Gulf of Mexico","296",24.78888333,-81.28768333,2,"Karst","seagrass","Syringodium","Syringodium filiforme",NA,NA,7.917,3,0.076,0.014,59.95,11.36,NA,NA,59.95,11.36
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","223",25.06021667,-80.42303333,2.4,"Karst","seagrass","Mixed persitent-intermediate","Thalassia testudinum, Syringodium filiforme",NA,NA,1.892,2,0.254,0.121,47.99,22.95,NA,NA,47.99,22.95
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","227",25.00161667,-80.4749,5.9,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,1.472,1,0.245,0.097,36.06,14.21,NA,NA,36.06,14.21
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","241",24.80311667,-80.81023333,3.2,"Karst","seagrass","Mixed persitent-intermediate","Thalassia testudinum, Syringodium filiforme",NA,NA,1.916,1,0.584,0.028,111.91,5.3,NA,NA,111.91,5.3
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","248",24.68591667,-80.98131667,9.1,"Karst","seagrass","Mixed persitent-intermediate","Thalassia testudinum, Syringodium filiforme",NA,NA,0.715,2,0.566,0.039,40.47,2.76,NA,NA,40.47,2.76
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","225",25.01345,-80.37795,NA,"Karst","seagrass","Mixed persitent-intermediate","Thalassia testudinum, Syringodium filiforme",NA,NA,0.758,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Gulf of Mexico","294",24.75333333,-81.17045,2.6,"Karst","seagrass","Syringodium","Syringodium filiforme",NA,NA,2.356,3,0.722,0.072,170,17.01,NA,NA,170,17.01
+"Krause_et_al_unpublished","Tropical Atlantic","Florida Keys Reefside","276",24.51746667,-81.6302,6,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,NA,NA,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S1_Bahamas",23.49614,-75.70761,2.3,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,7.7,0.589,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S2_Bahamas",23.53387,-75.80477,5.3,"Karst","seagrass","Mixed persitent-intermediate","Thalassia testudinum, Syringodium filiforme",NA,6.1,0.804,3,0.052,0.005,4.18,0.4,4,0.4,4,0.4
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S3_Bahamas",23.58456,-75.86002,3,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,8.5,0.618,3,1.31,0.11,80.99,6.8,81,7,81,7
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S5_Bahamas",23.74173,-76.07485,3.1,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,6.6,0.823,2,0.278,0.009,22.88,0.74,23,1,23,1
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S6_Bahamas",23.73557,-76.04701,4.5,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,9.6,0.623,3,0.24,0.017,14.95,1.06,20,1,20,1
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S7_Bahamas",23.7691,-76.10755,4.3,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,7.6,0.648,3,0.42,0.05,27.22,3.24,27,3,27,3
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S8_Bahamas",23.7831,-76.12758,3.8,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,7.4,1.254,2,0.268,0.011,33.61,1.38,34,1,34,1
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S9_Bahamas",23.72511,-76.026,5.5,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,8.3,0.561,2,0.37,0.02,20.76,1.12,21,1,21,1
+"Fu_et_al_2023","Tropical Atlantic","Exuma Cays","S10_Bahamas",23.72584,-76.03386,2.7,"Karst","seagrass","Thalassia","Thalassia testudinum",NA,9.3,0.59,3,0.65,0.08,38.36,4.72,38,5,38,5
+"Serrano_et_al_2021","Tropical Atlantic","Bahía Hooker","BHK 3",12.551281,-81.700339,0.5,"Lagoons","seagrass","Thalassia","Thalassia testudinum",30.2,4.6,2.164,3,0.48,0.02,103.86,4.33,164,8,103.86,4.33
+"Serrano_et_al_2021","Tropical Atlantic","Cotton Cay","CCAY 2",12.197362,-72.149083,2,"Small deltas","seagrass","Thalassia","Thalassia testudinum",17.7,8.9,1.054,3,0.57,0.02,60.1,2.11,195,6.4,60.1,2.11
+"Serrano_et_al_2021","Tropical Atlantic","Carrizal","CRZ 5 SFIL",10.32,-75.588056,0.6,"Small deltas","seagrass","Syringodium","Syringodium filiforme",18.8,12.4,0.518,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Serrano_et_al_2021","Tropical Atlantic","Mar Azul","MAZ 2",12.203022,-72.152019,0.5,"Small deltas","seagrass","Thalassia","Thalassia testudinum",47.8,8.2,1.677,3,0.59,0.05,98.96,8.39,167,15,98.96,8.39
+"Serrano_et_al_2021","Tropical Atlantic","Bahía Hondita","HON 6",11.317647,-74.133853,0.4,"Lagoons","seagrass","Thalassia","Thalassia testudinum",30.9,10.7,2.186,2,0.063,0.011,13.77,2.4,33.6,5.9,33.6,5.9
+"Martins_et_al_2025","Tropical Atlantic","Arguin Island","M09",20.60803,-16.44824,NA,"Arheic","seagrass","Cymodocea","Cymodocea nodosa",27.5,NA,0.548,3,0.258,NA,14.13,NA,10.3,1.5,10.3,1.5
+"Martins_et_al_2025","Tropical Atlantic","Arguin Island","M10",20.60796,-16.44855,NA,"Arheic","seagrass","Zostera","Zostera noltii",35.9,NA,0.947,3,0.182,NA,17.23,NA,12.3,5.9,12.3,5.9
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 48",-25.86352,113.4928,1.5,"Arheic","seagrass","Posidonia","Posidonia sinuosa",13.9,6.2,1.695,3,0.068,0.026,11.6,4.38,15,9,15,9
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 28",-25.88938333,113.8410333,3,"Arheic","seagrass","Mixed persistent","Posidonia australis, Amphibolis antarctica",19.6,0.3,2.036,1,0.139,0.01,28.3,2.04,27,3,27,3
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 35",-25.78701667,113.8516167,2,"Arheic","seagrass","Posidonia","Posidonia australis",22,2.8,2.442,3,0.105,0.008,25.68,1.9,25,3,25,3
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 20",-25.97473056,114.1240194,2.5,"Arheic","seagrass","Posidonia","Posidonia sinuosa",19.9,4.4,2.243,3,0.144,0.019,32.3,4.26,29,5,29,5
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 19",-25.96264909,114.1560692,1.5,"Arheic","seagrass","Amphibolis","Amphibolis spp",4.8,2.9,4.245,3,0.169,0.064,71.74,27.17,77,41,77,41
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 30",-25.88935072,113.8408585,4,"Arheic","seagrass","Mixed persistent","Posidonia australis, Amphibolis antarctica",24.7,0.8,6.434,2,0.193,0.016,124.37,10.02,123,14,123,14
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 37",-25.78699615,113.8518485,2,"Arheic","seagrass","Posidonia","Posidonia australis",33.4,3.4,3.22,1,0.145,0.016,46.69,5.15,45,7,45,7
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 50",-25.7779,113.4483333,1.5,"Arheic","seagrass","Posidonia","Posidonia australis",26.4,2.8,3.609,1,0.052,0.008,18.72,2.83,31,7,31,7
+"Cusack_et_al_2018","Tropical Indo-Pacific","Abu-Ali","AASGC1",27.26978,49.54546,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.758,3,0.209,0.062,15.82,4.7,16,4,16,4
+"Cusack_et_al_2018","Tropical Indo-Pacific","Abu-Ali","AASGC2",27.25976,49.57006,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,1.043,3,0.09,0.02,9.39,2.09,4.9,1.2,4.9,1.2
+"Cusack_et_al_2018","Tropical Indo-Pacific","Ecopark","RTSGC2",26.70883,50.1225,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.653,3,0.083,0.021,5.42,1.4,3.8,0.9,3.8,0.9
+"Cusack_et_al_2018","Tropical Indo-Pacific","Ecopark","RTSGC3",26.72047,49.99885,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.78,2,0.101,0.051,7.88,3.98,7,3,7,3
+"Cusack_et_al_2018","Tropical Indo-Pacific","Safaniya","SSGC1",27.97364,50.01003,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.557,2,0.34,0.04,18.93,2.23,19,2,19,2
+"Cusack_et_al_2018","Tropical Indo-Pacific","Safaniya","SSGC3",27.98142,48.78462,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.512,2,0.231,0.028,11.83,1.43,9,1.4,9,1.4
+"Cusack_et_al_2018","Tropical Indo-Pacific","Uqair","UQSGC2",25.72891,50.2299,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.572,2,0.156,0.057,8.93,3.29,6,2,6,2
+"Cusack_et_al_2018","Tropical Indo-Pacific","Uqair","UQSGC3",25.73403,50.22677,NA,"Arheic","seagrass","Mixed ephemeral","Halodule uninervis, Halophila stipulacea",NA,NA,0.634,3,0.156,0.057,9.89,3.64,6,2,6,2
+"Marbà_et_al_unpublished","Tropical Indo-Pacific","Lackshadweep_Kalpeni","KL1",10.071,73.638,0.3,"Lagoons","seagrass","Thalassia","Thalassia hemprichii",NA,NA,2.173,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Marbà_et_al_unpublished","Tropical Indo-Pacific","Lackshadweep_Kavaratti","KAV3",10.5473,72.62308333,0.7,"Lagoons","bare",NA,NA,NA,NA,1.513,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Marbà_et_al_unpublished","Tropical Indo-Pacific","Lackshadweep_Kadmat","KAD1",11.224059,72.77621,0.5,"Lagoons","bare",NA,NA,NA,NA,1.225,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Dahl_et_al_2022","Tropical Indo-Pacific","Stone Town","ZAN10",-6.14861,39.19984,NA,"Small deltas","seagrass","Thalassia","Thalassia hemprichii",NA,8.3,0.509,2,0.51,0.04,25.98,2.04,22,18,22,18
+"Dahl_et_al_2022","Tropical Indo-Pacific","Stone Town","ZAN13",-6.14496,39.2015,NA,"Small deltas","bare",NA,NA,NA,12.5,0.102,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Dahl_et_al_2022","Tropical Indo-Pacific","Mbweni","ZAN14",-6.21424,39.19947,NA,"Small deltas","seagrass","Thalassia","Thalassia hemprichii, Cymodocea nodosa",NA,8.7,0.705,1,0.45,0.02,31.72,1.41,25,10,25,10
+"Serrano_et_al_2019","Southern Oceans","Jurien Bay","CCC 54",-30.31229444,115.0005139,3.5,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",11,NA,5.841,1,0.125,0.009,73.02,5.26,NA,NA,73.02,5.26
+"Kaewsrikhaw_et_al_2026","Tropical Indo-Pacific","Bookon Bay","BK_BS",7.516402,99.294367,0.025,"Karst","bare",NA,NA,NA,NA,0.614,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Kaewsrikhaw_et_al_2026","Tropical Indo-Pacific","Koh Teab","KT_BS",10.858742,99.481405,0.55,"Small deltas","bare",NA,NA,NA,NA,1.657,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Kaewsrikhaw_et_al_2026","Tropical Indo-Pacific","Ban Bang Phat","PN_BS",8.335153,98.572438,0,"Karst","bare",NA,NA,NA,NA,1.158,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Kaewsrikhaw_et_al_2026","Tropical Indo-Pacific","Modtanoi","MTN_BS",7.302648,99.415895,0,"Karst","bare",NA,NA,NA,NA,0.703,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Kaewsrikhaw_et_al_2026","Tropical Indo-Pacific","Modtanoi","MTN_N",7.302648,99.415895,0,"Karst","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.624,3,0.286,0.058,17.86,3.61,18.36,3.2,18.36,3.2
+"Lavery_et_al_2023","Tropical Indo-Pacific","Sibu Tengah Island","SIB TENG C1",2.17939,104.0918,NA,"Karst","seagrass","Mixed intermediate-ephemeral","Halophila ovalis,
+Halodule uninervis, Cymodocea serrulata, Syringodium isoetifolium",NA,NA,0.074,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_2019","Southern Oceans","Port Pirie","A12",-33.11624,137.9668,2.5,"Arheic","seagrass","Posidonia","Posidonia australis",36,2,0.868,1,0.132,0.032,11.46,2.78,NA,NA,11.46,2.78
+"Lafratta_et_al_2019","Southern Oceans","Port Pirie","A15",-33.11624,137.9668,2.5,"Arheic","seagrass","Posidonia","Posidonia australis",42.9,6.3,1.606,1,0.069,0.012,11.05,1.86,NA,NA,11.05,1.86
+"Lafratta_et_al_2019","Southern Oceans","Port Pirie","A13",-33.11624,137.9668,2.5,"Arheic","seagrass","Posidonia","Posidonia australis",31.4,1.5,1.197,2,0.094,0.011,11.25,1.32,NA,NA,11.25,1.32
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP1",-33.11937222,138.0305556,0.5,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,5.847,2,0.063,0.006,36.84,3.51,NA,NA,36.84,3.51
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP2",-33.11160833,137.9908333,0.5,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.65,2,0.044,0.005,7.26,0.82,NA,NA,7.26,0.82
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP3",-33.13115833,137.9575,1,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,2.797,2,0.081,0.04,22.65,11.19,NA,NA,22.65,11.19
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP4",-33.1395,137.9514,1,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,2.424,3,0.08,0.007,19.39,1.7,NA,NA,19.39,1.7
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP5",-33.11994722,137.9208333,3,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.189,3,0.086,0.011,10.23,1.31,NA,NA,10.23,1.31
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP6",-33.14208333,137.9169444,2.5,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,4.386,3,0.174,0.011,76.32,4.82,NA,NA,76.32,4.82
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP7",-33.15731944,137.9044444,0.5,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,2.934,2,0.154,0.012,45.19,3.52,NA,NA,45.19,3.52
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP8",-33.13575833,137.8922222,2,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.266,2,0.11,0.04,13.93,5.06,NA,NA,13.93,5.06
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP9",-33.11246944,137.8863889,3,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.396,2,0.168,0.021,23.46,2.93,NA,NA,23.46,2.93
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP10",-33.13920833,137.8586111,5,"Arheic","seagrass","Zostera","Zostera marina",NA,NA,0.595,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP11",-33.16795278,137.8583333,1,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,2.374,3,0.102,0.014,24.21,3.32,NA,NA,24.21,3.32
+"Lafratta_et_al_2023","Southern Oceans","Port Pirie","PP12",-33.144833,137.858917,4,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.055,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_unpublished","Southern Oceans","Barker Inlet","A3",-34.77359,138.48843,0.5,"Lagoons","seagrass","Zostera","Zostera nigricaulis",52.6,NA,1.471,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_unpublished","Southern Oceans","Barker Inlet","A5",-34.71555,138.45372,9,"Lagoons","bare",NA,NA,7.1,NA,0.99,3,0.152,0.032,15.05,3.19,NA,NA,15.05,3.19
+"Marba_et_al_2015","Southern Oceans","Oyster Harbour","SAND 1",-34.972,117.97145,1.65,"Small deltas","bare",NA,NA,NA,0.7,5.377,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Marba_et_al_2015","Southern Oceans","Oyster Harbour","OLD MEADOW",-34.9714,117.9707,1.65,"Small deltas","seagrass","Posidonia","Posidonia australis",NA,2.8,6.27,2,0.04,0.002,25.37,1.25,26.4,0.8,26.4,0.8
+"Marba_et_al_unpublished","Southern Oceans","Puerto Aldea, Chile","PA_1",-30.29042,-71.608011,NA,"Arheic","seagrass","Zostera","Zostera chilensis",NA,NA,1.376,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Marba_et_al_unpublished","Southern Oceans","Puerto Aldea, Chile","PA_2",-30.29042,-71.608011,NA,"Arheic","seagrass","Zostera","Zostera chilensis",NA,NA,2.013,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_2020","Southern Oceans","Whyalla","3B",-32.99817,137.6211111,1,"Arheic","bare",NA,NA,2.6,NA,0.606,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_2020","Southern Oceans","Whyalla","6Rc",-32.99817,137.62118,1,"Arheic","seagrass","Posidonia","Posidonia australis",3.6,NA,0.603,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lafratta_et_al_2020","Southern Oceans","Whyalla","3Rs",-32.97958,137.67195,5,"Arheic","seagrass","Posidonia","Posidonia australis, Posidonia sinuosa",NA,NA,0.935,3,0.143,0.078,13.37,7.29,15,8,15,8
+"Serrano_et_al_2019","Southern Oceans","Princess Royal Harbour","#AG",-35.07081522,117.8905148,1.5,"Small deltas","seagrass","Posidonia","Posidonia australis",28.1,NA,5.781,1,0.035,0.002,20.41,0.96,NA,NA,20.41,0.96
+"Serrano_et_al_2019","Southern Oceans","Oyster Harbour","#V",-35,118,1.5,"Small deltas","seagrass","Posidonia","Posidonia australis",20.2,3.4,2.773,1,0.07,0.012,19.42,3.41,NA,NA,19.42,3.41
+"Serrano_et_al_2019","Southern Oceans","Botany Bay","#BK",-34.00942124,151.1882595,2.5,"Tidal systems","seagrass","Posidonia","Posidonia australis",19.3,NA,0.98,2,0.246,0.031,24.09,3.06,NA,NA,24.09,3.06
+"Serrano_et_al_2019","Southern Oceans","Rottnest Island","CCC 2",-32.00215,115.556075,3,"Small deltas","seagrass","Mixed persistent","Posidonia sinuosa, Amphibolis griffithii",4.4,NA,0.75,1,0.107,0.027,8.02,2.02,NA,NA,8.02,2.02
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 84",-32.17065,115.7563,9,"Small deltas","bare",NA,NA,12.7,5,0.633,3,0.604,0.103,38.2,6.51,45,8,45,8
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 86",-32.19383333,115.7478167,6,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",8.5,1.7,1.407,2,0.275,0.046,38.7,6.47,29,5,29,5
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 92",-32.18668,115.7737,2,"Small deltas","bare",NA,NA,0.8,8.8,0.069,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CS1",-32.15861667,115.7398833,9,"Small deltas","bare",NA,NA,11.7,2.8,1.35,3,0.486,0.12,65.59,16.25,82,20,82,20
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 89",-32.19785,115.7551,9,"Small deltas","bare",NA,NA,30.1,4.7,0.621,3,0.453,0.095,28.13,5.9,29,6,29,6
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 87",-32.19308,115.7474,6,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",8.8,2.2,1.28,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Salinas_et_al_unpublished","Southern Oceans","Waychincup","CS1_W",-34.89361111,118.3327778,2,"Small deltas","seagrass","Posidonia","Posidonia australis",17,NA,2.561,2,0.111,0.017,28.49,4.47,NA,NA,28.49,4.47
+"Salinas_et_al_unpublished","Southern Oceans","Waychincup","CS2_W",-34.89361111,118.3330556,2,"Small deltas","seagrass","Posidonia","Posidonia australis",12.8,NA,1.918,3,0.096,0.018,18.45,3.52,NA,NA,18.45,3.52
+"Serrano_et_al_unpublished","Southern Oceans","Oyster Harbour","DE1",-34.967067,117.9612,2,"Small deltas","seagrass","Posidonia","Posidonia australis",39.7,4.6,5.995,3,0.019,0.002,11.19,1.33,NA,NA,11.19,1.33
+"Serrano_et_al_unpublished","Southern Oceans","Port Pirie","DE2",-33.11937222,138.0305556,2,"Arheic","seagrass","Posidonia","Posidonia australis",75.3,2.8,5.069,1,0.045,0.011,22.81,5.58,NA,NA,22.81,5.58
+"Serrano_et_al_2016a","Southern Oceans","Oyster Harbour","#F",-34.98088333,117.9594546,1.5,"Small deltas","seagrass","Posidonia","Posidonia australis",3.5,2,2.006,2,0.062,0.003,12.44,0.6,NA,NA,12.44,0.6
+"Serrano_et_al_2016b","Southern Oceans","Thomson Bay, Rottnest","16",-31.99897222,115.5450333,2,"Small deltas","seagrass","Mixed persistent","Posidonia sinuosa, Amphibolis griffithii",NA,NA,1.976,1,0.163,0.009,32.21,1.78,33.9,2.9,33.9,2.9
+"Serrano_et_al_2016b","Southern Oceans","Stark Bay, Rottnest","72",-32.00593889,115.4860694,3,"Small deltas","seagrass","Mixed persistent","Posidonia sinuosa, Amphibolis griffithii",NA,NA,0.917,3,0.226,0.065,20.75,5.95,33.6,9.9,33.6,9.9
+"Serrano_et_al_2016c","Southern Oceans","Garden Island","M",-32.15988889,115.6712222,2,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",1.3,3.5,2.886,3,0.191,0.072,55.25,20.92,44.9,6.5,44.9,6.5
+"Serrano_et_al_2016c","Southern Oceans","Garden Island","J",-32.15815325,115.6715521,4,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",1.3,1.5,2.465,3,0.15,0.053,37.04,13.06,34.3,7.1,34.3,7.1
+"Serrano_et_al_2016c","Southern Oceans","Garden Island","K",-32.15823108,115.6726723,6,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",2.9,3.6,1.176,2,0.103,0.045,12.11,5.29,11.8,3.5,11.8,3.5
+"Serrano_et_al_2016c","Southern Oceans","Garden Island","P",-32.1599015,115.6717469,8,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",4.6,5.8,1.34,2,0.102,0.014,13.66,1.88,11.4,1,11.4,1
+"Serrano_et_al_2020","Southern Oceans","Cockburn Sound","CCC 90",-32.27095,115.7037167,2,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",19.2,1.8,3.458,1,0.136,0.018,47.03,6.23,72,8.6,47.03,6.23
+"Serrano_et_al_2020","Southern Oceans","Cockburn Sound","CCC 90",-32.27095,115.7037167,2,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",19.2,1.8,3.458,1,0.136,0.018,47.03,6.23,16,3.3,47.03,6.23
+"Lavery_et_al_2019","Southern Oceans","Port Broughton","PB4",-33.64451,137.76841,6,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,0.876,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lavery_et_al_2019","Southern Oceans","Port Broughton","PB5",-33.64451,137.76841,6,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.676,2,0.124,0.033,20.78,5.53,NA,NA,20.78,5.53
+"Lavery_et_al_2019","Southern Oceans","Port Broughton","PB6",-33.64451,137.76841,6,"Arheic","seagrass","Posidonia","Posidonia australis",NA,NA,1.514,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lavery_et_al_2019","Southern Oceans","Adeilade, Semaphore","AS4",-34.86016,138.45275,NA,"Lagoons","seagrass","Posidonia","Posidonia sinuosa",NA,NA,0.657,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lavery_et_al_2019","Southern Oceans","Adeilade, Semaphore","AS5",-34.86016,138.45275,NA,"Lagoons","seagrass","Posidonia","Posidonia sinuosa",NA,NA,0.445,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Lavery_et_al_2019","Southern Oceans","Adeilade, Semaphore","AS6",-34.86016,138.45275,NA,"Lagoons","seagrass","Posidonia","Posidonia sinuosa",NA,NA,0.688,3,NA,NA,NA,NA,NA,NA,NA,NA
+"Sanders_et_al_2019","Southern Oceans","Wallis Lake","Wallis Posidonia",-32.265096,152.485299,1,"Tidal systems","seagrass","Posidonia","Posidonia australis",NA,4.4,1.033,3,0.704,0.284,72.73,29.35,66,35,66,35
+"Sanders_et_al_2019","Southern Oceans","Wallis Lake","Wallis Ruppia",-32.265096,152.485299,1,"Tidal systems","seagrass","Ruppia","Ruppia megacarpa",NA,1.9,4.897,3,0.248,0.052,121.24,25.38,114,37,114,37
+"Sanders_et_al_2019","Southern Oceans","Wallis Lake","Wallis Holophila",-32.265096,152.485299,1,"Tidal systems","seagrass","Halophila","Halophila ovalis",NA,3.4,0.398,3,0.878,0.312,34.94,12.4,34,15,34,15
+"Sanders_et_al_2019","Southern Oceans","Wallis Lake","Wallis Zostera",-32.265096,152.485299,1,"Tidal systems","seagrass","Zostera","Zostera capricorni",NA,-4.2,3.217,1,0.179,0.028,57.51,8.85,57,13,57,13
+"Sanders_et_al_2019","Southern Oceans","Camden Heaven","Camdon Haven Ruppia",-31.646443,152.808703,1,"Tidal systems","seagrass","Ruppia","Ruppia megacarpa",NA,5.3,2.18,2,0.129,0.016,28.2,3.52,27,6,27,6
+"Sanders_et_al_2019","Southern Oceans","Camden Heaven","Camdon Haven Zostera",-31.646443,152.808703,1,"Tidal systems","seagrass","Zostera","Zostera capricorni",NA,4.8,2.17,2,0.161,0.135,34.96,29.37,34,28,34,28
+"Sanders_et_al_2019","Southern Oceans","Camden Heaven","Camdon Haven Holophila",-31.646443,152.808703,1,"Tidal systems","seagrass","Halophila","Halophila ovalis",NA,4.5,2.279,1,0.071,0.006,16.16,1.47,16,3,16,3
+"Sanders_et_al_2019","Southern Oceans","Hastings","Hastings Holophila",-31.37537,152.889249,1,"Small deltas","seagrass","Halophila","Halophila ovalis",NA,NA,1.927,3,0.683,0.179,131.59,34.42,130,40,130,40
+"Oreska_et_al_2017","North Atlantic","South Bay","2B",37.267338,-75.826837,0.7,"Tidal systems","bare",NA,NA,NA,3.7,0.304,4,0,NA,NA,NA,NA,NA,0,NA
+"Greiner_et_al_2013","North Atlantic","South Bay","SBBare5",37.265,-75.813889,1.25,"Tidal systems","bare",NA,NA,NA,NA,0.349,4,0,NA,NA,NA,NA,NA,0,NA
+"Greiner_et_al_2013","North Atlantic","Hog Island Bay","HIBare6",37.265,-75.813889,1.25,"Tidal systems","bare",NA,NA,NA,NA,0.601,4,0,NA,NA,NA,NA,NA,0,NA
+"Leiva-Dueñas_et_al_2023","North Atlantic","Ydre","Nibe_outside_vegetated_dated",57.06220341,9.685693557,1.3,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,5,1.155,4,0,NA,NA,NA,0,NA,0,NA
+"Leiva-Dueñas_et_al_2023","North Atlantic","Gjøl","Nibe_inside_vegetated_dated",57.01785533,9.589725026,1.1,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,5.9,0.384,4,0,NA,NA,NA,0,NA,0,NA
+"Leiva-Dueñas_et_al_2023","North Atlantic","Horsens","Horsens_outside_vegetated_dated",55.81536291,10.05737539,1.25,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,10.1,0.354,4,0,NA,NA,NA,0,NA,0,NA
+"Leiva-Dueñas_et_al_2023","North Atlantic","Horsens","Horsens_inside_vegetated_dated",55.87401083,10.03018462,1.35,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,8.8,0.254,4,0,NA,NA,NA,0,NA,0,NA
+"Leiva-Dueñas_et_al_2023","North Atlantic","Lunkebugten","SouthFunen_outside_vegetated_dated",54.99685329,10.66857222,1.1,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,6.1,0.181,4,0,NA,NA,NA,0,NA,0,NA
+"Dahl_et_al_2023","North Atlantic","Västra Korsvik","Västra Korsvik",58.4269432,11.6593685,0.8,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,12.2,0.743,4,0,NA,NA,NA,NA,NA,0,NA
+"Prentice_et_al_2019","North Pacific","Goose SW","GS1",51.92279,-128.465,3.56,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",0.2,8.6,0.226,4,0,NA,NA,NA,NA,NA,0,NA
+"Short_et_al_2017","North Pacific","Dumas Bay","DB1",47.522,-122.508,0,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",20,11.4,0.141,4,0,NA,NA,NA,NA,NA,0,NA
+"Short_et_al_2017","North Pacific","Neill Point","NP1",47.334,-122.491,0,"Fjords and fjaerds","seagrass","Zostera","Zostera marina",NA,11.4,0.342,4,0,NA,NA,NA,NA,NA,0,NA
+"Lutz_2018","North Pacific","Samish Bay","s2b",48.59956389,-122.50275,0.75,"Tidal systems","seagrass","Zostera","Zostera marina",10.4,NA,0.289,4,0,NA,NA,NA,NA,NA,0,NA
+"Lutz_2018","North Pacific","Skagit Bay","sk2b",48.32824722,-122.5015389,0.3,"Tidal systems","bare",NA,NA,16.1,NA,0.266,4,0,NA,NA,NA,NA,NA,0,NA
+"Lutz_2018","North Pacific","Skagit Bay","sk3a",48.30213333,-122.4481167,-0.52,"Tidal systems","seagrass","Zostera","Zostera marina",12.7,NA,0.423,4,0,NA,NA,NA,NA,NA,0,NA
+"Fu_et_al_2020","Tropical Indo-Pacific","Shabei, Guangxi","S10",21.536,109.6366,NA,"Tidal systems","seagrass","Halophila","Halophila ovalis",NA,NA,0.149,4,0,NA,NA,NA,NA,NA,0,NA
+"Fu_et_al_2020","Tropical Indo-Pacific","Lingshui Bay, Hainan","S13",18.4117,110.014,NA,"Small deltas","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.07,4,0,NA,NA,NA,7,NA,0,NA
+"Mazarrasa_et_al_2017","Mediterranean","Soller","So 01",39.794458,2.685133,11,"Small deltas","seagrass","Posidonia","Posidonia oceanica",4.8,5.8,0.839,4,0,NA,NA,NA,NA,NA,0,NA
+"Wesselmann_et_al_2021","Mediterranean","Maridati","CREC8",35.22183,26.2731,5.5,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",NA,NA,0.05,4,0,NA,NA,NA,NA,NA,0,NA
+"Wesselmann_et_al_2021","Mediterranean","Limassol","XILIC6",34.70717,33.12324,3.5,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",NA,NA,0.447,4,0,NA,NA,NA,NA,NA,0,NA
+"Wesselmann_et_al_2021","Mediterranean","Limassol","XILICX",34.70717,33.12324,3.5,"Small deltas","seagrass","Cymodocea","Cymodocea nodosa",NA,18.6,0.117,4,0,NA,NA,NA,NA,NA,0,NA
+"Gonneea_et_al_2004","Tropical Atlantic","Chelem Lagoon, Yucatan, Mexico","Chelem_80",21.2746,-89.6863,NA,"Lagoons","seagrass","Halodule","Halodule wrightii",NA,7.1,3.518,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2021","Tropical Atlantic","Carrizal","CRZ 1.4",10.379444,-75.572778,0.6,"Small deltas","seagrass","Thalassia","Thalassia testudinum",23.2,10.9,0.46,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2021","Tropical Atlantic","Musichi","MUS 2",10.365833,-75.547222,1,"Small deltas","seagrass","Thalassia","Thalassia testudinum",17.3,13.7,0.558,4,0,NA,NA,NA,NA,NA,0,NA
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 46",-25.6914481,113.5986449,2.5,"Arheic","seagrass","Amphibolis","Amphibolis antarctica",2,3.8,0.524,4,0,NA,NA,NA,NA,NA,0,NA
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 45",-25.62091667,113.5897167,1.5,"Arheic","seagrass","Amphibolis","Posidonia spp, Amphibolis spp",14.5,0.8,1.234,4,0,NA,NA,NA,NA,NA,0,NA
+"Arias-Ortiz_et_al_2018","Southern Oceans","Shark Bay","CCC 40",-26.05468333,113.3972,2,"Arheic","seagrass","Amphibolis","Amphibolis antarctica",8.4,1.9,1.167,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG02",-13.496236,48.487275,0.9,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.903,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG04",-13.507461,48.493639,2.4,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.871,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG05",-13.500467,48.4923,2.2,"Tidal systems","bare",NA,NA,NA,NA,0.25,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG08",-13.503303,48.471422,0,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,1.181,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG10",-13.520853,48.4497,NA,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.608,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG11",-13.511039,48.456319,NA,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,1.335,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG16",-13.527111,48.504694,0,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.695,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG22",-13.509867,48.46645,3,"Tidal systems","seagrass","Enhalus","Enhalus acoroides",NA,NA,0.926,4,0,NA,NA,NA,NA,NA,0,NA
+"Asplund_et_al_2021","Tropical Indo-Pacific","Tsimipaika Bay","MDG24",-13.509986,48.458261,2.8,"Tidal systems","bare",NA,NA,NA,NA,0.524,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Thuwal Island","T1",22.281292,39.085336,1,"Arheic","seagrass","Halophila","Halophila stipulacea",52.6,11.1,0.241,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Economic City","EC2",22.3942,39.13118,0.25,"Arheic","seagrass","Thalassia","Thalassia hemprichii",44.2,4.3,0.725,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Economic City","EC10",22.38075,39.13157,0.25,"Arheic","seagrass","Thalassodendron","Thalassodendron ciliatum",11.2,7.9,0.214,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Economic City","EC6",22.39668,39.1306,3,"Arheic","seagrass","Enhalus","Enhalus acoroides",37.6,7.3,0.321,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Economic City","EC5",22.38075,39.13157,1.5,"Arheic","seagrass","Enhalus","Enhalus acoroides",47.9,7.2,0.455,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Khor Alkharar","KA1",22.93375,38.88023,0.25,"Arheic","seagrass","Halodule","Halodule uninervis",11.7,4.8,0.173,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Petro Rabigh","PR1",22.75352,39.01135,0.25,"Arheic","seagrass","Thalassodendron","Thalassodendron ciliatum",36.5,11.9,0.145,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Khor Alkharar","KA9",22.93377,38.88147,3,"Arheic","seagrass","Halophila","Halophila stipulacea",60.8,6.5,0.45,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2018","Tropical Indo-Pacific","Khor Alkharar","KA7",22.93143,38.88913,7,"Arheic","seagrass","Halophila","Halophila stipulacea",43.7,7.1,0.369,4,0,NA,NA,NA,NA,NA,0,NA
+"Kaewsrikhaw_et_al_2026","Tropical Indo-Pacific","Ban Bang Phat","PN_N",8.335153,98.572438,0,"Karst","seagrass","Enhalus","Enhalus acoroides",NA,NA,1.44,4,0,NA,NA,NA,NA,NA,0,NA
+"Lavery_et_al_2023","Tropical Indo-Pacific","Setindan","SET C3",2.4749,103.83575,NA,"Karst","seagrass","Mixed persitent-intermediate-ephemeral","Cymodocea rotundata, Cymodoce serrulata, Enhalus acoroides, Halodule
+uninervis, Halophila pinifolia, Halophila ovalis, Thalassia hemprichii",NA,NA,0.362,4,0,NA,NA,NA,NA,NA,0,NA
+"Lafratta_et_al_unpublished","Southern Oceans","Barker Inlet","A1",-34.71692,138.4558333,8,"Lagoons","seagrass","Posidonia","Posidonia sinuosa",3.5,NA,1.123,4,0,NA,NA,NA,NA,NA,0,NA
+"Lafratta_et_al_unpublished","Southern Oceans","Barker Inlet","A2",-34.71692,138.4558333,8,"Lagoons","seagrass","Posidonia","Posidonia sinuosa",6.7,NA,1.11,4,0,NA,NA,NA,NA,NA,0,NA
+"Lafratta_et_al_2020","Southern Oceans","Whyalla","1Rs",-32.97958,137.67195,1,"Arheic","seagrass","Posidonia","Posidonia australis, Posidonia sinuosa",4.1,NA,0.375,4,0,NA,NA,NA,NA,NA,0,NA
+"Lafratta_et_al_2020","Southern Oceans","Whyalla","3Rc",-33.00828,137.60947,1,"Arheic","seagrass","Posidonia","Posidonia australis",3.7,NA,0.49,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2019","Southern Oceans","Rottnest Island","CCC 6",-32.01621,115.5314,2,"Small deltas","seagrass","Amphibolis","Amphibolis griffithii",1.9,NA,0.907,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2019","Southern Oceans","Rottnest Island","CCC 9",-31.98873,115.5172,4,"Small deltas","seagrass","Posidonia","Posidonia australis",3,NA,1.172,4,0,NA,NA,NA,NA,NA,0,NA
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 77",-32.1359,115.7505,4,"Small deltas","seagrass","Posidonia","Posidonia sinuosa",1.6,1.6,0.516,4,0,NA,NA,NA,NA,NA,0,NA
+"Salinas_et_al_2020","Southern Oceans","Cockburn Sound","CCC 81",-32.19786667,115.7547833,9,"Small deltas","bare",NA,NA,2.1,2.3,0.319,4,0,NA,NA,NA,NA,NA,0,NA
+"Serrano_et_al_2016c","Southern Oceans","Cockburn Sound","Q",-32.15,115.6666667,4,"Small deltas","bare",NA,NA,0,9.1,0.064,4,0,NA,NA,NA,NA,NA,0,NA
+"Lavery_et_al_2019","Southern Oceans","Adeilade, Semaphore","AS1",-34.85359,138.45872,NA,"Lagoons","bare",NA,NA,NA,NA,0.162,4,0,NA,NA,NA,NA,NA,0,NA
+"Lavery_et_al_2019","Southern Oceans","Adeilade, Semaphore","AS2",-34.85359,138.45872,NA,"Lagoons","bare",NA,NA,NA,NA,0.116,4,0,NA,NA,NA,NA,NA,0,NA
+"Lavery_et_al_2019","Southern Oceans","Adeilade, Semaphore","AS3",-34.85359,138.45872,NA,"Lagoons","bare",NA,NA,NA,NA,0.162,4,0,NA,NA,NA,NA,NA,0,NA

@@ -53,7 +53,7 @@ cores <- plots_raw %>%
          salinity_class = assignSalinityClass(salinity),
          salinity_method = ifelse(!is.na(salinity_class), "measurement", NA),
          vegetation_class = ifelse(habitat == "mangrove", "forested", "seagrass")) %>% 
-  select(-c(transect_id, plot_id, section_n, pH, ORP, tree_count, dominant_species, 
+  select(-c(transect_id, section_n, pH, ORP, tree_count, dominant_species, 
             salinity, protection_status, protection_notes, ecosystem_health, ecotype,
             inundation_notes, plot_notes, contains("_carbon")))
 
@@ -102,9 +102,11 @@ plant <- biomass_raw %>%
          plant_organic_matter_total = biomass_total, # MgC ha-1
          plant_organic_carbon_total = biomass_total_carbon) %>% # MgC ha-1
   mutate(plot_id = str_c(site_id, transect_id, plot_id, sep = "_"),
-         plot_area_ha = pi*(plot_radius^2),
+         plot_area_ha = plotAreaHa(plot_radius),
          tree_height_m = tree_height/100,
-         canopy_width_d1_m = canopy_width/100
+         canopy_width_d1_m = canopy_width/100,
+         dead_decay_class = case_when(!is.na(dead_decay_class) ~ paste0("dc", dead_decay_class),
+                                      is.na(dead_decay_class) ~ NA)
          # aboveground_carbon_conversion = 0.48,
          # belowground_carbon_conversion = 0.39
          # canopy_width_unit = ifelse(!is.na(canopy_width), "centimeter", NA)
@@ -149,21 +151,21 @@ sort(unique(species$species_code))
 
 depthseries <- depthseries_raw %>% 
   mutate(method_id = "single set of methods",
+         plot_id = str_c(site_id, transect_id, plot_id, sep = "_"),
          fraction_organic_matter = soil_organic_matter/100,
          fraction_carbon = soil_organic_carbon/100) %>% 
-  select(-c(transect_id, plot_id, contains("carbon_density"), contains("carbon_stock"), contains("soil_"))) %>% 
+  select(-c(transect_id, contains("carbon_density"), contains("carbon_stock"), contains("soil_"))) %>% 
   select(study_id, site_id, method_id, everything())
 
 # depthseries <- reorderColumns("depthseries", depthseries)
 
 
-
 ## 2. QAQC ####
 
 ## Mapping
-leaflet(cores) %>%
+leaflet(plots) %>%
     addTiles() %>% 
-    addCircleMarkers(lng = ~longitude, lat = ~latitude, radius = 3, label = ~core_id)
+    addCircleMarkers(lng = ~longitude, lat = ~latitude, radius = 3, label = ~site_id)
 
 ## Table testing
 table_names <- c("methods", "cores", "depthseries", "species")
@@ -181,13 +183,11 @@ testUniqueCores(cores)
 testUniqueCoords(cores) # there are two, the seagrass cores share coordinates with mangrove sites
 
 # test relational structure of data tables
-testIDs(cores, depthseries, by = "site")
-testIDs(cores, depthseries, by = "core")
+testIDs(plant, depthseries, id_var = "plot_id")
 
 # test numeric attribute ranges
 fractionNotPercent(depthseries)
-      #testNumericCols(depthseries)
-test <- test_numeric_vars(depthseries) ##testNumericCols producing error message 
+test <- testNumericCols(depthseries) ##testNumericCols producing error message 
 # testNumericCols(depthseries)
 
 ## 3. Write Curated Data ####
@@ -216,7 +216,7 @@ study_citation <- bind_rows(release_bib, pub_bib) %>%
 # Morrissette_bib <- study_citation %>% select(-study_id, -publication_type) %>%   
 #                   column_to_rownames("bibliography_id")
 
-write_csv(study_citation, "data/primary_studies/Morrissette_et_al_2023/derivative/Morrissette_et_al_2023_study_citations.csv")
+write_csv(study_citation, "data/primary_studies/Morrissette_et_al_2023/derivative/Morrissette_et_al_2023_plants.csv")
 # WriteBib(as.BibEntry(Morrissette_bib), "data/primary_studies/Morrissette_et_al_2023/derivative/Morrissette_et_al_2023.bib")
 
 # link to bibtex guide

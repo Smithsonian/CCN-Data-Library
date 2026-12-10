@@ -1,0 +1,3293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="6794ccb1-ca4c-463a-bb3b-98e4b0b519f9" system="uuid" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <dataset>
+    <title>Global dataset of seagrass sediment organic carbon burial rates and associated sediment depth-series data</title>
+    <creator>
+      <individualName>
+        <givenName>Ariane</givenName>
+        <surName>Arias-Ortiz</surName>
+      </individualName>
+      <electronicMailAddress>ariane.arias@uab.cat</electronicMailAddress>
+    </creator>
+    <associatedParty>
+      <individualName>
+        <givenName>Ariane</givenName>
+        <surName>Arias-Ortiz</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Anna</givenName>
+        <surName>Lafratta</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Phil</givenName>
+        <surName>Colarusso</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>James W.</givenName>
+        <surName>Fourqurean</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Chuancheng</givenName>
+        <surName>Fu</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Hilary</givenName>
+        <surName>Kennedy</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Johannes R.</givenName>
+        <surName>Krause</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Paul S.</givenName>
+        <surName>Lavery</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Carmen</givenName>
+        <surName>Leiva-Dueñas</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Nuria</givenName>
+        <surName>Marbà</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Miguel A.</givenName>
+        <surName>Mateo</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Inés</givenName>
+        <surName>Mazarrasa</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Dimitris</givenName>
+        <surName>Poursanidis</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Cristian</givenName>
+        <surName>Salinas</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Oscar</givenName>
+        <surName>Serrano</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Milica</givenName>
+        <surName>Stankovic</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Nerea</givenName>
+        <surName>Piñeiro-Juncal</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Axel</givenName>
+        <surName>Werner</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Marlene</givenName>
+        <surName>Wesselmann</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Carlos M.</givenName>
+        <surName>Duarte</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Jordi</givenName>
+        <surName>Garcia-Orellana</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Pere</givenName>
+        <surName>Masqué</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Dhivya</givenName>
+        <surName>Nair</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Fairul Izmal</givenName>
+        <surName>Jamal Hisne</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Jol Ern</givenName>
+        <surName>Ng</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Louisa</givenName>
+        <surName>Ponnampalam</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Carolyn</givenName>
+        <surName>Prentice</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Mira</givenName>
+        <surName>Lutz</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Martin</givenName>
+        <surName>Dahl</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Martin</givenName>
+        <surName>Gullström</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Maria E.</givenName>
+        <surName>Asplund</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Mats</givenName>
+        <surName>Björk</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Rashid</givenName>
+        <surName>Ismail</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Liberatus</givenName>
+        <surName>D Lyimo</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Kenta</givenName>
+        <surName>Watanabe</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Jimena</givenName>
+        <surName>Samper-Villarreal</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <pubDate>2026</pubDate>
+    <abstract>
+Open-source synthesis of sediment depth-series data from seagrass ecosystems worldwide, including sediment organic carbon and nitrogen contents, dry bulk density and grain size, bulk stable isotopes of carbon and nitrogen, and 210Pb specific activity profiles. The dataset also contains derived sedimentation rates and organic carbon burial estimates, together with ancillary information on seagrass species, bioregions, and nearshore coastal settings. Data were collected from 332 sediment cores spanning both vegetated (seagrass-present) and unvegetated sediments, together with associated metadata standardized for use across multiple programming languages. This dataset accompanies the manuscript 'Seagrass sediment organic carbon burial rates are globally significant' (Arias-Ortiz et al., 2026) and is intended as a community resource for blue carbon, Earth system, and environmental science research.
+</abstract>
+    <keywordSet>
+      <keyword>seagrass</keyword>
+      <keyword>organic carbon burial</keyword>
+      <keyword>sediment</keyword>
+      <keyword>organic carbon</keyword>
+      <keyword>sediment accumulation</keyword>
+      <keyword>Pb-210</keyword>
+      <keyword>global synthesis</keyword>
+      <keyword>blue carbon</keyword>
+    </keywordSet>
+    <intellectualRights>This dataset is listed under a Creative Commons BY 4.0 and can be used with attribution. https://creativecommons.org/licenses/by/4.0/</intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Abu-Ali</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>49.54546</westBoundingCoordinate>
+          <eastBoundingCoordinate>49.57006</eastBoundingCoordinate>
+          <northBoundingCoordinate>27.26978</northBoundingCoordinate>
+          <southBoundingCoordinate>27.25976</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Adeilade, Semaphore</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>138.45275</westBoundingCoordinate>
+          <eastBoundingCoordinate>138.45872</eastBoundingCoordinate>
+          <northBoundingCoordinate>-34.85359</northBoundingCoordinate>
+          <southBoundingCoordinate>-34.86016</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Aguamarga</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-1.93345</westBoundingCoordinate>
+          <eastBoundingCoordinate>-1.9316</eastBoundingCoordinate>
+          <northBoundingCoordinate>36.937683</northBoundingCoordinate>
+          <southBoundingCoordinate>36.933167</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Alfacs</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>0.6155</westBoundingCoordinate>
+          <eastBoundingCoordinate>0.6155</eastBoundingCoordinate>
+          <northBoundingCoordinate>40.59065</northBoundingCoordinate>
+          <southBoundingCoordinate>40.59065</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ameralik</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-50.727029</westBoundingCoordinate>
+          <eastBoundingCoordinate>-50.727029</eastBoundingCoordinate>
+          <northBoundingCoordinate>64.18667</northBoundingCoordinate>
+          <southBoundingCoordinate>64.18667</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Amvrakikos Gulf</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>20.808611</westBoundingCoordinate>
+          <eastBoundingCoordinate>20.808611</eastBoundingCoordinate>
+          <northBoundingCoordinate>38.948056</northBoundingCoordinate>
+          <southBoundingCoordinate>38.948056</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Arguin Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-16.44855</westBoundingCoordinate>
+          <eastBoundingCoordinate>-16.44824</eastBoundingCoordinate>
+          <northBoundingCoordinate>20.60803</northBoundingCoordinate>
+          <southBoundingCoordinate>20.60796</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bahía Hondita</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-74.133853</westBoundingCoordinate>
+          <eastBoundingCoordinate>-74.133853</eastBoundingCoordinate>
+          <northBoundingCoordinate>11.317647</northBoundingCoordinate>
+          <southBoundingCoordinate>11.317647</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bahía Hooker</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-81.700339</westBoundingCoordinate>
+          <eastBoundingCoordinate>-81.700339</eastBoundingCoordinate>
+          <northBoundingCoordinate>12.551281</northBoundingCoordinate>
+          <southBoundingCoordinate>12.551281</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bajos de Roquetas</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-2.588917</westBoundingCoordinate>
+          <eastBoundingCoordinate>-2.588917</eastBoundingCoordinate>
+          <northBoundingCoordinate>36.787639</northBoundingCoordinate>
+          <southBoundingCoordinate>36.787639</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bajos del Alquian</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-2.385667</westBoundingCoordinate>
+          <eastBoundingCoordinate>-2.385667</eastBoundingCoordinate>
+          <northBoundingCoordinate>36.823183</northBoundingCoordinate>
+          <southBoundingCoordinate>36.823183</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ban Bang Phat</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>98.572438</westBoundingCoordinate>
+          <eastBoundingCoordinate>98.572438</eastBoundingCoordinate>
+          <northBoundingCoordinate>8.335153</northBoundingCoordinate>
+          <southBoundingCoordinate>8.335153</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Barker Inlet</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>138.45372</westBoundingCoordinate>
+          <eastBoundingCoordinate>138.48843</eastBoundingCoordinate>
+          <northBoundingCoordinate>-34.71555</northBoundingCoordinate>
+          <southBoundingCoordinate>-34.77359</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bognæs</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>12.01412</westBoundingCoordinate>
+          <eastBoundingCoordinate>12.01412</eastBoundingCoordinate>
+          <northBoundingCoordinate>55.70641</northBoundingCoordinate>
+          <southBoundingCoordinate>55.70641</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Bookon Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>99.294367</westBoundingCoordinate>
+          <eastBoundingCoordinate>99.294367</eastBoundingCoordinate>
+          <northBoundingCoordinate>7.516402</northBoundingCoordinate>
+          <southBoundingCoordinate>7.516402</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Boston Harbour</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.96194</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.96194</eastBoundingCoordinate>
+          <northBoundingCoordinate>42.32802</northBoundingCoordinate>
+          <southBoundingCoordinate>42.32802</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Botany Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>151.1882595</westBoundingCoordinate>
+          <eastBoundingCoordinate>151.1882595</eastBoundingCoordinate>
+          <northBoundingCoordinate>-34.00942124</northBoundingCoordinate>
+          <southBoundingCoordinate>-34.00942124</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Cala d'Or</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>3.231175</westBoundingCoordinate>
+          <eastBoundingCoordinate>3.231175</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.369125</northBoundingCoordinate>
+          <southBoundingCoordinate>39.369125</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Camden Heaven</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>152.808703</westBoundingCoordinate>
+          <eastBoundingCoordinate>152.808703</eastBoundingCoordinate>
+          <northBoundingCoordinate>-31.646443</northBoundingCoordinate>
+          <southBoundingCoordinate>-31.646443</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Carrizal</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-75.588056</westBoundingCoordinate>
+          <eastBoundingCoordinate>-75.572778</eastBoundingCoordinate>
+          <northBoundingCoordinate>10.379444</northBoundingCoordinate>
+          <southBoundingCoordinate>10.32</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Celestun Lagoon, Yucatan, Mx</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-90.3446</westBoundingCoordinate>
+          <eastBoundingCoordinate>-90.3446</eastBoundingCoordinate>
+          <northBoundingCoordinate>20.9254</northBoundingCoordinate>
+          <southBoundingCoordinate>20.9254</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Chelem Lagoon, Yucatan, Mexico</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-89.6863</westBoundingCoordinate>
+          <eastBoundingCoordinate>-89.6863</eastBoundingCoordinate>
+          <northBoundingCoordinate>21.2746</northBoundingCoordinate>
+          <southBoundingCoordinate>21.2746</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Choked Pass</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-128.118</westBoundingCoordinate>
+          <eastBoundingCoordinate>-128.118</eastBoundingCoordinate>
+          <northBoundingCoordinate>51.67349</northBoundingCoordinate>
+          <southBoundingCoordinate>51.67349</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Cockburn Sound</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>115.6666667</westBoundingCoordinate>
+          <eastBoundingCoordinate>115.7737</eastBoundingCoordinate>
+          <northBoundingCoordinate>-32.1359</northBoundingCoordinate>
+          <southBoundingCoordinate>-32.27095</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Cohasset</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.775028</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.775028</eastBoundingCoordinate>
+          <northBoundingCoordinate>42.249611</northBoundingCoordinate>
+          <southBoundingCoordinate>42.249611</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Cotton Cay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-72.149083</westBoundingCoordinate>
+          <eastBoundingCoordinate>-72.149083</eastBoundingCoordinate>
+          <northBoundingCoordinate>12.197362</northBoundingCoordinate>
+          <southBoundingCoordinate>12.197362</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Crete Island, Chania</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>24.08</westBoundingCoordinate>
+          <eastBoundingCoordinate>24.08</eastBoundingCoordinate>
+          <northBoundingCoordinate>35.56555556</northBoundingCoordinate>
+          <southBoundingCoordinate>35.56527778</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Crete Island, Elounda</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>25.73638889</westBoundingCoordinate>
+          <eastBoundingCoordinate>25.73638889</eastBoundingCoordinate>
+          <northBoundingCoordinate>35.29638889</northBoundingCoordinate>
+          <southBoundingCoordinate>35.29638889</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Crete Island, Lendas</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>24.91305556</westBoundingCoordinate>
+          <eastBoundingCoordinate>24.91305556</eastBoundingCoordinate>
+          <northBoundingCoordinate>34.92833333</northBoundingCoordinate>
+          <southBoundingCoordinate>34.92833333</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Crocodile Point</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.7281</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.7281</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.1387</northBoundingCoordinate>
+          <southBoundingCoordinate>25.1387</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Dumas Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-122.508</westBoundingCoordinate>
+          <eastBoundingCoordinate>-122.508</eastBoundingCoordinate>
+          <northBoundingCoordinate>47.522</northBoundingCoordinate>
+          <southBoundingCoordinate>47.522</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Economic City</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>39.1306</westBoundingCoordinate>
+          <eastBoundingCoordinate>39.13157</eastBoundingCoordinate>
+          <northBoundingCoordinate>22.39668</northBoundingCoordinate>
+          <southBoundingCoordinate>22.38075</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ecopark</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>49.99885</westBoundingCoordinate>
+          <eastBoundingCoordinate>50.1225</eastBoundingCoordinate>
+          <northBoundingCoordinate>26.72047</northBoundingCoordinate>
+          <southBoundingCoordinate>26.70883</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Es Castell</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>2.930536</westBoundingCoordinate>
+          <eastBoundingCoordinate>2.930536</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.152758</northBoundingCoordinate>
+          <southBoundingCoordinate>39.152758</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Es Port</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>2.93326</westBoundingCoordinate>
+          <eastBoundingCoordinate>2.945058</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.145947</northBoundingCoordinate>
+          <southBoundingCoordinate>39.14496</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Es Pujols</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>1.454939</westBoundingCoordinate>
+          <eastBoundingCoordinate>1.454939</eastBoundingCoordinate>
+          <northBoundingCoordinate>38.728378</northBoundingCoordinate>
+          <southBoundingCoordinate>38.728378</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Exuma Cays</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-76.12758</westBoundingCoordinate>
+          <eastBoundingCoordinate>-75.70761</eastBoundingCoordinate>
+          <northBoundingCoordinate>23.7831</northBoundingCoordinate>
+          <southBoundingCoordinate>23.49614</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Fleet lagoon</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-2.555091</westBoundingCoordinate>
+          <eastBoundingCoordinate>-2.555091</eastBoundingCoordinate>
+          <northBoundingCoordinate>50.628913</northBoundingCoordinate>
+          <southBoundingCoordinate>50.628913</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Bay_Bob Allen Bank</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.681183</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.6568</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.02885</northBoundingCoordinate>
+          <southBoundingCoordinate>25.0232</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Bay_Cross Bank</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.59208</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.59208</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.01058</northBoundingCoordinate>
+          <southBoundingCoordinate>25.01058</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Bay_Ninemile Bank</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.89345</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.892417</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.9531</northBoundingCoordinate>
+          <southBoundingCoordinate>24.952133</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Bay_Russel Bank</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.627605</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.62285</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.0675</northBoundingCoordinate>
+          <southBoundingCoordinate>25.0639</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Bay_Sprigger Bank</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.93812</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.93812</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.91213</northBoundingCoordinate>
+          <southBoundingCoordinate>24.91213</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Bay_Trout Creek</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.532583</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.5322</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.210533</northBoundingCoordinate>
+          <southBoundingCoordinate>25.2097</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Keys Gulf of Mexico</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-81.28768333</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.95845</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.87675</northBoundingCoordinate>
+          <southBoundingCoordinate>24.75333333</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Florida Keys Reefside</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-81.6302</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.37795</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.06021667</northBoundingCoordinate>
+          <southBoundingCoordinate>24.51746667</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Frederikssund</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>12.02094</westBoundingCoordinate>
+          <eastBoundingCoordinate>12.02094</eastBoundingCoordinate>
+          <northBoundingCoordinate>55.88582</northBoundingCoordinate>
+          <southBoundingCoordinate>55.88582</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Furen Lagoon</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>145.2435</westBoundingCoordinate>
+          <eastBoundingCoordinate>145.3681389</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.3547</northBoundingCoordinate>
+          <southBoundingCoordinate>43.29441667</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Garden Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>115.6712222</westBoundingCoordinate>
+          <eastBoundingCoordinate>115.6726723</eastBoundingCoordinate>
+          <northBoundingCoordinate>-32.15815325</northBoundingCoordinate>
+          <southBoundingCoordinate>-32.1599015</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Getevik</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>11.50527778</westBoundingCoordinate>
+          <eastBoundingCoordinate>11.50527778</eastBoundingCoordinate>
+          <northBoundingCoordinate>58.27388889</northBoundingCoordinate>
+          <southBoundingCoordinate>58.27388889</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Gjøl</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>9.589725026</westBoundingCoordinate>
+          <eastBoundingCoordinate>9.589725026</eastBoundingCoordinate>
+          <northBoundingCoordinate>57.01785533</northBoundingCoordinate>
+          <southBoundingCoordinate>57.01785533</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Goose SW</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-128.465</westBoundingCoordinate>
+          <eastBoundingCoordinate>-128.465</eastBoundingCoordinate>
+          <northBoundingCoordinate>51.92279</northBoundingCoordinate>
+          <southBoundingCoordinate>51.92279</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Great Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.87515</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.87515</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.07416667</northBoundingCoordinate>
+          <southBoundingCoordinate>43.07416667</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Gåsö</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>11.3990442</westBoundingCoordinate>
+          <eastBoundingCoordinate>11.4100965</eastBoundingCoordinate>
+          <northBoundingCoordinate>58.2417459</northBoundingCoordinate>
+          <southBoundingCoordinate>58.2313112</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Hastings</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>152.889249</westBoundingCoordinate>
+          <eastBoundingCoordinate>152.889249</eastBoundingCoordinate>
+          <northBoundingCoordinate>-31.37537</northBoundingCoordinate>
+          <southBoundingCoordinate>-31.37537</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Hichirippu Lagoon</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>144.9920917</westBoundingCoordinate>
+          <eastBoundingCoordinate>145.017</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.05423611</northBoundingCoordinate>
+          <southBoundingCoordinate>43.0411</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Hidden Channel</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-124.32</westBoundingCoordinate>
+          <eastBoundingCoordinate>-124.32</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.3112</northBoundingCoordinate>
+          <southBoundingCoordinate>43.3112</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Hog Island Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-75.813889</westBoundingCoordinate>
+          <eastBoundingCoordinate>-75.726667</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.413056</northBoundingCoordinate>
+          <southBoundingCoordinate>37.265</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Horsens</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>10.03018462</westBoundingCoordinate>
+          <eastBoundingCoordinate>10.05737539</eastBoundingCoordinate>
+          <northBoundingCoordinate>55.87401083</northBoundingCoordinate>
+          <southBoundingCoordinate>55.81536291</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ischia South</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>13.963439</westBoundingCoordinate>
+          <eastBoundingCoordinate>13.963439</eastBoundingCoordinate>
+          <northBoundingCoordinate>40.730517</northBoundingCoordinate>
+          <southBoundingCoordinate>40.730517</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Johnson Key</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.9065</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.9065</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.0517</northBoundingCoordinate>
+          <southBoundingCoordinate>25.0517</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Johnson's Beach</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-87.414395</westBoundingCoordinate>
+          <eastBoundingCoordinate>-87.414075</eastBoundingCoordinate>
+          <northBoundingCoordinate>30.304206</northBoundingCoordinate>
+          <southBoundingCoordinate>30.304073</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Jurien Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>115.0005139</westBoundingCoordinate>
+          <eastBoundingCoordinate>115.0005139</eastBoundingCoordinate>
+          <northBoundingCoordinate>-30.31229444</northBoundingCoordinate>
+          <southBoundingCoordinate>-30.31229444</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Kalami</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>24.13637</westBoundingCoordinate>
+          <eastBoundingCoordinate>24.13637</eastBoundingCoordinate>
+          <northBoundingCoordinate>35.46981</northBoundingCoordinate>
+          <southBoundingCoordinate>35.46981</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Kapisilit</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-50.228991</westBoundingCoordinate>
+          <eastBoundingCoordinate>-50.228991</eastBoundingCoordinate>
+          <northBoundingCoordinate>64.468091</northBoundingCoordinate>
+          <southBoundingCoordinate>64.468091</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Khor Alkharar</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>38.88023</westBoundingCoordinate>
+          <eastBoundingCoordinate>38.88913</eastBoundingCoordinate>
+          <northBoundingCoordinate>22.93377</northBoundingCoordinate>
+          <southBoundingCoordinate>22.93143</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Kobbefjord</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-51.606767</westBoundingCoordinate>
+          <eastBoundingCoordinate>-51.606767</eastBoundingCoordinate>
+          <northBoundingCoordinate>64.146891</northBoundingCoordinate>
+          <southBoundingCoordinate>64.146891</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Koeye</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-127.871</westBoundingCoordinate>
+          <eastBoundingCoordinate>-127.871</eastBoundingCoordinate>
+          <northBoundingCoordinate>51.78032</northBoundingCoordinate>
+          <southBoundingCoordinate>51.78032</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Koh Teab</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>99.481405</westBoundingCoordinate>
+          <eastBoundingCoordinate>99.481405</eastBoundingCoordinate>
+          <northBoundingCoordinate>10.858742</northBoundingCoordinate>
+          <southBoundingCoordinate>10.858742</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Kristineberg</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>11.4472229</westBoundingCoordinate>
+          <eastBoundingCoordinate>11.4472229</eastBoundingCoordinate>
+          <northBoundingCoordinate>58.2485846</northBoundingCoordinate>
+          <southBoundingCoordinate>58.2485846</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>La Deseada Creek</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-91.540769</westBoundingCoordinate>
+          <eastBoundingCoordinate>-91.535656</eastBoundingCoordinate>
+          <northBoundingCoordinate>18.742958</northBoundingCoordinate>
+          <southBoundingCoordinate>18.731533</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Lackshadweep</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>72.62308333</westBoundingCoordinate>
+          <eastBoundingCoordinate>73.638</eastBoundingCoordinate>
+          <northBoundingCoordinate>11.224059</northBoundingCoordinate>
+          <southBoundingCoordinate>10.071</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Limassol</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>33.12324</westBoundingCoordinate>
+          <eastBoundingCoordinate>33.13609</eastBoundingCoordinate>
+          <northBoundingCoordinate>34.70913</northBoundingCoordinate>
+          <southBoundingCoordinate>34.70717</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Lingshui Bay, Hainan</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>110.014</westBoundingCoordinate>
+          <eastBoundingCoordinate>110.014</eastBoundingCoordinate>
+          <northBoundingCoordinate>18.4117</northBoundingCoordinate>
+          <southBoundingCoordinate>18.4117</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Liusha Bay, Guangdong</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>109.95</westBoundingCoordinate>
+          <eastBoundingCoordinate>109.95</eastBoundingCoordinate>
+          <northBoundingCoordinate>20.4363</northBoundingCoordinate>
+          <southBoundingCoordinate>20.4363</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Long Island, Hebei</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>118.6746</westBoundingCoordinate>
+          <eastBoundingCoordinate>118.6746</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.0719</northBoundingCoordinate>
+          <southBoundingCoordinate>39.0719</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Lunkebugten</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>10.66857222</westBoundingCoordinate>
+          <eastBoundingCoordinate>10.66857222</eastBoundingCoordinate>
+          <northBoundingCoordinate>54.99685329</northBoundingCoordinate>
+          <southBoundingCoordinate>54.99685329</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Magalluf</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>2.543986</westBoundingCoordinate>
+          <eastBoundingCoordinate>2.543986</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.503739</northBoundingCoordinate>
+          <southBoundingCoordinate>39.503739</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Mar Azul</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-72.152019</westBoundingCoordinate>
+          <eastBoundingCoordinate>-72.152019</eastBoundingCoordinate>
+          <northBoundingCoordinate>12.203022</northBoundingCoordinate>
+          <southBoundingCoordinate>12.203022</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Maridati</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>26.2731</westBoundingCoordinate>
+          <eastBoundingCoordinate>26.2731</eastBoundingCoordinate>
+          <northBoundingCoordinate>35.22183</northBoundingCoordinate>
+          <southBoundingCoordinate>35.22183</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Martha's Vineyard</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.59535556</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.59535556</eastBoundingCoordinate>
+          <northBoundingCoordinate>41.45679722</northBoundingCoordinate>
+          <southBoundingCoordinate>41.45679722</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Mbweni</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>39.19947</westBoundingCoordinate>
+          <eastBoundingCoordinate>39.19947</eastBoundingCoordinate>
+          <northBoundingCoordinate>-6.21424</northBoundingCoordinate>
+          <southBoundingCoordinate>-6.21424</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>McMullins North</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-128.413</westBoundingCoordinate>
+          <eastBoundingCoordinate>-128.413</eastBoundingCoordinate>
+          <northBoundingCoordinate>52.06138</northBoundingCoordinate>
+          <southBoundingCoordinate>52.06138</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Modtanoi</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>99.415895</westBoundingCoordinate>
+          <eastBoundingCoordinate>99.415895</eastBoundingCoordinate>
+          <northBoundingCoordinate>7.302648</northBoundingCoordinate>
+          <southBoundingCoordinate>7.302648</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Musichi</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-75.547222</westBoundingCoordinate>
+          <eastBoundingCoordinate>-75.547222</eastBoundingCoordinate>
+          <northBoundingCoordinate>10.365833</northBoundingCoordinate>
+          <southBoundingCoordinate>10.365833</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Neill Point</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-122.491</westBoundingCoordinate>
+          <eastBoundingCoordinate>-122.491</eastBoundingCoordinate>
+          <northBoundingCoordinate>47.334</northBoundingCoordinate>
+          <southBoundingCoordinate>47.334</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Niles Beach</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.65646667</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.65646667</eastBoundingCoordinate>
+          <northBoundingCoordinate>42.59758333</northBoundingCoordinate>
+          <southBoundingCoordinate>42.59758333</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ninigret Pond</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-71.6373</westBoundingCoordinate>
+          <eastBoundingCoordinate>-71.6373</eastBoundingCoordinate>
+          <northBoundingCoordinate>41.37026667</northBoundingCoordinate>
+          <southBoundingCoordinate>41.37026667</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Omishima Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>132.97342</westBoundingCoordinate>
+          <eastBoundingCoordinate>132.97795</eastBoundingCoordinate>
+          <northBoundingCoordinate>35.25734</northBoundingCoordinate>
+          <southBoundingCoordinate>34.23415</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Oyambre estuary</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-4.317465</westBoundingCoordinate>
+          <eastBoundingCoordinate>-4.317465</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.383328</northBoundingCoordinate>
+          <southBoundingCoordinate>43.383328</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Oyster Harbour</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>117.9594546</westBoundingCoordinate>
+          <eastBoundingCoordinate>118</eastBoundingCoordinate>
+          <northBoundingCoordinate>-34.967067</northBoundingCoordinate>
+          <southBoundingCoordinate>-35</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Padilla Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-122.5553889</westBoundingCoordinate>
+          <eastBoundingCoordinate>-122.501</eastBoundingCoordinate>
+          <northBoundingCoordinate>48.56202</northBoundingCoordinate>
+          <southBoundingCoordinate>48.5044</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Palomares</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-1.783238</westBoundingCoordinate>
+          <eastBoundingCoordinate>-1.783238</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.221601</northBoundingCoordinate>
+          <southBoundingCoordinate>37.221601</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Pass Key</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.57408</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.57408</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.1478</northBoundingCoordinate>
+          <southBoundingCoordinate>25.1478</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Perezoso</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-82.8183</westBoundingCoordinate>
+          <eastBoundingCoordinate>-82.8183</eastBoundingCoordinate>
+          <northBoundingCoordinate>9.746328</northBoundingCoordinate>
+          <southBoundingCoordinate>9.746328</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Petro Rabigh</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>39.01135</westBoundingCoordinate>
+          <eastBoundingCoordinate>39.01135</eastBoundingCoordinate>
+          <northBoundingCoordinate>22.75352</northBoundingCoordinate>
+          <southBoundingCoordinate>22.75352</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Pirates Cove</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.91579</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.91579</eastBoundingCoordinate>
+          <northBoundingCoordinate>42.42046</northBoundingCoordinate>
+          <southBoundingCoordinate>42.42046</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Pleasant Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-69.9549</westBoundingCoordinate>
+          <eastBoundingCoordinate>-69.9549</eastBoundingCoordinate>
+          <northBoundingCoordinate>41.75148</northBoundingCoordinate>
+          <southBoundingCoordinate>41.75148</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Pollença</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>3.09205</westBoundingCoordinate>
+          <eastBoundingCoordinate>3.092919</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.904714</northBoundingCoordinate>
+          <southBoundingCoordinate>39.896533</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Porjoe Key</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.4737</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.4737</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.1341</northBoundingCoordinate>
+          <southBoundingCoordinate>25.1341</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Port</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>33.01387</westBoundingCoordinate>
+          <eastBoundingCoordinate>33.01387</eastBoundingCoordinate>
+          <northBoundingCoordinate>34.6438</northBoundingCoordinate>
+          <southBoundingCoordinate>34.6438</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Port Broughton</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>137.76841</westBoundingCoordinate>
+          <eastBoundingCoordinate>137.76841</eastBoundingCoordinate>
+          <northBoundingCoordinate>-33.64451</northBoundingCoordinate>
+          <southBoundingCoordinate>-33.64451</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Port Pirie</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>137.8583333</westBoundingCoordinate>
+          <eastBoundingCoordinate>138.0305556</eastBoundingCoordinate>
+          <northBoundingCoordinate>-33.11160833</northBoundingCoordinate>
+          <southBoundingCoordinate>-33.16795278</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Portland, Maine</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.23966</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.23966</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.66945</northBoundingCoordinate>
+          <southBoundingCoordinate>43.66945</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PortoColom</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>3.267092</westBoundingCoordinate>
+          <eastBoundingCoordinate>3.267092</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.417378</northBoundingCoordinate>
+          <southBoundingCoordinate>39.417378</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Princess Royal Harbour</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>117.8905148</westBoundingCoordinate>
+          <eastBoundingCoordinate>117.8905148</eastBoundingCoordinate>
+          <northBoundingCoordinate>-35.07081522</northBoundingCoordinate>
+          <southBoundingCoordinate>-35.07081522</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Prudence Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-71.321</westBoundingCoordinate>
+          <eastBoundingCoordinate>-71.321</eastBoundingCoordinate>
+          <northBoundingCoordinate>41.5806</northBoundingCoordinate>
+          <southBoundingCoordinate>41.5806</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Pruth Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-128.119</westBoundingCoordinate>
+          <eastBoundingCoordinate>-128.119</eastBoundingCoordinate>
+          <northBoundingCoordinate>51.646</northBoundingCoordinate>
+          <southBoundingCoordinate>51.64532</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puck Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>18.550421</westBoundingCoordinate>
+          <eastBoundingCoordinate>18.550421</eastBoundingCoordinate>
+          <northBoundingCoordinate>54.73097</northBoundingCoordinate>
+          <southBoundingCoordinate>54.73097</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puerto Aldea, Chile</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-71.608011</westBoundingCoordinate>
+          <eastBoundingCoordinate>-71.608011</eastBoundingCoordinate>
+          <northBoundingCoordinate>-30.29042</northBoundingCoordinate>
+          <southBoundingCoordinate>-30.29042</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puerto Juarez</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-86.801111</westBoundingCoordinate>
+          <eastBoundingCoordinate>-86.801111</eastBoundingCoordinate>
+          <northBoundingCoordinate>21.216111</northBoundingCoordinate>
+          <southBoundingCoordinate>21.216111</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Puerto Vargas</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-82.809881</westBoundingCoordinate>
+          <eastBoundingCoordinate>-82.809881</eastBoundingCoordinate>
+          <northBoundingCoordinate>9.742292</northBoundingCoordinate>
+          <southBoundingCoordinate>9.742292</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Punta Cahuita</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-82.815772</westBoundingCoordinate>
+          <eastBoundingCoordinate>-82.815772</eastBoundingCoordinate>
+          <northBoundingCoordinate>9.750417</northBoundingCoordinate>
+          <southBoundingCoordinate>9.750417</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Punta Caracol</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-86.851306</westBoundingCoordinate>
+          <eastBoundingCoordinate>-86.851306</eastBoundingCoordinate>
+          <northBoundingCoordinate>20.896861</northBoundingCoordinate>
+          <southBoundingCoordinate>20.896861</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Rabit Key</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.8375</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.8375</eastBoundingCoordinate>
+          <northBoundingCoordinate>24.9843</northBoundingCoordinate>
+          <southBoundingCoordinate>24.9843</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Reef Lagoon</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-86.858194</westBoundingCoordinate>
+          <eastBoundingCoordinate>-86.858194</eastBoundingCoordinate>
+          <northBoundingCoordinate>20.864222</northBoundingCoordinate>
+          <southBoundingCoordinate>20.864222</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ria Formosa</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-7.88896</westBoundingCoordinate>
+          <eastBoundingCoordinate>-7.87572</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.0029</northBoundingCoordinate>
+          <southBoundingCoordinate>36.9833</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Rottnest Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>115.5172</westBoundingCoordinate>
+          <eastBoundingCoordinate>115.556075</eastBoundingCoordinate>
+          <northBoundingCoordinate>-31.98873</northBoundingCoordinate>
+          <southBoundingCoordinate>-32.01621</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Safaniya</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>48.78462</westBoundingCoordinate>
+          <eastBoundingCoordinate>50.01003</eastBoundingCoordinate>
+          <northBoundingCoordinate>27.98142</northBoundingCoordinate>
+          <southBoundingCoordinate>27.97364</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Samish Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-122.5406</westBoundingCoordinate>
+          <eastBoundingCoordinate>-122.50275</eastBoundingCoordinate>
+          <northBoundingCoordinate>48.59956389</northBoundingCoordinate>
+          <southBoundingCoordinate>48.57888</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>San Juan de los Terreros</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-1.67499</westBoundingCoordinate>
+          <eastBoundingCoordinate>-1.661482</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.34972</northBoundingCoordinate>
+          <southBoundingCoordinate>37.348977</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>San Quentin Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-116.022222</westBoundingCoordinate>
+          <eastBoundingCoordinate>-116.011944</eastBoundingCoordinate>
+          <northBoundingCoordinate>30.45</northBoundingCoordinate>
+          <southBoundingCoordinate>30.438333</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Santa Maria</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>2.945</westBoundingCoordinate>
+          <eastBoundingCoordinate>2.94919</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.153</northBoundingCoordinate>
+          <southBoundingCoordinate>39.15012</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Santa Ponça</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>2.469364</westBoundingCoordinate>
+          <eastBoundingCoordinate>2.469364</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.513436</northBoundingCoordinate>
+          <southBoundingCoordinate>39.513436</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Santoña Marshes</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-3.479795</westBoundingCoordinate>
+          <eastBoundingCoordinate>-3.479795</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.419456</northBoundingCoordinate>
+          <southBoundingCoordinate>43.419456</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ses Illetes</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>1.430294</westBoundingCoordinate>
+          <eastBoundingCoordinate>1.430294</eastBoundingCoordinate>
+          <northBoundingCoordinate>38.755769</northBoundingCoordinate>
+          <southBoundingCoordinate>38.755769</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Setindan</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>103.83575</westBoundingCoordinate>
+          <eastBoundingCoordinate>103.83575</eastBoundingCoordinate>
+          <northBoundingCoordinate>2.4749</northBoundingCoordinate>
+          <southBoundingCoordinate>2.4749</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Shabei, Guangxi</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>109.6366</westBoundingCoordinate>
+          <eastBoundingCoordinate>109.6366</eastBoundingCoordinate>
+          <northBoundingCoordinate>21.536</northBoundingCoordinate>
+          <southBoundingCoordinate>21.536</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Shark Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>113.3972</westBoundingCoordinate>
+          <eastBoundingCoordinate>114.1560692</eastBoundingCoordinate>
+          <northBoundingCoordinate>-25.62091667</northBoundingCoordinate>
+          <southBoundingCoordinate>-26.05468333</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Sibu Tengah Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>104.0918</westBoundingCoordinate>
+          <eastBoundingCoordinate>104.0918</eastBoundingCoordinate>
+          <northBoundingCoordinate>2.17939</northBoundingCoordinate>
+          <southBoundingCoordinate>2.17939</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Skagit Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-122.5344</westBoundingCoordinate>
+          <eastBoundingCoordinate>-122.4481167</eastBoundingCoordinate>
+          <northBoundingCoordinate>48.35106667</northBoundingCoordinate>
+          <southBoundingCoordinate>48.30213333</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Soller</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>2.685133</westBoundingCoordinate>
+          <eastBoundingCoordinate>2.685133</eastBoundingCoordinate>
+          <northBoundingCoordinate>39.794458</northBoundingCoordinate>
+          <southBoundingCoordinate>39.794458</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>South Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-75.826837</westBoundingCoordinate>
+          <eastBoundingCoordinate>-75.812277</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.271567</northBoundingCoordinate>
+          <southBoundingCoordinate>37.265</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Stark Bay, Rottnest</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>115.4860694</westBoundingCoordinate>
+          <eastBoundingCoordinate>115.4860694</eastBoundingCoordinate>
+          <northBoundingCoordinate>-32.00593889</northBoundingCoordinate>
+          <southBoundingCoordinate>-32.00593889</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Stone Town</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>39.19984</westBoundingCoordinate>
+          <eastBoundingCoordinate>39.2015</eastBoundingCoordinate>
+          <northBoundingCoordinate>-6.14496</northBoundingCoordinate>
+          <southBoundingCoordinate>-6.14861</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Swan Lake, Shandong</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>122.5646</westBoundingCoordinate>
+          <eastBoundingCoordinate>122.5646</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.3547</northBoundingCoordinate>
+          <southBoundingCoordinate>37.3547</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Thomson Bay, Rottnest</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>115.5450333</westBoundingCoordinate>
+          <eastBoundingCoordinate>115.5450333</eastBoundingCoordinate>
+          <northBoundingCoordinate>-31.99897222</northBoundingCoordinate>
+          <southBoundingCoordinate>-31.99897222</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Thurøbund</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>10.69103058</westBoundingCoordinate>
+          <eastBoundingCoordinate>10.69103058</eastBoundingCoordinate>
+          <northBoundingCoordinate>55.038966</northBoundingCoordinate>
+          <southBoundingCoordinate>55.038966</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Thuwal Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>39.085336</westBoundingCoordinate>
+          <eastBoundingCoordinate>39.085336</eastBoundingCoordinate>
+          <northBoundingCoordinate>22.281292</northBoundingCoordinate>
+          <southBoundingCoordinate>22.281292</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Triquet Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-128.236</westBoundingCoordinate>
+          <eastBoundingCoordinate>-128.236</eastBoundingCoordinate>
+          <northBoundingCoordinate>51.80869</northBoundingCoordinate>
+          <southBoundingCoordinate>51.80869</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Tsimipaika Bay</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>48.4497</westBoundingCoordinate>
+          <eastBoundingCoordinate>48.504694</eastBoundingCoordinate>
+          <northBoundingCoordinate>-13.496236</northBoundingCoordinate>
+          <southBoundingCoordinate>-13.527111</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Turtle Lagoon</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-86.862889</westBoundingCoordinate>
+          <eastBoundingCoordinate>-86.862889</eastBoundingCoordinate>
+          <northBoundingCoordinate>20.8625</northBoundingCoordinate>
+          <southBoundingCoordinate>20.8625</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Uqair</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>50.22677</westBoundingCoordinate>
+          <eastBoundingCoordinate>50.2299</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.73403</northBoundingCoordinate>
+          <southBoundingCoordinate>25.72891</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Valino Island</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-124.32</westBoundingCoordinate>
+          <eastBoundingCoordinate>-124.32</eastBoundingCoordinate>
+          <northBoundingCoordinate>43.3112</northBoundingCoordinate>
+          <southBoundingCoordinate>43.3112</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Västra Korsvik</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>11.6593685</westBoundingCoordinate>
+          <eastBoundingCoordinate>11.6593685</eastBoundingCoordinate>
+          <northBoundingCoordinate>58.4269432</northBoundingCoordinate>
+          <southBoundingCoordinate>58.4269432</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Wallis Lake</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>152.485299</westBoundingCoordinate>
+          <eastBoundingCoordinate>152.485299</eastBoundingCoordinate>
+          <northBoundingCoordinate>-32.265096</northBoundingCoordinate>
+          <southBoundingCoordinate>-32.265096</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Waychincup</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>118.3327778</westBoundingCoordinate>
+          <eastBoundingCoordinate>118.3330556</eastBoundingCoordinate>
+          <northBoundingCoordinate>-34.89361111</northBoundingCoordinate>
+          <southBoundingCoordinate>-34.89361111</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>West Falmouth</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-70.64796667</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.64796667</eastBoundingCoordinate>
+          <northBoundingCoordinate>41.6068</northBoundingCoordinate>
+          <southBoundingCoordinate>41.6068</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Wet &amp; Wild</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-86.811944</westBoundingCoordinate>
+          <eastBoundingCoordinate>-86.811944</eastBoundingCoordinate>
+          <northBoundingCoordinate>21.024722</northBoundingCoordinate>
+          <southBoundingCoordinate>21.024722</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Whipray Basin</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-80.7385</westBoundingCoordinate>
+          <eastBoundingCoordinate>-80.7385</eastBoundingCoordinate>
+          <northBoundingCoordinate>25.0712</northBoundingCoordinate>
+          <southBoundingCoordinate>25.0712</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Whyalla</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>137.60947</westBoundingCoordinate>
+          <eastBoundingCoordinate>137.67195</eastBoundingCoordinate>
+          <northBoundingCoordinate>-32.97958</northBoundingCoordinate>
+          <southBoundingCoordinate>-33.00828</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ydre</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>9.685693557</westBoundingCoordinate>
+          <eastBoundingCoordinate>9.685693557</eastBoundingCoordinate>
+          <northBoundingCoordinate>57.06220341</northBoundingCoordinate>
+          <southBoundingCoordinate>57.06220341</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Yellow River Delta, Shandong</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>119.163</westBoundingCoordinate>
+          <eastBoundingCoordinate>119.163</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.8058</northBoundingCoordinate>
+          <southBoundingCoordinate>37.8058</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>1994</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2022</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <contact>
+      <individualName>
+        <givenName>Ariane</givenName>
+        <surName>Arias-Ortiz</surName>
+      </individualName>
+      <electronicMailAddress>ariane.arias@uab.cat</electronicMailAddress>
+    </contact>
+    <dataTable>
+      <entityName>Arias-Ortiz_et_al_2026_summary_table</entityName>
+      <entityDescription>summary_table information for study</entityDescription>
+      <physical>
+        <objectName>Arias-Ortiz_et_al_2026_summary_table.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author’s family name, as well as the second author’s family name or ‘et al.’ if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>region</attributeName>
+          <attributeDefinition>Code indicating the seagrass bioregion where cores were collected</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_id</attributeName>
+          <attributeDefinition>Site identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>latitude</attributeName>
+          <attributeDefinition>Site or core latitude</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>longitude</attributeName>
+          <attributeDefinition>Site or core longitude</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>water_depth</attributeName>
+          <attributeDefinition>Depth of water column above sediments (positive means seagrass is subtidal, negative means that seagrass is exposed and water table is belowground)</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>habitat</attributeName>
+          <attributeDefinition>Code indicating whether the core was collected on a vegetated or a bare patch</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>genera</attributeName>
+          <attributeDefinition>Genus according to the most up to date classification.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>species</attributeName>
+          <attributeDefinition>Species according to the most up to date classification</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>core_id</attributeName>
+          <attributeDefinition>Core identification code unique to each site.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>Pb210_profile_flag</attributeName>
+          <attributeDefinition>Code indicating the quality of the pb_210 profile</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Exponential decay of pb-210.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Surface mixing.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Intense mixing downcore.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Lack of excess pb-210</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>mar</attributeName>
+          <attributeDefinition>Mass accumulation rate</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareCentimeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>mar_se</attributeName>
+          <attributeDefinition>Mass accumulation rate uncertainty</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareCentimeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>published_car</attributeName>
+          <attributeDefinition>Carbon accumulation rate published by authors</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareMeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>published_car_se</attributeName>
+          <attributeDefinition>Uncertainty of carbon accumulation rate published by authors</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareMeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>coastal_geomorfology</attributeName>
+          <attributeDefinition>coastal geomorphological types based on Dürr et al. 2011</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>mud_percent</attributeName>
+          <attributeDefinition>average percentage of sediment particles &lt; 63 microns from the sediment surface to the depth where excess Pb-210 reaches background levels</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>diff_delta_c13</attributeName>
+          <attributeDefinition>mean difference between seagrass and sediment isotopic delta_c_13 signatures (Δ¹³C = d¹³Cseagrass − d¹³Csediment) estimated from the sediment surface to the depth where excess Pb-210 reaches background levels</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>perMille</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_carbon_percent</attributeName>
+          <attributeDefinition>Average soil organic carbon content estimated from the sediment surface to the depth where excess Pb-210 reaches background levels</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>calculated_car</attributeName>
+          <attributeDefinition>Calculated (first-order estimate) organic carbon accumulation rate based on the mean OC concentration of sediments accumulated from the surface to the depth where excess 210Pb reaches background levels, and the mean mass accumulation rate over the same region.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquaredPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>calculated_car_se</attributeName>
+          <attributeDefinition>Uncertainty of calculated organic carbon accumulation rate</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquaredPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>used_car</attributeName>
+          <attributeDefinition>Organic carbon burial rate used in this study, derived from published estimates where available or from calculated values when required to ensure consistency in temporal integration or when large discrepancies exist between published and calculated organic carbon burial rates</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquaredPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>used_car_se</attributeName>
+          <attributeDefinition>Uncertainty of organic carbon accumulation rates used in this study</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquaredPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable>
+      <entityName>Arias-Ortiz_et_al_2026_depthseries</entityName>
+      <entityDescription>depthseries information for study</entityDescription>
+      <physical>
+        <objectName>Arias-Ortiz_et_al_2026_depthseries.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>fraction_carbon_type</attributeName>
+          <attributeDefinition>Code indicating whether fraction_carbon refers to organic or total carbon.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>organic carbon</code>
+                    <definition>Author specified that fraction carbon measurements were of organic carbon</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>year</attributeName>
+          <attributeDefinition>Year of core collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>fraction_organic_matter</attributeName>
+          <attributeDefinition>Mass of organic matter relative to sample dry mass. Ash free bulk density should not be used here but should be expressed as a loss on ignition fraction.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>fraction_carbon</attributeName>
+          <attributeDefinition>Mass of carbon relative to sample dry mass.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author’s family name, as well as the second author’s family name or ‘et al.’ if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>region</attributeName>
+          <attributeDefinition>Code indicating the seagrass bioregion where cores were collected</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_id</attributeName>
+          <attributeDefinition>Site identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>latitude</attributeName>
+          <attributeDefinition>Site or core latitude</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>longitude</attributeName>
+          <attributeDefinition>Site or core longitude</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>water_depth</attributeName>
+          <attributeDefinition>Depth of water column above sediments (positive means seagrass is subtidal, negative means that seagrass is exposed and water table is belowground)</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>habitat</attributeName>
+          <attributeDefinition>Code indicating whether the core was collected on a vegetated or a bare patch</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>genera</attributeName>
+          <attributeDefinition>Genus according to the most up to date classification.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>species</attributeName>
+          <attributeDefinition>Species according to the most up to date classification</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>seagrass_delta_c13</attributeName>
+          <attributeDefinition>The isotopic signature of 13c from plant tissues</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>perMille</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>seagrass_delta_c13_se</attributeName>
+          <attributeDefinition>The standard error of the isotopic signature of 13c from plant tissues</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>perMille</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>core_id</attributeName>
+          <attributeDefinition>Core identification code unique to each site.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>compaction_flag</attributeName>
+          <attributeDefinition>Code indicating how the authors qualified or quantified compaction of the core.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>compaction qualified</code>
+                    <definition>Compaction was at least qualified and noted by the authors</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>compaction quantified</code>
+                    <definition>Compaction was quantified and corrected for in core based measurements</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>corer limits compaction</code>
+                    <definition>Authors specified that the coring device's design minimized compaction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>no obvious compaction</code>
+                    <definition>Authors observed no obvious compaction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>Compaction was not specified.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>compaction_percent</attributeName>
+          <attributeDefinition>Percent of the sample depth interval reduced due to compaction.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>slicing_thickness</attributeName>
+          <attributeDefinition>Thickness of sampling increments or sediment slices.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>depth_min</attributeName>
+          <attributeDefinition>Minimum depth of a sampling increment.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>depth_center</attributeName>
+          <attributeDefinition>Center depth of a sampling increment.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>depth_max</attributeName>
+          <attributeDefinition>Maximum depth of a sampling increment.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dry_bulk_density</attributeName>
+          <attributeDefinition>Dry mass per unit volume of a soil sample. This does not include ash free bulk density.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramsPerCubicCentimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dry_bulk_density_compaction_flag</attributeName>
+          <attributeDefinition>Code indicating if dry bulk density values are correcetd for core compaction</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>corrected</code>
+                    <definition>Values corrected for core compaction.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>uncorrected</code>
+                    <definition>Values not corrected for core compaction</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_carbon_flag</attributeName>
+          <attributeDefinition>Code indicating whether fraction carbon was measured or estimated as a function of organic matter</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>measured</code>
+                    <definition>Fraction carbon was measured as opposed to modeled.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>modeled</code>
+                    <definition>Fraction carbon was modeled as opposed to measured</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_carbon_method</attributeName>
+          <attributeDefinition>Code indicating the method for which fraction carbon was measured or modeled</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>EA</code>
+                    <definition>Each sample presented was measured using elemental analysis.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>Fourqurean regression</code>
+                    <definition>Used regression model from fourqurean et al, 2012, nature geoscience, to predict fraction carbon as a function of fraction organic matter.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>local regression</code>
+                    <definition>A regression model fit using a subset of measurements was used to predict fraction carbon as a function of fraction organic matter.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>No additional details were provided regarding fraction carbon methodologies</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>carbon_profile_notes</attributeName>
+          <attributeDefinition>Any other author defined notes describing methodologies for determining dry bulk density, organic matter fraction, and carbon fraction.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_nitrogen</attributeName>
+          <attributeDefinition>Mass of nitrogen relative to sample dry mass</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_delta_c13</attributeName>
+          <attributeDefinition>The isotopic signature of 13c in sediments from the core</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>perMille</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_delta_n15</attributeName>
+          <attributeDefinition>The isotopic signature of 15n in sediments from the core</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>perMille</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>mud</attributeName>
+          <attributeDefinition>Percent of sediment fraction &lt; 63 microns</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>very_fine_sand</attributeName>
+          <attributeDefinition>Percent of sediment fraction between 63 and 125 microns</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>fine_sand</attributeName>
+          <attributeDefinition>Percent of sediment fraction between 125 and 250 microns</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>medium_sand</attributeName>
+          <attributeDefinition>Percent of sediment fraction between 250 and 500 microns</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>coarse_sand</attributeName>
+          <attributeDefinition>Percent of sediment fraction between 500 and 1000 microns</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>very_coarse_sand</attributeName>
+          <attributeDefinition>Percent of sediment fraction &gt; 1000 microns</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>cumulative_mass</attributeName>
+          <attributeDefinition>Mass of dry soil per unit ground area calculated by dividing the dry sample mass by the core tube area sampled. This measure is not affected by soil compaction.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareCentimeter</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>total_210pb_activity</attributeName>
+          <attributeDefinition>Total activity per unit dry weight for sediment lead 210 (210pb).</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>becquerelsPerKilogram</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>total_210pb_activity_sd</attributeName>
+          <attributeDefinition>1 standard error of uncertainty associated with total_pb210_activity.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>becquerelsPerKilogram</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>excess_pb210_activity</attributeName>
+          <attributeDefinition>Excess pb_210 specific activity per unit dry weight estimated by substracting ra_226 analyzed in the same core or cores in the same wetland to total_pb_210</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>becquerelsPerKilogram</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>excess_pb210_activity_sd</attributeName>
+          <attributeDefinition>Propagated uncertainty from the ra-226 to pb_210 subtraction</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>becquerelsPerKilogram</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>supported_210pb_activity</attributeName>
+          <attributeDefinition>226ra specific activity, or supported 210pb used/specified by authors</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>becquerelsPerKilogram</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>supported_210pb_activity_sd</attributeName>
+          <attributeDefinition>Uncertainty 226ra specific activity, or supported 210pb used/specified by authors</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>becquerelsPerKilogram</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>Pb210_profile_flag</attributeName>
+          <attributeDefinition>Code indicating the quality of the pb_210 profile</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Exponential decay of pb-210.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Surface mixing.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Intense mixing downcore.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Lack of excess pb-210</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>mar</attributeName>
+          <attributeDefinition>Mass accumulation rate</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareCentimeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>mar_se</attributeName>
+          <attributeDefinition>Mass accumulation rate uncertainty</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareCentimeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sar</attributeName>
+          <attributeDefinition>Sediment accretion rate</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeterPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sar_se</attributeName>
+          <attributeDefinition>Sediment accretion rate uncertainty</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeterPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sar_compaction_flag</attributeName>
+          <attributeDefinition>Code indicating whether sediment accumulation rates have been corrected for compaction</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>corrected</code>
+                    <definition>Values corrected for core compaction.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>uncorrected</code>
+                    <definition>Values not corrected for core compaction</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>published_car</attributeName>
+          <attributeDefinition>Carbon accumulation rate published by authors</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareMeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>published_car_se</attributeName>
+          <attributeDefinition>Uncertainty of carbon accumulation rate published by authors</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>gramsPerSquareMeterPerYear</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>car_notes</attributeName>
+          <attributeDefinition>Any other author defined notes describing time periods of car estimates or representativeness of car estimates</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>restoration_year</attributeName>
+          <attributeDefinition>The year that ecosystem restoration efforts took place.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable>
+      <entityName>Arias-Ortiz_et_al_2026_methods</entityName>
+      <entityDescription>methods information for study</entityDescription>
+      <physical>
+        <objectName>Arias-Ortiz_et_al_2026_methods.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>loss_on_ignition_temperature</attributeName>
+          <attributeDefinition>Temperature at which samples were combusted to estimate fraction organic matter.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>celsius</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>loss_on_ignition_time</attributeName>
+          <attributeDefinition>Time over which samples were combusted to estimate fraction organic matter.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>hour</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>loss_on_ignition_flag</attributeName>
+          <attributeDefinition>Common codes regarding loss on ignition methodology.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>time approximate</code>
+                    <definition>Loss on ignition time recorded herein is an approximate estimate</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>No additional details regarding loss on ignition methodology or time were provided</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>carbonates_removed</attributeName>
+          <attributeDefinition>Whether or not carbonates were removed prior to calculating fraction organic carbon.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>TRUE</code>
+                    <definition>Carbonates were removed before measuring organic carbon.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>carbonate_removal_method</attributeName>
+          <attributeDefinition>The method used to remove carbonates prior to measuring fraction carbon.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>direct acid treatment</code>
+                    <definition>Carbonates were removed using direct application of dilute acid</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>low carbonate soil</code>
+                    <definition>Organic carbon fraction was measured without removing carbonates assuming carbonate content of the soil type was minimal</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>excess_pb210_model</attributeName>
+          <attributeDefinition>Code indicating the model used to estimate accumulation rates and/or age-depth chronologies.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>CRS</code>
+                    <definition>Constant rate of supply model used to estimate mass and/or accretion rates from age profile or chronology.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>CFCS</code>
+                    <definition>Constant flux constant sedimentation model used.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author’s family name, as well as the second author’s family name or ‘et al.’ if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_id</attributeName>
+          <attributeDefinition>Site identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>core_id</attributeName>
+          <attributeDefinition>Core identification code unique to each site.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>core_year</attributeName>
+          <attributeDefinition>Year of core collection</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>compaction_flag</attributeName>
+          <attributeDefinition>Code indicating how the authors qualified or quantified compaction of the core.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>compaction qualified</code>
+                    <definition>Compaction was at least qualified and noted by the authors</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>compaction quantified</code>
+                    <definition>Compaction was quantified and corrected for in core based measurements</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>corer limits compaction</code>
+                    <definition>Authors specified that the coring device's design minimized compaction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>no obvious compaction</code>
+                    <definition>Authors observed no obvious compaction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>Compaction was not specified.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>compaction_percent</attributeName>
+          <attributeDefinition>Percent of the sample depth interval reduced due to compaction.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_carbon_flag</attributeName>
+          <attributeDefinition>Code indicating whether fraction carbon was measured or estimated as a function of organic matter</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>measured</code>
+                    <definition>Fraction carbon was measured as opposed to modeled.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>modeled</code>
+                    <definition>Fraction carbon was modeled as opposed to measured</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_carbon_method</attributeName>
+          <attributeDefinition>Code indicating the method for which fraction carbon was measured or modeled</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>EA</code>
+                    <definition>Each sample presented was measured using elemental analysis.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>Fourqurean regression</code>
+                    <definition>Used regression model from fourqurean et al, 2012, nature geoscience, to predict fraction carbon as a function of fraction organic matter.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>local regression</code>
+                    <definition>A regression model fit using a subset of measurements was used to predict fraction carbon as a function of fraction organic matter.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>not specified</code>
+                    <definition>No additional details were provided regarding fraction carbon methodologies</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>carbon_profile_notes</attributeName>
+          <attributeDefinition>Any other author defined notes describing methodologies for determining dry bulk density, organic matter fraction, and carbon fraction.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>Pb210_profile_flag</attributeName>
+          <attributeDefinition>Code indicating the quality of the pb_210 profile</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Exponential decay of pb-210.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Surface mixing.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Intense mixing downcore.</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Lack of excess pb-210</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>car_notes</attributeName>
+          <attributeDefinition>Any other author defined notes describing time periods of car estimates or representativeness of car estimates</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>soil_carbon_model</attributeName>
+          <attributeDefinition>Equation used to estimate soil organic carbon content from organic matter.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <unit id="becquerelsPerKilogram" multiplierToSI="1" name="becquerelsPerKilogram" unitType="radionucleotideActivityPerMass">
+          <description>becquerels per kilogram</description>
+        </unit>
+        <unit id="perMille" multiplierToSI="1" name="perMille" unitType="amountOfSubstanceConcentration">
+          <description>Equivalent to parts per thousand</description>
+        </unit>
+        <unit id="gramsPerSquareCentimeter" multiplierToSI="100" name="gramsPerSquareCentimeter" parentSI="gramsPerSquareMeter" unitType="massPerArealMassDensity">
+          <description>grams per square centimeter</description>
+        </unit>
+        <unit id="gramsPerSquareMeterPerYear" multiplierToSI="1" name="gramsPerSquareMeterPerYear" unitType="massPerArealMassDensityRate">
+          <description>grams per square meter per year</description>
+        </unit>
+        <unit id="gramsPerSquareCentimeterPerYear" multiplierToSI="3.17e-11" name="gramsPerSquareCentimeterPerYear" parentSI="gramsPerCentimeterSquaredPerSecond" unitType="massFlux">
+          <description>grams per square centimeter per year</description>
+        </unit>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

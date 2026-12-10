@@ -38,7 +38,10 @@ brazil_coords <- geo_brazil %>%
                              Site == "Maruipe" ~ "MARU",
                              Site == "Sa˜o Caetano" ~ "CAE",
                              Site == 'Salina' ~ "SAL",
-                             TRUE ~ "MAR"),
+                             Site == "Marisma high" ~ "MARH",
+                             Site == "Marisma medium" ~ "MARM",
+                             Site == "Marisma low" ~ "MARL",
+                             TRUE ~ NA),
          subplot_id = ifelse(No == 5, 5, subplot_id), # correct one mislabeled subplot
          Site = case_when(Site == "Marisma high" ~ "Marisma High",
                           Site == "Marisma medium" ~ "Marisma Medium",
@@ -47,6 +50,12 @@ brazil_coords <- geo_brazil %>%
   select(-c(No, Latitude, Longitude)) |> 
   # add_count(site_id, subplot_id) |>
   arrange(site_id, subplot_id)
+
+## add missing lat long, taken from CIFOR metadata 
+missing_site_position <- read_xlsx("data/primary_studies/CIFOR/missing_site_position.xlsx") %>% 
+  distinct() |> 
+  mutate(latitude = parse_lat(latitude),
+         longitude = parse_lon(longitude))
 
 missing_coords <- data.frame(site_id = "BER",
                              latitude = parse_lat("6 45 33.77 S"), 
@@ -63,9 +72,10 @@ missing_coords <- data.frame(site_id = "BER",
   add_row(site_id = "REG",
           latitude = -4.47705, 
           longitude = -37.77948) %>% 
+  bind_rows(missing_site_position) |> 
   mutate(position_method = "other low resolution",
          position_notes = "site-level coordinates") %>% 
-  rename(site_latitude = latitude, site_longitude = longitude)
+  rename(site_latitude = latitude, site_longitude = longitude) 
   # add_row(site_id = "CIL", # no coordinates in the original data
   #         latitude = parse_lat(""), 
   #         longitude = parse_lon("")) %>%
@@ -73,7 +83,7 @@ missing_coords <- data.frame(site_id = "BER",
 
 ## Forest Structure ####
 
-plants <- cifor_veg %>% 
+plant_coords <- cifor_veg %>% 
   rename(study_id = filename,
          site_id = `Site ID`, 
          plot_id = Plot, 
@@ -87,11 +97,8 @@ plants <- cifor_veg %>%
          plot_notes = notes) %>% 
   mutate(site_id = case_when(grepl("Maruipe", study_id) ~ "MARU", T ~ site_id)) %>% 
   left_join(brazil_coords) |> 
-  left_join(missing_coords) %>% 
-  mutate(study_id = gsub("_Data_Trees|Trees_dataset_", "", gsub(" |-", "_", study_id)),
-         plot_id = paste0(site_id, "_", plot_id),
-         subplot_id = paste0(plot_id, "_", subplot_id),
-         latitude = case_when(grepl("S|N", latitude) ~ parse_lat(latitude),
+  left_join(missing_coords) |> 
+  mutate(latitude = case_when(grepl("S|N", latitude) ~ parse_lat(latitude),
                               is.na(latitude) & !is.na(latitude_brazil) ~ latitude_brazil,
                               is.na(latitude) & !is.na(site_latitude) ~ site_latitude,
                               T ~ as.numeric(latitude)),
@@ -107,7 +114,15 @@ plants <- cifor_veg %>%
                            T ~ NA),
          day = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
                          grepl("/", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
-                         T ~ NA),
+                         T ~ NA))
+
+plants <- plant_coords |>   
+  mutate(study_id = gsub("_Data_Trees|Trees_dataset_", "", gsub(" |-", "_", study_id)),
+         study_id = gsub("_Brazil|_Indonesia|_Senegal|_Vietnam|_Mangrove", "", study_id),
+         study_id = recode(study_id, "SWAMP_Caet__2017" = "SWAMP_Caete_2017"),
+         plot_id = paste0(site_id, "_", plot_id),
+         subplot_id = paste0(plot_id, "_", subplot_id),
+
          dead_decay_class = case_when(`Status (live/1/2/3)` %in% c("1", "2", "3") ~ paste0("dc", `Status (live/1/2/3)`), T ~ NA),
          condition_live_or_dead = case_when(`Status (live/1/2/3)` %in% c("live", "L") ~ "live", 
                                             `Status (live/1/2/3)` %in% c("1", "2", "3", "D") ~ "dead",
@@ -149,30 +164,108 @@ plants <- cifor_veg %>%
 #   filter(longitude < -23) %>% 
 #   leaflet() %>% addTiles() %>% addCircleMarkers(radius = 1, label = ~study_id)
 
-coords <- plants %>% distinct(site_id, subplot_id, latitude, longitude, position_method, position_notes)
+coords <- plant_coords %>% distinct(site_id, plot_id, subplot_id, latitude, longitude) |> 
+  drop_na(latitude) |>
+  add_count(site_id, plot_id, subplot_id) |> 
+  filter(n == 1) |> select(-n)
+
+dates <- plant_coords %>% distinct(site_id, plot_id, subplot_id, year, month, day)
 
 ## Depthseries ####
 
 #create depth min and max columns based on formatting of `Depth Interval`, 3 different formatting types
 depthseries <- cifor_soil %>%  
   rename(site_id = `Site ID`, 
+         plot_id = Plot,
          subplot_id = `Sub-plot`, 
          core_latitude = Latitude, core_longitude = Longitude) %>% 
-  mutate(`Depth interval (cm)` = case_when(is.na(`Depth interval (cm)`) & grepl("-", `Collected sample depth range (cm)`) ~ `Collected sample depth range (cm)`, 
-                                           T ~ `Depth interval (cm)`)) %>% 
-  separate(`Depth interval (cm)`, c("depth_min", "depth_max"), sep = "-", fill = "left", remove = FALSE) %>% 
   mutate(study_id = gsub("Data_Soil_carbon_", "", gsub(" |-", "_", filename)),
-         # plot_id = paste(site_id, `Sub-plot`, sep = "_"),
-         # site_id = case_when(Plot == "Marisma High" ~ "MAR_H",
-         #                     Plot == "Marisma Low" ~ "MAR_L", 
-         #                     T ~ site_id),
+         study_id = gsub("_Brazil|_Indonesia|_Senegal|_Vietnam|_India", "", study_id),
+         study_id = recode(study_id, 
+                           "SWAMP_CanGio_2012" = "SWAMP_Can_Gio_2012",
+                           "SWAMP_Berahan_kulon_2019" = "SWAMP_Berahankulon_2019",
+                           "SWAMP_Bhitakarnika_2013" = "SWAMP_Bhitarkanita_2013", 
+                           "SWAMP_Furo_de_Chato_2017" = "SWAMP_Furo_do_Chato_2017",
+                           "SWAMP_Mangizal_Cauassu_2016" = "SWAMP_Manguezal_Cauassu_2016",
+                           "SWAMP_Mauripe_2017" = "SWAMP_Maruipe_2017"), 
+         # correct IDs so this can relate to the veg table
+         site_id = case_when(plot_id == "Marisma High" ~ "MARH",
+                             plot_id == "Marisma Low" ~ "MARL",
+                             plot_id == "Marisma Medium" ~ "MARM",
+                             site_id == "MAR" ~ "MARU",
+                             site_id == "Buruway, Kaimana" ~ "BURU",
+                             site_id == "Etna, Kaimana" ~ "ETNA",
+                             site_id == "Arguni, Kaimana" ~ "ARGU",
+                             site_id == "Kaimana City" ~ "KAI",
+                             site_id == "DEM" ~ "BER",
+                             grepl("Timbulsloko", filename) ~ "TIMB",
+                             T ~ site_id),
+         plot_id = case_when(plot_id == "Mangizal Cauassu" ~ "Manguezal Caussau",
+                             plot_id == "Rio Barreto" ~ "Barreto",
+                             plot_id == "Boca grande" ~ "Boca Grande",
+                             plot_id == "Caete" ~ "Caeté Mangrove",
+                             plot_id == "Furo de Chato" ~ "Furo do Chato",
+                             plot_id == "Mounde" ~ "Moundé",
+                             site_id == "BUN" ~ gsub("Bunaken ", "", plot_id),
+                             site_id == "KBR" ~ gsub("Kubu Raya ", "", plot_id), 
+                             site_id == "SEM" ~ gsub("Sembilang ", "", plot_id),
+                             site_id == "TAN" ~ gsub("Tanjung Putting ", "", plot_id),
+                             site_id == "TEM" ~ gsub("Teminabuan ", "", plot_id),
+                             site_id == "BER" ~ gsub("MF0_", "", plot_id),
+                             grepl("Timika", plot_id) ~ gsub("Timika ", "", plot_id),
+                             T ~ plot_id),
+       subplot_id = case_when(site_id == "CA_" ~ gsub("P", "", subplot_id), T ~ subplot_id),
          core_id = case_when(site_id == "Bintuni" ~ paste(site_id, subplot_id, sep = "_"), 
-                             !is.na(subplot_id) ~ paste(site_id, Plot, subplot_id, sep = "_"),
-                             is.na(subplot_id) ~ paste(site_id, Plot, sep = "_")),
+                             !is.na(subplot_id) ~ paste(site_id, plot_id, subplot_id, sep = "_"),
+                             is.na(subplot_id) ~ paste(site_id, plot_id, sep = "_")),
          method_id = "CIFOR",
-         depth_max = trimws(str_remove_all(depth_max, "\\*")),
+         `Depth interval (cm)` = case_when(is.na(`Depth interval (cm)`) & grepl("-", `Collected sample depth range (cm)`) ~ `Collected sample depth range (cm)`, 
+                                           T ~ `Depth interval (cm)`)) %>% 
+  left_join(coords) |> 
+  left_join(brazil_coords |> select(-Site)) |> 
+  left_join(missing_coords) |> 
+  left_join(dates) |> 
+  mutate(latitude = case_when(is.na(latitude) & !is.na(core_latitude) ~ as.numeric(core_latitude),
+                              is.na(latitude) & !is.na(latitude_brazil) ~ as.numeric(latitude_brazil),
+                              is.na(latitude) & !is.na(site_latitude) ~ as.numeric(site_latitude),
+                              site_id == "TIMB" ~ parse_lat("6 54 17.47 S"), 
+                              site_id == "BUN" ~ 1.694528,
+                              site_id == "MANG" ~ -4.448883333,
+                              site_id == "CA_" ~ 8.64705,
+                              site_id == "CAN" ~ 10.48330,
+                              site_id == "POR_C" ~ -4.53835,
+                              site_id == "POR_CT" ~ -4.539933333,
+                              site_id == "DEM" ~ -6.75938056,
+                              site_id == "TIM" ~ -6.90485278,
+                              site_id == "DJI" ~ 13.97611667,
+                              site_id == "FURO" ~ parse_lat("S00 50.480"),
+                              is.na(latitude) & site_id == "BHI" ~ 20.48278,
+                              T ~ as.numeric(latitude)),
+         longitude = case_when(is.na(longitude) & !is.na(core_longitude) ~ as.numeric(core_longitude),
+                               is.na(longitude) & !is.na(longitude_brazil) ~ as.numeric(longitude_brazil),
+                               is.na(longitude) & !is.na(site_longitude) ~ as.numeric(site_longitude),
+                               site_id == "TIMB" ~ parse_lon("110 30 18.67 E"),
+                               site_id == "BUN" ~ 124.803806,
+                               site_id == "MANG" ~ -37.78628333,
+                               site_id == "CA_" ~ 105.11574,
+                               site_id == "CAN" ~ 106.94244,
+                               site_id == "POR_C" ~ -37.78106667,
+                               site_id == "POR_CT" ~ -37.78308333,
+                               site_id == "DEM" ~ 110.54598333,
+                               site_id == "TIM" ~ 110.50518611,
+                               site_id == "DJI" ~ -16.61556667,
+                               site_id == "FURO" ~ parse_lon("W046 38.316"),
+                               is.na(longitude) & site_id == "BHI" ~ 86.69051,
+                               T ~ as.numeric(longitude)),
+         year = case_when(is.na(year) ~ as.numeric(str_sub(study_id, -4, -1)), T ~ year)) |> 
+  # select(contains("latitude"), contains("longitude"), everything())
+  
+  separate(`Depth interval (cm)`, c("depth_min", "depth_max"), sep = "-", fill = "left", remove = FALSE) %>% 
+  mutate(depth_max = trimws(str_remove_all(depth_max, "\\*")),
          fraction_carbon = round(as.numeric(`Carbon content (%)`)/100, 5),
          # fraction_nitrogen = as.numeric(`Nitrogen content (%)`)/100
+         # plot_id = paste(site_id, `Sub-plot`, sep = "_"),
+         # subplot_id = paste0(Plot, "_", subplot_id),
          dry_bulk_density = round(as.numeric(`Bulk density (g/cm3)`), 5),
          depth_min = case_when(is.na(depth_min) & `Collected sample depth range (cm)` == "270" ~ "100",
                                is.na(depth_min) & `Collected sample depth range (cm)` == "170" ~ "100",
@@ -191,16 +284,24 @@ depthseries <- cifor_soil %>%
   filter(!(depth_max == ">100" & is.na(fraction_carbon) & is.na(dry_bulk_density))) %>% 
   mutate(depth_interval_notes = ifelse(depth_max == ">100", "interval depth max is an estimate because author provided depth max as >100", NA),
          depth_max = case_when(depth_max == ">100" ~ "150", T ~ depth_max)) %>% 
-  select(study_id, site_id, core_id, method_id, everything()) %>% 
-  select(-c(contains("Mg C /ha"), contains("_Typology"), ...22, contains(" density"), contains("content"),
+  select(study_id, site_id, plot_id, core_id, method_id, latitude, longitude, position_method, position_notes, everything()) %>% 
+  select(-c(contains("Mg C /ha"), contains("_Typology"), ...22, contains(" density"), contains("content"), core_latitude, core_longitude,
+            site_latitude, site_longitude, latitude_brazil, longitude_brazil,
             `Carbon stocks (Mg/ha)`, `Soil N (Mg/ha)`, `C/N ratio`, contains("weight"), `Depth interval (cm)`, 
-            `Auger volume (cm3)`, contains("Collected"), `Soil organic matter depth (cm)`, `Bag. No`, filename))
-# need dates, coords, and core_id
+            `Auger volume (cm3)`, contains("Collected"), `Soil organic matter depth (cm)`, `Bag. No`, filename)) 
+  # reorderColumns("depthseries", .)
+# TODO: need missing coords, and core_id, and assign position method and notes
 
 # View(depthseries %>% filter(is.na(`Sub-plot`)))
 
-cores <- depthseries %>% distinct(study_id, site_id, core_id, Plot, subplot_id, core_latitude, core_longitude) %>% 
-  left_join(coords) # need to sort out marisma
+cores <- depthseries %>% distinct(study_id, site_id, plot_id, subplot_id, core_id, latitude, longitude, year, month, day) 
+
+cores |> filter(is.na(latitude)) |> distinct(site_id) |> pull(site_id) # missing coordinates for 25 sites...
+# plants |> filter(is.na(latitude)) |> distinct(site_id) |> pull(site_id) # Missing coords for 3 sites: "CIL" "TIM" "CA_"
+
+# testIDs(plants, cores, id_var = "site_id")
+testIDs(plants, cores, id_var = "study_id")
+
 
 # cifor_depthseries3 <- cifor_soil %>% 
 #   filter(!is.na(`Collected sample depth range (cm)`)) %>% 
@@ -231,116 +332,116 @@ cores <- depthseries %>% distinct(study_id, site_id, core_id, Plot, subplot_id, 
 # depthseries_join <- rbind(cifor_depthseries, cifor_depthseries2, cifor_depthseries3) 
 
 #create core id and standardize variable names
-depthseries_core_id <- depthseries_join %>% 
-  mutate(subsite_code = paste(`Site ID`, Plot, `Sub-plot`, sep = "_")) %>% 
-  group_by(`Site ID`, Plot, `Sub-plot`, depth_min) %>% 
-  mutate(n_depths = n(),
-         core_replicate = 1:n()) %>% 
-  ungroup() %>% 
-  mutate(core_id = paste(`Site ID`, Plot,`Sub-plot`, core_replicate, sep = "_"),
-         fraction_carbon = as.numeric(`Carbon content (%)`),
-         fraction_carbon = fraction_carbon/100,
-         method_id = "CIFOR",
-         dry_bulk_density = as.numeric(`Bulk density (g/cm3)`),
-         depth_interval_notes = ifelse(`Depth interval (cm)` == ">100", "depth interval categorized as >100", depth_interval_notes),
-         depth_min = ifelse(`Site ID` == "Arguni, Kaimana" & is.na(depth_min), 100, depth_min),
-         depth_max = ifelse(`Site ID` == "Arguni, Kaimana" & is.na(depth_max), 300, depth_max),
-         core_id = str_remove_all(core_id, "_NA")) %>%
-  rename(study_id = filename) %>%
-  select(study_id, core_id, method_id, `Site ID`, fraction_carbon, dry_bulk_density, 
-         depth_min, depth_max, depth_interval_notes, Plot, `Sub-plot`) 
-
-#spot fix depth interval error 
-depthseries <- depthseries_core_id %>% 
-  mutate(depth_min = ifelse(depth_min == 1183, 183, depth_min),
-         depth_max = ifelse(depth_max == 1233, 233, depth_max),
-         site_id = `Site ID`) %>% 
-  select(-Plot, -`Sub-plot`, -`Site ID`)
+# depthseries_core_id <- depthseries_join %>% 
+#   mutate(subsite_code = paste(`Site ID`, Plot, `Sub-plot`, sep = "_")) %>% 
+#   group_by(`Site ID`, Plot, `Sub-plot`, depth_min) %>% 
+#   mutate(n_depths = n(),
+#          core_replicate = 1:n()) %>% 
+#   ungroup() %>% 
+#   mutate(core_id = paste(`Site ID`, Plot,`Sub-plot`, core_replicate, sep = "_"),
+#          fraction_carbon = as.numeric(`Carbon content (%)`),
+#          fraction_carbon = fraction_carbon/100,
+#          method_id = "CIFOR",
+#          dry_bulk_density = as.numeric(`Bulk density (g/cm3)`),
+#          depth_interval_notes = ifelse(`Depth interval (cm)` == ">100", "depth interval categorized as >100", depth_interval_notes),
+#          depth_min = ifelse(`Site ID` == "Arguni, Kaimana" & is.na(depth_min), 100, depth_min),
+#          depth_max = ifelse(`Site ID` == "Arguni, Kaimana" & is.na(depth_max), 300, depth_max),
+#          core_id = str_remove_all(core_id, "_NA")) %>%
+#   rename(study_id = filename) %>%
+#   select(study_id, core_id, method_id, `Site ID`, fraction_carbon, dry_bulk_density, 
+#          depth_min, depth_max, depth_interval_notes, Plot, `Sub-plot`) 
+# 
+# #spot fix depth interval error 
+# depthseries <- depthseries_core_id %>% 
+#   mutate(depth_min = ifelse(depth_min == 1183, 183, depth_min),
+#          depth_max = ifelse(depth_max == 1233, 233, depth_max),
+#          site_id = `Site ID`) %>% 
+#   select(-Plot, -`Sub-plot`, -`Site ID`)
 
 #reorder columns 
-depthseries <- reorderColumns("depthseries", depthseries)
+# depthseries <- reorderColumns("depthseries", depthseries)
 
 
 ##  Cores ####
 
 #join core id by site, plot, subplot 
-core_id <- depthseries_core_id %>% 
-  select(core_id, Plot, `Sub-plot`, `Site ID`) %>% distinct()
-  
-cifor_soil <- left_join(cifor_soil, core_id, by = c("Site ID", "Plot", "Sub-plot"))
-
-
-#get any missing plot level position data from vegetation table 
-latlong.biomass <- cifor_veg %>% 
-  select(`Site ID`, Plot, `Sub-plot`, Latitude, Longitude, filename) %>%
-  filter(`Site ID` != "FUR") %>% filter(`Site ID` != "FURO") %>% 
-  mutate(Plot = case_when(Plot == "Barreto" ~ "Rio Barreto", 
-                          Plot == "Boca Grande" ~ "Boca grande",
-                          Plot == "Furo do Chato" ~ "Furo de Chato",
-                          Plot == "Moundé" ~ "Mounde",
-                          Plot == "Salinas" ~ "Salino",
-                          Plot == "Manguezal Caussau" ~ "Mangizal Cauassu",
-                          `Site ID` == "BUN" ~ paste("Bunaken", Plot, sep = " "),
-                          `Site ID` == "KBR" ~ paste("Kubu Raya", Plot, sep = " "),
-                          `Site ID` == "SEM" ~ paste("Sembilang", Plot, sep = " "),
-                          `Site ID` == "TAN" ~ paste("Tanjung Putting", Plot, sep = " "), 
-                          `Site ID` == "TEM" ~ paste("Teminabuan", Plot, sep = " "),
-                          `Site ID` == "CA_" ~ paste("_", Plot, sep = ""),
-                          TRUE ~ Plot)) %>% drop_na() %>%
-  select(`Site ID`, Plot, `Sub-plot`, Latitude, Longitude)
-  
-#start cores table with position data pulled from soils table// create core id 
-latlong.soil <- cifor_soil %>% 
-  select(`Site ID`, Plot, `Sub-plot`, Latitude, Longitude, filename, core_id) %>% distinct()
+# core_id <- depthseries_core_id %>% 
+#   select(core_id, Plot, `Sub-plot`, `Site ID`) %>% distinct()
+#   
+# cifor_soil <- left_join(cifor_soil, core_id, by = c("Site ID", "Plot", "Sub-plot"))
+# 
+# 
+# #get any missing plot level position data from vegetation table 
+# latlong.biomass <- cifor_veg %>% 
+#   select(`Site ID`, Plot, `Sub-plot`, Latitude, Longitude, filename) %>%
+#   filter(`Site ID` != "FUR") %>% filter(`Site ID` != "FURO") %>% 
+#   mutate(Plot = case_when(Plot == "Barreto" ~ "Rio Barreto", 
+#                           Plot == "Boca Grande" ~ "Boca grande",
+#                           Plot == "Furo do Chato" ~ "Furo de Chato",
+#                           Plot == "Moundé" ~ "Mounde",
+#                           Plot == "Salinas" ~ "Salino",
+#                           Plot == "Manguezal Caussau" ~ "Mangizal Cauassu",
+#                           `Site ID` == "BUN" ~ paste("Bunaken", Plot, sep = " "),
+#                           `Site ID` == "KBR" ~ paste("Kubu Raya", Plot, sep = " "),
+#                           `Site ID` == "SEM" ~ paste("Sembilang", Plot, sep = " "),
+#                           `Site ID` == "TAN" ~ paste("Tanjung Putting", Plot, sep = " "), 
+#                           `Site ID` == "TEM" ~ paste("Teminabuan", Plot, sep = " "),
+#                           `Site ID` == "CA_" ~ paste("_", Plot, sep = ""),
+#                           TRUE ~ Plot)) %>% drop_na() %>%
+#   select(`Site ID`, Plot, `Sub-plot`, Latitude, Longitude)
+#   
+# #start cores table with position data pulled from soils table// create core id 
+# latlong.soil <- cifor_soil %>% 
+#   select(`Site ID`, Plot, `Sub-plot`, Latitude, Longitude, filename, core_id) %>% distinct()
 
 
 #join to fill in position data from veg
-latlong.full <- left_join(latlong.soil, latlong.biomass, by = c("Site ID", "Plot", "Sub-plot")) %>% 
-  mutate(Latitude = if_else(is.na(Latitude.x), Latitude.y, Latitude.x),
-         Longitude = if_else(is.na(Longitude.x), Longitude.y, Longitude.x)) %>% 
-                rename(latitude = Latitude, 
-                       longitude = Longitude,
-                       site_id = `Site ID`) %>% 
-                select(-Latitude.x, -Latitude.y, -Longitude.x, -Longitude.y) %>% distinct()
+# latlong.full <- left_join(latlong.soil, latlong.biomass, by = c("Site ID", "Plot", "Sub-plot")) %>% 
+#   mutate(Latitude = if_else(is.na(Latitude.x), Latitude.y, Latitude.x),
+#          Longitude = if_else(is.na(Longitude.x), Longitude.y, Longitude.x)) %>% 
+#                 rename(latitude = Latitude, 
+#                        longitude = Longitude,
+#                        site_id = `Site ID`) %>% 
+#                 select(-Latitude.x, -Latitude.y, -Longitude.x, -Longitude.y) %>% distinct()
 
-cifor_cores <- latlong.full %>% 
-  mutate(latitude = case_when(site_id == "DEM" ~ "-6.75938056",
-                              site_id == "TIM" ~ "-6.90485278",
-                              site_id == "DJI" ~ "13.97611667",
-                              site_id == "FURO" ~ "S00 50.480",
-                              TRUE ~ latitude),
-         longitude = case_when(site_id == "DEM" ~ "110.54598333",
-                               site_id == "TIM" ~ "110.50518611",
-                               site_id == "DJI" ~ "-16.61556667",
-                               site_id == "FURO" ~ "W046 38.316",
-                               TRUE ~ longitude)) %>% 
-      select(filename, site_id,latitude, longitude, Plot, `Sub-plot`, core_id) %>% distinct()
+# cifor_cores <- latlong.full %>% 
+#   mutate(latitude = case_when(site_id == "DEM" ~ "-6.75938056",
+#                               site_id == "TIM" ~ "-6.90485278",
+#                               site_id == "DJI" ~ "13.97611667",
+#                               site_id == "FURO" ~ "S00 50.480",
+#                               TRUE ~ latitude),
+#          longitude = case_when(site_id == "DEM" ~ "110.54598333",
+#                                site_id == "TIM" ~ "110.50518611",
+#                                site_id == "DJI" ~ "-16.61556667",
+#                                site_id == "FURO" ~ "W046 38.316",
+#                                TRUE ~ longitude)) %>% 
+#       select(filename, site_id,latitude, longitude, Plot, `Sub-plot`, core_id) %>% distinct()
 
 
 #Convert and standardize all coords to lat long
   #extract each format, parse lat long, join 
-require(parzer)
-subset_1 <- cifor_cores[grepl("°", cifor_cores$latitude),] %>% 
-  separate(latitude, c(NA, "latitude"), sep= " ") %>% 
-  separate(longitude, c(NA, "longitude"), sep =  " ") %>% 
-  mutate(latitude = paste(latitude, "N", sep = ""),
-         longitude = paste(longitude, "E", sep = "")) %>% 
-  mutate(latitude = parzer::parse_lat(latitude),
-         longitude = parzer::parse_lon(longitude))
-
-out_1 <- cifor_cores[!grepl("°", cifor_cores$latitude),]
-
-cores1 <- rbind(subset_1, out_1) %>% fill()
+# require(parzer)
+# subset_1 <- cifor_cores[grepl("°", cifor_cores$latitude),] %>% 
+#   separate(latitude, c(NA, "latitude"), sep= " ") %>% 
+#   separate(longitude, c(NA, "longitude"), sep =  " ") %>% 
+#   mutate(latitude = paste(latitude, "N", sep = ""),
+#          longitude = paste(longitude, "E", sep = "")) %>% 
+#   mutate(latitude = parzer::parse_lat(latitude),
+#          longitude = parzer::parse_lon(longitude))
+# 
+# out_1 <- cifor_cores[!grepl("°", cifor_cores$latitude),]
+# 
+# cores1 <- rbind(subset_1, out_1) %>% fill()
 
 
 #convert other format to lat lon and replace 
-subset_2 <- cores1 %>% filter(grepl("S", latitude)) %>% 
-                  mutate(latitude = parzer::parse_lat(latitude),
-                         longitude = parzer::parse_lon(longitude))
-
-out_2 <- cores1 %>% filter(!grepl("S", latitude))
-
-cores2 <- rbind(subset_2, out_2) %>% distinct()
+# subset_2 <- cores1 %>% filter(grepl("S", latitude)) %>% 
+#                   mutate(latitude = parzer::parse_lat(latitude),
+#                          longitude = parzer::parse_lon(longitude))
+# 
+# out_2 <- cores1 %>% filter(!grepl("S", latitude))
+# 
+# cores2 <- rbind(subset_2, out_2) %>% distinct()
 
 
 #format cores table and add remaining site level position maunally 
@@ -357,78 +458,75 @@ cores_format <- cores2 %>%
   select(-Plot, -`Sub-plot`) %>% distinct()
 
 ##add brazil position data and create matching core_id to merge 
-geo_brazil_filter <- geo_brazil %>% 
-  filter(!Site == "Maruipe") %>% filter(!site_id == "BAR") %>% filter(!site_id == "CAE") %>% 
-  filter(!site_id == "BOC") %>% filter(!site_id == "FURO") %>% filter(!site_id == "FURO") %>% 
-  filter(!site_id == "MAN") %>% filter(!site_id == "SAL") %>% 
-  mutate(subsite_code = paste(site_id, Site,`Sub-Plot`, sep = "_")) %>% 
-  group_by(site_id, Site, `Sub-Plot`, latitude, longitude) %>% 
-  mutate(core_replicate = 1:n()) %>% 
-  ungroup() %>% 
-  mutate(core_id = case_when(site_id == "CAET" ~ paste(site_id, "Caete",`Sub-Plot`, core_replicate, sep = "_"),
-                             site_id == "MAR" ~ paste(site_id, Site,`Sub-Plot`, core_replicate, sep = "_"),
-                             site_id == "FUR" ~ paste(site_id, "Furo de Chato",`Sub-Plot`, core_replicate, sep = "_"))) %>% 
-  select(site_id, core_id, latitude, longitude) %>% distinct()
+# geo_brazil_filter <- geo_brazil %>% 
+#   filter(!Site == "Maruipe") %>% filter(!site_id == "BAR") %>% filter(!site_id == "CAE") %>% 
+#   filter(!site_id == "BOC") %>% filter(!site_id == "FURO") %>% filter(!site_id == "FURO") %>% 
+#   filter(!site_id == "MAN") %>% filter(!site_id == "SAL") %>% 
+#   mutate(subsite_code = paste(site_id, Site,`Sub-Plot`, sep = "_")) %>% 
+#   group_by(site_id, Site, `Sub-Plot`, latitude, longitude) %>% 
+#   mutate(core_replicate = 1:n()) %>% 
+#   ungroup() %>% 
+#   mutate(core_id = case_when(site_id == "CAET" ~ paste(site_id, "Caete",`Sub-Plot`, core_replicate, sep = "_"),
+#                              site_id == "MAR" ~ paste(site_id, Site,`Sub-Plot`, core_replicate, sep = "_"),
+#                              site_id == "FUR" ~ paste(site_id, "Furo de Chato",`Sub-Plot`, core_replicate, sep = "_"))) %>% 
+#   select(site_id, core_id, latitude, longitude) %>% distinct()
 
 
 
-cores_join <- left_join(cores_format, geo_brazil_filter, by = c("site_id", "core_id")) %>% 
-  mutate(latitude = if_else(is.na(latitude.x), latitude.y, latitude.x),
-         longitude = if_else(is.na(longitude.x), longitude.y, longitude.x)) %>% 
-  select(-latitude.x, -latitude.y, -longitude.x, -longitude.y)
+# cores_join <- left_join(cores_format, geo_brazil_filter, by = c("site_id", "core_id")) %>% 
+#   mutate(latitude = if_else(is.na(latitude.x), latitude.y, latitude.x),
+#          longitude = if_else(is.na(longitude.x), longitude.y, longitude.x)) %>% 
+#   select(-latitude.x, -latitude.y, -longitude.x, -longitude.y)
   
 
-## add missing lat long, taken from CIFOR metadata 
-missing_site_position <- read_xlsx("data/primary_studies/CIFOR/missing_site_position.xlsx") %>% 
-  mutate(latitude = parse_lat(latitude),
-         longitude = parse_lon(longitude))
 
-cores <- cores_join %>% 
-  mutate(latitude = case_when(site_id == "BUN" ~ 1.694528,
-                              site_id == "MANG" ~ -4.448883333,
-                              site_id == "CA_" ~ 8.64705,
-                              site_id == "CAN" ~ 10.48330,
-                              site_id == "POR_C" ~ -4.53835,
-                              site_id == "POR_CT" ~ -4.539933333,
-                              is.na(latitude)|core_id == "BHI_BK1A_1_1" & site_id == "BHI" ~ 20.48278,
-                              TRUE ~ latitude),
-         longitude = case_when(site_id == "BUN" ~ 124.803806,
-                              site_id == "MANG" ~ -37.78628333,
-                              site_id == "CA_" ~ 105.11574,
-                              site_id == "CAN" ~ 106.94244,
-                              site_id == "POR_C" ~ -37.78106667,
-                              site_id == "POR_CT" ~ -37.78308333,
-                              is.na(longitude)|core_id == "BHI_BK1A_1_1" & site_id == "BHI" ~ 86.69051,
-                              TRUE ~ longitude)) %>% 
-  left_join(missing_site_position, by = "site_id") %>% 
-  mutate(latitude = if_else(is.na(latitude.x), latitude.y, latitude.x),
-         longitude = if_else(is.na(longitude.x), longitude.y, longitude.x),
-         core_id = str_remove_all(core_id, "_NA"),
-         position_notes = ifelse(core_id == "BHI_BK1A_1_1", "position at site level", position_notes)) %>% 
-  select(-latitude.x, -latitude.y, -longitude.x, -longitude.y) %>% distinct()
+
+# cores <- cores_join %>% 
+#   mutate(latitude = case_when(site_id == "BUN" ~ 1.694528,
+#                               site_id == "MANG" ~ -4.448883333,
+#                               site_id == "CA_" ~ 8.64705,
+#                               site_id == "CAN" ~ 10.48330,
+#                               site_id == "POR_C" ~ -4.53835,
+#                               site_id == "POR_CT" ~ -4.539933333,
+#                               is.na(latitude)|core_id == "BHI_BK1A_1_1" & site_id == "BHI" ~ 20.48278,
+#                               TRUE ~ latitude),
+#          longitude = case_when(site_id == "BUN" ~ 124.803806,
+#                               site_id == "MANG" ~ -37.78628333,
+#                               site_id == "CA_" ~ 105.11574,
+#                               site_id == "CAN" ~ 106.94244,
+#                               site_id == "POR_C" ~ -37.78106667,
+#                               site_id == "POR_CT" ~ -37.78308333,
+#                               is.na(longitude)|core_id == "BHI_BK1A_1_1" & site_id == "BHI" ~ 86.69051,
+#                               TRUE ~ longitude)) %>% 
+#   left_join(missing_site_position, by = "site_id") %>% 
+#   mutate(latitude = if_else(is.na(latitude.x), latitude.y, latitude.x),
+#          longitude = if_else(is.na(longitude.x), longitude.y, longitude.x),
+#          core_id = str_remove_all(core_id, "_NA"),
+#          position_notes = ifelse(core_id == "BHI_BK1A_1_1", "position at site level", position_notes)) %>% 
+#   select(-latitude.x, -latitude.y, -longitude.x, -longitude.y) %>% distinct()
 
 ##extract year 
-cores <- cores %>% 
-  mutate(year = case_when(endsWith(study_id, "2017-Brazil") ~ 2017,
-                          endsWith(study_id, "2019") ~ 2019,
-                          endsWith(study_id, "2014")| endsWith(study_id, "Senegal") ~ 2014,
-                          endsWith(study_id, "India") ~ 2013,
-                          endsWith(study_id, "2011")|endsWith(study_id, "2011-Indonesia") ~ 2011,
-                          endsWith(study_id, "Vietnam") ~ 2012,
-                          endsWith(study_id, "2016-Brazil") ~ 2016,
-                          endsWith(study_id, "2017-Indonesia") ~ 2017,
-                          endsWith(study_id, "2016-Indonesia") ~ 2016,
-                          endsWith(study_id, "2015-Indonesia") ~ 2015,
-                          endsWith(study_id, "2018-Indonesia") ~ 2018,
-                          site_id == "TAN" ~ 2009))
-
-cores <- reorderColumns("cores", cores) 
+# cores <- cores %>% 
+#   mutate(year = case_when(endsWith(study_id, "2017-Brazil") ~ 2017,
+#                           endsWith(study_id, "2019") ~ 2019,
+#                           endsWith(study_id, "2014")| endsWith(study_id, "Senegal") ~ 2014,
+#                           endsWith(study_id, "India") ~ 2013,
+#                           endsWith(study_id, "2011")|endsWith(study_id, "2011-Indonesia") ~ 2011,
+#                           endsWith(study_id, "Vietnam") ~ 2012,
+#                           endsWith(study_id, "2016-Brazil") ~ 2016,
+#                           endsWith(study_id, "2017-Indonesia") ~ 2017,
+#                           endsWith(study_id, "2016-Indonesia") ~ 2016,
+#                           endsWith(study_id, "2015-Indonesia") ~ 2015,
+#                           endsWith(study_id, "2018-Indonesia") ~ 2018,
+#                           site_id == "TAN" ~ 2009))
+# 
+# cores <- reorderColumns("cores", cores) 
 
 
 ## Write Brazil Data for Workshop ####
 
-brazil_cifor <- plants %>% filter(longitude < -23)
-write_csv(brazil_cifor, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_forest_structure.csv")
+# brazil_cifor <- plants %>% filter(longitude < -23)
+# write_csv(brazil_cifor, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_forest_structure.csv")
 
 # these study ID's wont match now..
 dois <- data.frame(study_id = "SWAMP_Data_Trees_Acarau_Boca_Brazil_2016",
@@ -465,14 +563,14 @@ article_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>%
   mutate(bibliography_id = "Kauffman_et_al_2018_article",
          month = "Sep")
 
-brazil_bibs <- do.call(rbind, data_bib_list) %>% 
-  full_join(dois) %>% 
-  mutate(bibliography_id = paste0(study_id, "_data")) %>% 
-  bind_rows(article_bib) %>% 
-  select(bibliography_id, study_id, everything()) %>% 
-  remove_rownames()
-
-write_csv(brazil_bibs, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_associated_sources.csv")
+# brazil_bibs <- do.call(rbind, data_bib_list) %>% 
+#   full_join(dois) %>% 
+#   mutate(bibliography_id = paste0(study_id, "_data")) %>% 
+#   bind_rows(article_bib) %>% 
+#   select(bibliography_id, study_id, everything()) %>% 
+#   remove_rownames()
+# 
+# write_csv(brazil_bibs, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_associated_sources.csv")
 
 ###########
 
