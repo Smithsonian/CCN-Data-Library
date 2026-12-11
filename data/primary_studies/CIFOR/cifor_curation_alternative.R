@@ -1,5 +1,5 @@
 ## CIFOR data ingestion - alternative data format 
-# contact: Rose Cheney , cheneyr@si.edu
+# contact: wolfejax@si.edu
 
 library(dplyr)
 library(tidyverse)
@@ -8,7 +8,6 @@ library(parzer)
 library(leaflet)
 library(lubridate)
 library(RefManageR)
-
 
 #helper functions
 source("scripts/1_data_formatting/curation_functions.R") # For curation
@@ -22,7 +21,11 @@ source("scripts/1_data_formatting/cifor_utility_functions.R") # for CIFOR
 cifor_soil <- synthCIFOR(data_type = "soil") #sediment
 cifor_veg <- synthCIFOR(data_type = "vegetation") #biomass and necromass 
 
-#missing geographic coordinate sheets (brazil sites)
+## Curation ####
+
+## ...Coordinates ####
+
+# missing geographic coordinate sheets (brazil sites)
 geo_brazil <- read_xlsx("data/primary_studies/CIFOR/original/Kauffman_2019_BocaGrande_soil/Geographic Coordinate for SWAMP dataset-Mangrove soil carbon-Brazil-2017.xlsx",2)
 
 brazil_coords <- geo_brazil %>% 
@@ -72,18 +75,30 @@ missing_coords <- data.frame(site_id = "BER",
   add_row(site_id = "REG",
           latitude = -4.47705, 
           longitude = -37.77948) %>% 
+  add_row(site_id = "CAU_LS",
+          latitude = parse_lat("02°51.268 S"), 
+          longitude = parse_lon("40°01.628 W")) %>% 
+  add_row(site_id = "CAU_OS",
+          latitude = parse_lat("02°51.078 S"), 
+          longitude = parse_lon("40°01.753 W")) %>% 
+  # pulled Cumbe Brazil coords from Google Earth
+  add_row(site_id = "CUM_NC",
+          latitude = -4.480056, 
+          longitude = -37.771167) %>% 
+  add_row(site_id = "CUM_LC",
+          latitude = -4.487753, 
+          longitude = -37.765754) %>% 
+  # coords from supplementary info 
+  # https://static-content.springer.com/esm/art%3A10.1038%2Fnclimate2734/MediaObjects/41558_2015_BFnclimate2734_MOESM352_ESM.pdf
+  add_row(site_id = "CIL", # no coordinates in the original data
+          latitude = parse_lat("07 43'25 S"),
+          longitude = parse_lon("108 57'29 E")) %>%
   bind_rows(missing_site_position) |> 
-  mutate(position_method = "other low resolution",
-         position_notes = "site-level coordinates") %>% 
   rename(site_latitude = latitude, site_longitude = longitude) 
-  # add_row(site_id = "CIL", # no coordinates in the original data
-  #         latitude = parse_lat(""), 
-  #         longitude = parse_lon("")) %>%
-# TIM and CA_ each have one row w/o coords
 
-## Forest Structure ####
+## ...Forest Structure ####
 
-plant_coords <- cifor_veg %>% 
+plants <- cifor_veg %>% 
   rename(study_id = filename,
          site_id = `Site ID`, 
          plot_id = Plot, 
@@ -98,11 +113,17 @@ plant_coords <- cifor_veg %>%
   mutate(site_id = case_when(grepl("Maruipe", study_id) ~ "MARU", T ~ site_id)) %>% 
   left_join(brazil_coords) |> 
   left_join(missing_coords) |> 
-  mutate(latitude = case_when(grepl("S|N", latitude) ~ parse_lat(latitude),
+  mutate(latitude = case_when(site_id == "CA_" ~ 8.6381400, # spot fix for one incorrect coord,
+                              site_id == "TIM" & plot_id == "7" & subplot_id == "6" ~ -4.834472,
+                              plot_id == "BK1A" ~ 20.48278,
+                              grepl("S|N", latitude) ~ parse_lat(latitude),
                               is.na(latitude) & !is.na(latitude_brazil) ~ latitude_brazil,
                               is.na(latitude) & !is.na(site_latitude) ~ site_latitude,
                               T ~ as.numeric(latitude)),
-         longitude = case_when(grepl("W|E", longitude) ~ parse_lon(longitude), 
+         longitude = case_when(site_id == "CA_" ~ 105.078470, # spot fix for one incorrect coord,
+                               site_id == "TIM" & plot_id == "7" & subplot_id == "6" ~ 136.8076,
+                               plot_id == "BK1A" ~ 86.69051,
+                               grepl("W|E", longitude) ~ parse_lon(longitude), 
                                is.na(longitude) & !is.na(longitude_brazil) ~ longitude_brazil,
                                is.na(longitude) & !is.na(site_longitude) ~ site_longitude,
                                T ~ as.numeric(longitude)),
@@ -114,20 +135,27 @@ plant_coords <- cifor_veg %>%
                            T ~ NA),
          day = case_when(grepl("-", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`, format ="%Y-%m-%d")),
                          grepl("/", `Data collection date (dd/mm/yyyy)`) ~ day(as.Date(`Data collection date (dd/mm/yyyy)`,  format = "%d/%m/%Y")),
-                         T ~ NA))
-
-plants <- plant_coords |>   
+                         T ~ NA)) |> 
   mutate(study_id = gsub("_Data_Trees|Trees_dataset_", "", gsub(" |-", "_", study_id)),
          study_id = gsub("_Brazil|_Indonesia|_Senegal|_Vietnam|_Mangrove", "", study_id),
          study_id = recode(study_id, "SWAMP_Caet__2017" = "SWAMP_Caete_2017"),
-         plot_id = paste0(site_id, "_", plot_id),
-         subplot_id = paste0(plot_id, "_", subplot_id),
-
+         # consolidate study IDs for data published together...
+         study_id = case_when(study_id %in% c("SWAMP_Case_Shell_2014", "SWAMP_Jardin_Du_Elephant_2014", "SWAMP_Lac_Simba_Deux_2014", "SWAMP_Lac_Simba_2014", 
+                                              "SWAMP_Lac_Sounga_Deux_2014", "SWAMP_Lac_Sounga_2014", "SWAMP_Mwana_Mouele_South_2014", "SWAMP_Mwana_Mouele_2014",
+                                              "SWAMP_Ndougou_2014", "SWAMP_Paga_2014") ~ "SWAMP_Gabon_2014", 
+                              study_id %in% c("SWAMP_BRM10_2014", "SWAMP_MRM8_2014", "SWAMP_MRT7_2014", "SWAMP_MRT9_2014", "SWAMP_NCM1_2014",
+                                              "SWAMP_NCM4_2014", "SWAMP_NCM5_2014", "SWAMP_NCT2_2014", "SWAMP_NCT3_2014", "SWAMP_NCT6_2014") ~ "SWAMP_Liberia_2014",
+                              study_id %in% c("SWAMP_Bambouchine_2014", "SWAMP_Massotie_2014", "SWAMP_Moka_River_II_2014",  "SWAMP_Moka_2014", "SWAMP_Mud_Bank_2014",      
+                                              "SWAMP_Nzeme_River_II_2014", "SWAMP_Nzeme_2014") ~ "SWAMP_Gabon_North_2014",
+                              study_id %in% c("SWAMP_Berahankulon_2019", "SWAMP_Timbulsloko_2019") ~ "SWAMP_Demak_2019",
+                              grepl("_West_Papua_", study_id) ~ "SWAMP_West_Papua",
+                              T ~ study_id),
+         impact_class = case_when(grepl("Camaro|Shrimp|Camarao", study_id) ~ "shrimp farm", T ~ NA),
          dead_decay_class = case_when(`Status (live/1/2/3)` %in% c("1", "2", "3") ~ paste0("dc", `Status (live/1/2/3)`), T ~ NA),
          condition_live_or_dead = case_when(`Status (live/1/2/3)` %in% c("live", "L") ~ "live", 
                                             `Status (live/1/2/3)` %in% c("1", "2", "3", "D") ~ "dead",
                                             T ~ NA),
-         dbh_cm = as.numeric(dbh_cm),
+         dbh_cm = as.numeric(dbh_cm), # two notes included which indicate NA dbh..gets coerced to NA anyways
          subplot_area_ha = case_when(subplot_area_ha %in% c("Circular 2m diameter", "Circular 2m diamter") ~ (pi*2^2)/10000, # they mean radius, not diameter
                                      subplot_area_ha %in% c("Circular 7m diameter", "Circular 7m diamter") ~ (pi*7^2)/10000, 
                                      `Sub-plot design` == "Circular 7m diameter for trees >5cm DBH and 2m diameter for <5cm DBh" & dbh_cm >= 5 ~ (pi*7^2)/10000,
@@ -155,39 +183,40 @@ plants <- plant_coords |>
             contains("BGC"), contains("Basal"), contains("_brazil"), site_latitude, site_longitude, 
             `wood density (g/cm3)`, `volume (cm3)`, `Wood Mass AG (kg)`, `BG root mass (kg)`, `Sub-plot design`,
             `Species name (local)`, `Data collection date (dd/mm/yyyy)`, `Status (live/1/2/3)`, Site)) |> 
-  select(study_id, site_id, plot_id, subplot_id, year, month, day, latitude, longitude, position_method, position_notes, subplot_area_ha, everything())
+  select(study_id, site_id, plot_id, subplot_id, year, month, day, latitude, longitude, subplot_area_ha, everything())
 
-# View(curate_veg %>%  filter(is.na(latitude)))
-# curate_veg %>%  distinct(species_code) %>% arrange(species_code)
+# isolate coordinates to supply to the soils data where missing
+coords <- plants %>% distinct(site_id, plot_id, subplot_id, latitude, longitude) |> 
+  drop_na(latitude) |> 
+  # some multiple coordinates for certain subplots...maybe they measured at individual trees?
+  group_by(site_id, plot_id, subplot_id) |> 
+  summarise(latitude = mean(latitude), longitude = mean(longitude)) 
+  # add_count(site_id, plot_id, subplot_id) 
 
-# curate_veg %>% distinct(study_id, site_id, plot_id, subplot_id, latitude, longitude) %>% 
-#   filter(longitude < -23) %>% 
-#   leaflet() %>% addTiles() %>% addCircleMarkers(radius = 1, label = ~study_id)
+dates <- plants %>% distinct(site_id, plot_id, subplot_id, year, month, day) 
+  # add_count(site_id, plot_id, subplot_id) 
+# Bintuni is the only case where veg plots were sampled twice 
 
-coords <- plant_coords %>% distinct(site_id, plot_id, subplot_id, latitude, longitude) |> 
-  drop_na(latitude) |>
-  add_count(site_id, plot_id, subplot_id) |> 
-  filter(n == 1) |> select(-n)
-
-dates <- plant_coords %>% distinct(site_id, plot_id, subplot_id, year, month, day)
-
-## Depthseries ####
+## ...Depthseries ####
 
 #create depth min and max columns based on formatting of `Depth Interval`, 3 different formatting types
 depthseries <- cifor_soil %>%  
   rename(site_id = `Site ID`, 
          plot_id = Plot,
          subplot_id = `Sub-plot`, 
+         sample_id = `No ID`,
          core_latitude = Latitude, core_longitude = Longitude) %>% 
   mutate(study_id = gsub("Data_Soil_carbon_", "", gsub(" |-", "_", filename)),
          study_id = gsub("_Brazil|_Indonesia|_Senegal|_Vietnam|_India", "", study_id),
          study_id = recode(study_id, 
+                           "SWAMP_Salina_2017" = "SWAMP_Salinas_2017",
                            "SWAMP_CanGio_2012" = "SWAMP_Can_Gio_2012",
                            "SWAMP_Berahan_kulon_2019" = "SWAMP_Berahankulon_2019",
                            "SWAMP_Bhitakarnika_2013" = "SWAMP_Bhitarkanita_2013", 
                            "SWAMP_Furo_de_Chato_2017" = "SWAMP_Furo_do_Chato_2017",
                            "SWAMP_Mangizal_Cauassu_2016" = "SWAMP_Manguezal_Cauassu_2016",
-                           "SWAMP_Mauripe_2017" = "SWAMP_Maruipe_2017"), 
+                           "SWAMP_Mauripe_2017" = "SWAMP_Maruipe_2017",
+                           "SWAMP_Manguinho_2016" = "SWAMP_Manginho_2016"), 
          # correct IDs so this can relate to the veg table
          site_id = case_when(plot_id == "Marisma High" ~ "MARH",
                              plot_id == "Marisma Low" ~ "MARL",
@@ -215,30 +244,30 @@ depthseries <- cifor_soil %>%
                              grepl("Timika", plot_id) ~ gsub("Timika ", "", plot_id),
                              T ~ plot_id),
        subplot_id = case_when(site_id == "CA_" ~ gsub("P", "", subplot_id), T ~ subplot_id),
-         core_id = case_when(site_id == "Bintuni" ~ paste(site_id, subplot_id, sep = "_"), 
-                             !is.na(subplot_id) ~ paste(site_id, plot_id, subplot_id, sep = "_"),
-                             is.na(subplot_id) ~ paste(site_id, plot_id, sep = "_")),
-         method_id = "CIFOR",
-         `Depth interval (cm)` = case_when(is.na(`Depth interval (cm)`) & grepl("-", `Collected sample depth range (cm)`) ~ `Collected sample depth range (cm)`, 
-                                           T ~ `Depth interval (cm)`)) %>% 
+       core_id = case_when(site_id == "Bintuni" ~ paste(site_id, subplot_id, sep = "_"), 
+                           !is.na(subplot_id) ~ paste(site_id, plot_id, subplot_id, sep = "_"),
+                           is.na(subplot_id) ~ paste(site_id, plot_id, sep = "_")),
+       method_id = "CIFOR",
+       `Depth interval (cm)` = case_when(is.na(`Depth interval (cm)`) & grepl("-", `Collected sample depth range (cm)`) ~ `Collected sample depth range (cm)`, 
+                                         T ~ `Depth interval (cm)`)) %>% 
   left_join(coords) |> 
   left_join(brazil_coords |> select(-Site)) |> 
   left_join(missing_coords) |> 
   left_join(dates) |> 
+  # anything commented out for coords has already been fixed earlier in the script
   mutate(latitude = case_when(is.na(latitude) & !is.na(core_latitude) ~ as.numeric(core_latitude),
                               is.na(latitude) & !is.na(latitude_brazil) ~ as.numeric(latitude_brazil),
                               is.na(latitude) & !is.na(site_latitude) ~ as.numeric(site_latitude),
-                              site_id == "TIMB" ~ parse_lat("6 54 17.47 S"), 
+                              site_id == "TIMB" ~ parse_lat("6 54 17.47 S"),
                               site_id == "BUN" ~ 1.694528,
-                              site_id == "MANG" ~ -4.448883333,
-                              site_id == "CA_" ~ 8.64705,
                               site_id == "CAN" ~ 10.48330,
                               site_id == "POR_C" ~ -4.53835,
                               site_id == "POR_CT" ~ -4.539933333,
-                              site_id == "DEM" ~ -6.75938056,
-                              site_id == "TIM" ~ -6.90485278,
-                              site_id == "DJI" ~ 13.97611667,
-                              site_id == "FURO" ~ parse_lat("S00 50.480"),
+                              # site_id == "MANG" ~ -4.448883333,
+                              # site_id == "DEM" ~ -6.75938056,
+                              # site_id == "TIM" ~ -6.90485278,
+                              # site_id == "DJI" ~ 13.97611667,
+                              # site_id == "FURO" ~ parse_lat("S00 50.480"),
                               is.na(latitude) & site_id == "BHI" ~ 20.48278,
                               T ~ as.numeric(latitude)),
          longitude = case_when(is.na(longitude) & !is.na(core_longitude) ~ as.numeric(core_longitude),
@@ -246,26 +275,22 @@ depthseries <- cifor_soil %>%
                                is.na(longitude) & !is.na(site_longitude) ~ as.numeric(site_longitude),
                                site_id == "TIMB" ~ parse_lon("110 30 18.67 E"),
                                site_id == "BUN" ~ 124.803806,
-                               site_id == "MANG" ~ -37.78628333,
-                               site_id == "CA_" ~ 105.11574,
+                               # site_id == "MANG" ~ -37.78628333,
                                site_id == "CAN" ~ 106.94244,
                                site_id == "POR_C" ~ -37.78106667,
                                site_id == "POR_CT" ~ -37.78308333,
-                               site_id == "DEM" ~ 110.54598333,
-                               site_id == "TIM" ~ 110.50518611,
-                               site_id == "DJI" ~ -16.61556667,
-                               site_id == "FURO" ~ parse_lon("W046 38.316"),
+                               # site_id == "DEM" ~ 110.54598333,
+                               # site_id == "TIM" ~ 110.50518611,
+                               # site_id == "DJI" ~ -16.61556667,
+                               # site_id == "FURO" ~ parse_lon("W046 38.316"),
                                is.na(longitude) & site_id == "BHI" ~ 86.69051,
                                T ~ as.numeric(longitude)),
+         position_method = "other low resolution",
+         # core_length_flag = "not specified", # we haven't had time to investigate
          year = case_when(is.na(year) ~ as.numeric(str_sub(study_id, -4, -1)), T ~ year)) |> 
-  # select(contains("latitude"), contains("longitude"), everything())
-  
   separate(`Depth interval (cm)`, c("depth_min", "depth_max"), sep = "-", fill = "left", remove = FALSE) %>% 
   mutate(depth_max = trimws(str_remove_all(depth_max, "\\*")),
          fraction_carbon = round(as.numeric(`Carbon content (%)`)/100, 5),
-         # fraction_nitrogen = as.numeric(`Nitrogen content (%)`)/100
-         # plot_id = paste(site_id, `Sub-plot`, sep = "_"),
-         # subplot_id = paste0(Plot, "_", subplot_id),
          dry_bulk_density = round(as.numeric(`Bulk density (g/cm3)`), 5),
          depth_min = case_when(is.na(depth_min) & `Collected sample depth range (cm)` == "270" ~ "100",
                                is.na(depth_min) & `Collected sample depth range (cm)` == "170" ~ "100",
@@ -279,28 +304,221 @@ depthseries <- cifor_soil %>%
                                depth_max == ">100" & !is.na(`Collected sample depth/depth range (cm)`) ~ `Collected sample depth/depth range (cm)`,
                                depth_max == ">100" & !is.na(`Soil organic matter depth (cm)`) ~ `Soil organic matter depth (cm)`,
                                depth_max == "1233" ~ "123", # could be 233, but better to be conservative
-                               T ~ depth_max)) %>% 
+                               T ~ depth_max),
+         # consolidate study IDs for data published together...
+         study_id = case_when(study_id %in% c("SWAMP_Case_Shell_2014", "SWAMP_Jardin_Du_Elephant_2014", "SWAMP_Lac_Simba_Deux_2014", "SWAMP_Lac_Simba_2014", 
+                                              "SWAMP_Lac_Sounga_Deux_2014", "SWAMP_Lac_Sounga_2014", "SWAMP_Mwana_Mouele_South_2014", "SWAMP_Mwana_Mouele_2014",
+                                              "SWAMP_Ndougou_2014", "SWAMP_Paga_2014") ~ "SWAMP_Gabon_2014", 
+                              study_id %in% c("SWAMP_BRM10_2014", "SWAMP_MRM8_2014", "SWAMP_MRT7_2014", "SWAMP_MRT9_2014", "SWAMP_NCM1_2014",
+                                              "SWAMP_NCM4_2014", "SWAMP_NCM5_2014", "SWAMP_NCT2_2014", "SWAMP_NCT3_2014", "SWAMP_NCT6_2014") ~ "SWAMP_Liberia_2014",
+                              study_id %in% c("SWAMP_Marisma_High_2017", "SWAMP_Marisma_Low_2017", "SWAMP_Marisma_Medium_2017") ~ "SWAMP_Marisma_2017",
+                              study_id %in% c("SWAMP_Berahankulon_2019", "SWAMP_Timbulsloko_2019") ~ "SWAMP_Demak_2019",
+                              grepl("_West_Papua_", study_id) ~ "SWAMP_West_Papua",
+                              T ~ study_id)) %>% 
   drop_na(depth_min) %>% 
   filter(!(depth_max == ">100" & is.na(fraction_carbon) & is.na(dry_bulk_density))) %>% 
   mutate(depth_interval_notes = ifelse(depth_max == ">100", "interval depth max is an estimate because author provided depth max as >100", NA),
          depth_max = case_when(depth_max == ">100" ~ "150", T ~ depth_max)) %>% 
-  select(study_id, site_id, plot_id, core_id, method_id, latitude, longitude, position_method, position_notes, everything()) %>% 
+  select(study_id, site_id, plot_id, core_id, method_id, latitude, longitude, position_method, everything()) %>% 
   select(-c(contains("Mg C /ha"), contains("_Typology"), ...22, contains(" density"), contains("content"), core_latitude, core_longitude,
-            site_latitude, site_longitude, latitude_brazil, longitude_brazil,
+            site_latitude, site_longitude, latitude_brazil, longitude_brazil, pH, `Temperature (Celcius)`,
             `Carbon stocks (Mg/ha)`, `Soil N (Mg/ha)`, `C/N ratio`, contains("weight"), `Depth interval (cm)`, 
             `Auger volume (cm3)`, contains("Collected"), `Soil organic matter depth (cm)`, `Bag. No`, filename)) 
   # reorderColumns("depthseries", .)
-# TODO: need missing coords, and core_id, and assign position method and notes
 
-# View(depthseries %>% filter(is.na(`Sub-plot`)))
+## ...Cores ####
+enviro <- depthseries %>% distinct(study_id, site_id, plot_id, subplot_id, core_id, year, month, day, `Salinity (ppt)`) |> 
+  drop_na(`Salinity (ppt)`) |> 
+  mutate(`Salinity (ppt)` = str_split(`Salinity (ppt)`, pattern = "-")) |> 
+  unnest(`Salinity (ppt)`) |> 
+  mutate(salinity = as.numeric(`Salinity (ppt)`)) |> drop_na(salinity) |> 
+  group_by(study_id, site_id, plot_id, subplot_id, core_id, year, month, day) |> 
+  summarise(salinity_class = assignSalinityClass(mean(salinity)))
 
-cores <- depthseries %>% distinct(study_id, site_id, plot_id, subplot_id, core_id, latitude, longitude, year, month, day) 
+cores <- depthseries %>% distinct(study_id, site_id, plot_id, subplot_id, core_id, year, month, day, latitude, longitude, position_method) |> 
+  mutate(year = case_when(study_id == "SWAMP_Bunaken_2011" ~ 2011, T ~ year),
+         habitat = case_when(grepl("Marisma", study_id) ~ "marsh", T ~ "mangrove"), 
+         impact_class = case_when(grepl("Camaro|Shrimp|Camarao", study_id) ~ "shrimp farm", T ~ NA)) |> 
+  left_join(enviro)
 
-cores |> filter(is.na(latitude)) |> distinct(site_id) |> pull(site_id) # missing coordinates for 25 sites...
-# plants |> filter(is.na(latitude)) |> distinct(site_id) |> pull(site_id) # Missing coords for 3 sites: "CIL" "TIM" "CA_"
+# cores |> filter(is.na(latitude)) |> distinct(site_id) |> pull(site_id) 
+# plants |> filter(is.na(latitude)) |> distinct(site_id) |> pull(site_id) 
 
-# testIDs(plants, cores, id_var = "site_id")
+## ...Methods ####
+
+#Methods table from recommended methodology taken from Kauffman and Donato 2012, cited by CIFOR database 
+methods <- cores %>% select(study_id) %>% distinct() %>% 
+  data.frame(method_id = "CIFOR",
+             coring_method = "gouge auger",
+             roots_flag = "roots and rhizomes included",
+             sediment_sieved_flag = "sediment not sieved",
+             compaction_flag = "not specified",
+             dry_bulk_density_temperature = 60,
+             dry_bulk_density_flag = "to constant mass",
+             carbon_measured_or_modeled = "measured",
+             fraction_carbon_method = "EA",
+             fraction_carbon_type = "total carbon", # DOUBLE CHECK
+             carbonates_removed = "FALSE",
+             carbonate_removal_method = "none specified") 
+
+
+## Bibliography ####
+
+soil_dois <- read_csv("data/primary_studies/CIFOR/soil_dois.csv")
+
+tree_dois <- read_csv("data/primary_studies/CIFOR/tree_dois.csv")
+
+## Get DOIs
+
+# loop through and pull
+soil_bibs <- data.frame()
+
+for (i in unique(soil_dois$doi)) {
+  temp_df <- as.data.frame(GetBibEntryWithDOI(i))
+  soil_bibs <- bind_rows(soil_bibs, temp_df)
+}
+
+data_bib_list <- lapply(dois$doi, function(x) as.data.frame(GetBibEntryWithDOI(x))) 
+
+article_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>% 
+  mutate(bibliography_id = "Kauffman_et_al_2018_article",
+         month = "Sep")
+
+# mutate(publication_type = recode(publication_type, 
+#                                  "doi" = "primary dataset",
+#                                  "pub_doi" = "associated source"),
+# pub_doi = case_when(grepl("Brazil", study_id) ~ "10.1098/rsbl.2018.0208",
+#                     grepl("Indonesia", study_id) & doi != "10.17528/cifor/data.00192" ~ "10.1038/nclimate2734",
+#                     study_id == "SWAMP_Data_Soil_carbon_CanGio_2012_Vietnam" ~ "10.1007/s11273-015-9479-2",
+#                     grepl("Berahan|Timbulsloko", study_id) ~ "10.13057/biodiv/d211134",
+#                     doi == "10.17528/cifor/data.00215" | doi == "10.17528/cifor/data.00216" ~ "10.1371/journal.pone.0187749",
+#                     T ~ NA)) %>% 
+#   pivot_longer(-study_id, names_to = "publication_type", values_to = "doi") %>% 
+#   drop_na(doi) 
+
+cifor_alt_study_citations <- soil_bibs %>% 
+  remove_rownames() %>% 
+  full_join(soil_citations %>% mutate(doi = tolower(doi)), multiple = "all") %>% 
+  mutate(bibliography_id = case_when(publication_type == "primary dataset" ~ paste0(study_id, "_data"),
+                                     publication_type == "associated source" & doi %in% c("10.1371/journal.pone.0187749", "10.17528/cifor/data.00155") ~ paste0("Kauffman_and_Bhomia_", year, "_article"),
+                                     T ~ paste0(word(author), "_et_al_", year, "_article")),
+         bibliography_id = recode(bibliography_id, "J._et_al_2018_article" = "Kauffman_et_al_2018_article")) %>% 
+  filter(study_id != "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil") %>% 
+  select(study_id, bibliography_id, publication_type, everything()) %>% 
+  # needs manual addition
+  add_row(study_id = "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil",
+          bibliography_id = "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil_data",
+          publication_type = "primary dataset",
+          bibtype = "Misc",
+          author = "Kauffman, J.B. and Bernardino, A.F. and Ferreira, T.O. and Giovannoni, L.R. and de O. Gomes, L.E. and Romero, D.J. and Jimenez, L.C.Z. and Ruiz, F.",
+          publisher = "Center for International Forestry Research (CIFOR)",
+          title = "SWAMP Dataset-Mangrove soil carbon-Furo Grande-2017",
+          year = "2019",
+          doi = "10.17528/CIFOR/DATA.00166",
+          url = "https://doi.org/10.17528/CIFOR/DATA.00166"
+  )
+
+# write citations
+write_csv(cifor_alt_study_citations, "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.csv")
+
+## 2. QAQC ####
+
+## Mapping
+leaflet() %>%
+  addTiles() %>% 
+  addCircleMarkers(data = cores,
+                   lng = ~longitude, lat = ~latitude, radius = 2, label = ~ study_id, color = "red") |> 
+  addCircleMarkers(data = plants |> distinct(study_id, site_id, plot_id, latitude, longitude), 
+                 lng = ~longitude, lat = ~latitude, radius = 2, label = ~ study_id)
+
+
+## Table testing
+table_names <- c("methods", "cores", "depthseries")
+
+# Check col and varnames
+testTableCols(table_names)
+testTableVars(table_names)
+
+# test required and conditional attributes
+testRequired(table_names)
+testConditional(table_names)
+
+# test uniqueness
+testUniqueCores(cores)
+testUniqueCoords(cores)
+
+# test relational structure of data tables
 testIDs(plants, cores, id_var = "study_id")
+
+# test numeric attribute ranges
+fractionNotPercent(depthseries)
+#testNumericCols(depthseries)
+test_numeric_vars(depthseries) ##testNumericCols producing error message 
+test_numeric_vars(cores)
+
+## Write Curated Data ####
+
+# write data to final folder
+
+write_csv(methods, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_methods.csv")
+write_csv(cores, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_cores.csv")
+write_csv(depthseries |> select(-c(plot_id, latitude, longitude, position_method, subplot_id, year, month, day, `Salinity (ppt)`)), 
+          "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_depthseries.csv")
+
+# write_csv(plot_summary, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_plot_summary.csv")
+# write_csv(plant_plot_detail, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_plant_plot_summary.csv")
+write_csv(plants, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_plants.csv")
+# write_csv(allometric_eq, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_allometric_eq.csv")
+
+
+## ARCHIVED CODE ####
+
+# MAKE SURE TO RUN THE FINAL SECTION OF CODE AFTER THIS
+
+## JW ----> Archived
+## Citations 
+#import DOIs
+# 
+# soil_citations <- read_xlsx("./data/primary_studies/CIFOR/CIFOR_docs/SWAMP_alt_bib.xlsx") %>% rename(doi = DOI) 
+# 
+# soil_bib_raw <- data_frame()
+# for (i in soil_citations$doi) {
+#   temp_df <- as.data.frame(GetBibEntryWithDOI(i))
+#   soil_bib_raw <- rbind(soil_bib_raw, temp_df) %>% distinct()
+# }
+# 
+# soil_bib <- soil_bib_raw %>% 
+#   mutate(study_id = title,
+#          bibliography_id = paste(study_id, "data", sep = "_"),
+#          publication_type = "primary dataset")
+# 
+# #write bib
+# bib_file <- soil_bib %>%
+#   remove_rownames() %>% 
+#   select(-c(study_id, publication_type)) %>% 
+#   column_to_rownames("bibliography_id")
+# 
+# 
+# WriteBib(as.BibEntry(bib_file), "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.bib")
+# 
+# write_csv(bib_file, "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.csv")
+
+
+## JW Spotfixes ####
+
+# fixStudyID <- function(df){
+#   df_corrected <- df %>% mutate(study_id = gsub(" |-", "_", study_id)) 
+#   return(df_corrected)
+# }
+# 
+# alt_files <- dir("data/primary_studies/CIFOR/derivative_ALT/", pattern = ".csv")
+# 
+# for(file in alt_files){
+#   write_csv(
+#     read_csv(paste0("data/primary_studies/CIFOR/derivative_ALT/", file)) %>% fixStudyID(),
+#     paste0("data/primary_studies/CIFOR/derivative_ALT/", file)
+#   )
+# }
 
 
 # cifor_depthseries3 <- cifor_soil %>% 
@@ -419,7 +637,7 @@ testIDs(plants, cores, id_var = "study_id")
 
 
 #Convert and standardize all coords to lat long
-  #extract each format, parse lat long, join 
+#extract each format, parse lat long, join 
 # require(parzer)
 # subset_1 <- cifor_cores[grepl("°", cifor_cores$latitude),] %>% 
 #   separate(latitude, c(NA, "latitude"), sep= " ") %>% 
@@ -445,17 +663,17 @@ testIDs(plants, cores, id_var = "study_id")
 
 
 #format cores table and add remaining site level position maunally 
-cores_format <- cores2 %>% 
-  mutate(latitude = as.numeric(latitude),
-         longitude = as.numeric(longitude),
-         position_method = "other low resolution",
-         position_notes = case_when(is.na(latitude) ~ "position at site level", 
-                                    site_id == "DEM"|site_id == "TIM"|site_id == "FURO"|site_id == "DJI" ~ "position at site level",
-                        TRUE ~ "position at subplot level"),
-         habitat = "mangrove",
-         core_length_flag = "not specified") %>%
-  rename(study_id = filename) %>% 
-  select(-Plot, -`Sub-plot`) %>% distinct()
+# cores_format <- cores2 %>% 
+#   mutate(latitude = as.numeric(latitude),
+#          longitude = as.numeric(longitude),
+#          position_method = "other low resolution",
+#          position_notes = case_when(is.na(latitude) ~ "position at site level", 
+#                                     site_id == "DEM"|site_id == "TIM"|site_id == "FURO"|site_id == "DJI" ~ "position at site level",
+#                         TRUE ~ "position at subplot level"),
+#          habitat = "mangrove",
+#          core_length_flag = "not specified") %>%
+#   rename(study_id = filename) %>% 
+#   select(-Plot, -`Sub-plot`) %>% distinct()
 
 ##add brazil position data and create matching core_id to merge 
 # geo_brazil_filter <- geo_brazil %>% 
@@ -477,7 +695,7 @@ cores_format <- cores2 %>%
 #   mutate(latitude = if_else(is.na(latitude.x), latitude.y, latitude.x),
 #          longitude = if_else(is.na(longitude.x), longitude.y, longitude.x)) %>% 
 #   select(-latitude.x, -latitude.y, -longitude.x, -longitude.y)
-  
+
 
 
 
@@ -527,41 +745,6 @@ cores_format <- cores2 %>%
 
 # brazil_cifor <- plants %>% filter(longitude < -23)
 # write_csv(brazil_cifor, "data/primary_studies/CIFOR/derivative_ALT/cifor_brazil_2026_forest_structure.csv")
-
-# these study ID's wont match now..
-dois <- data.frame(study_id = "SWAMP_Data_Trees_Acarau_Boca_Brazil_2016",
-                   doi = "10.17528/CIFOR/DATA.00140") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Barreto_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00132") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Maruipe_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00125") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Caetano_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00130") %>%
-  add_row(study_id = "SWAMP_Data_Trees_Furo_do_Chato_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00128") %>%
-  add_row(study_id = "SWAMP_Data_Trees_Furo_Grande_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00127") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Manginho_Brazil_2016",
-          doi = "10.17528/CIFOR/DATA.00139") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Mangue_Sul_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00126") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Manguezal_Cauassu_Brazil_2016",
-          doi = "10.17528/CIFOR/DATA.00134") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Boca_Grande_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00131") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Rego_Oscuro_Brazil_2016",
-          doi = "10.17528/CIFOR/DATA.00135") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Salinas_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00124") %>% 
-  add_row(study_id = "SWAMP_Data_Trees_Caet__Mangrove_Brazil_2017",
-          doi = "10.17528/CIFOR/DATA.00129") %>% 
-  mutate(doi = tolower(doi))
-
-data_bib_list <- lapply(dois$doi, function(x) as.data.frame(GetBibEntryWithDOI(x))) 
-
-article_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>% 
-  mutate(bibliography_id = "Kauffman_et_al_2018_article",
-         month = "Sep")
 
 # brazil_bibs <- do.call(rbind, data_bib_list) %>% 
 #   full_join(dois) %>% 
@@ -722,203 +905,4 @@ article_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>%
   # Tamai et al. 1986
 
 
-  
-##. Methods ####
-
-#Methods table from recommended methodology taken from Kauffman and Donato 2012, cited by CIFOR database 
-methods <- cores %>% select(study_id) %>% distinct() %>% 
-  data.frame(method_id = "CIFOR",
-             coring_method = "gouge auger",
-             roots_flag = "roots and rhizomes included",
-             sediment_sieved_flag = "sediment not sieved",
-             compaction_flag = "not specified",
-             dry_bulk_density_temperature = 60,
-             dry_bulk_density_flag = "to constant mass",
-             carbon_measured_or_modeled = "measured",
-             fraction_carbon_method = "EA",
-             fraction_carbon_type = "total carbon", # DOUBLE CHECK
-             carbonates_removed = "FALSE",
-             carbonate_removal_method = "none specified") 
-
-  
-
-## 2. QAQC ####
-
-## Mapping
-leaflet(cores) %>%
-  addTiles() %>% 
-  addCircleMarkers(lng = ~longitude, lat = ~latitude, radius = 3, label = ~ site_id)
-
-#check BHI core locations 
-BHI <- cores %>% filter(cores$site_id == "BHI")
-leaflet(BHI) %>% 
-  addTiles() %>% 
-  addCircleMarkers(lng = ~longitude, lat = ~latitude, radius = 3, label = ~ core_id)
-
-## Table testing
-table_names <- c("methods", "cores", "depthseries")
-
-# Check col and varnames
-testTableCols(table_names)
-testTableVars(table_names)
-
-# test required and conditional attributes
-testRequired(table_names)
-testConditional(table_names)
-
-# test uniqueness
-testUniqueCores(cores)
-testUniqueCoords(cores)
-
-# test relational structure of data tables
-testIDs(cores, depthseries, by = "site")
-testIDs(cores, depthseries, by = "core")
-
-# test numeric attribute ranges
-fractionNotPercent(depthseries)
-#testNumericCols(depthseries)
-test_numeric_vars(depthseries) ##testNumericCols producing error message 
-test_numeric_vars(cores)
-
-## 3. Write Curated Data ####
-
-# write data to final folder
-
-write_csv(methods, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_methods.csv")
-write_csv(cores, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_cores.csv")
-write_csv(depthseries, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_depthseries.csv")
-
-write_csv(plot_summary, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_plot_summary.csv")
-write_csv(plant_plot_detail, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_plant_plot_summary.csv")
-write_csv(plant, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_plant.csv")
-write_csv(allometric_eq, "data/primary_studies/CIFOR/derivative_ALT/cifor_alt_allometric_eq.csv")
-
-# MAKE SURE TO RUN THE FINAL SECTION OF CODE AFTER THIS
-
-## JW ----> Archived
-## Citations 
-#import DOIs
-# 
-# soil_citations <- read_xlsx("./data/primary_studies/CIFOR/CIFOR_docs/SWAMP_alt_bib.xlsx") %>% rename(doi = DOI) 
-# 
-# soil_bib_raw <- data_frame()
-# for (i in soil_citations$doi) {
-#   temp_df <- as.data.frame(GetBibEntryWithDOI(i))
-#   soil_bib_raw <- rbind(soil_bib_raw, temp_df) %>% distinct()
-# }
-# 
-# soil_bib <- soil_bib_raw %>% 
-#   mutate(study_id = title,
-#          bibliography_id = paste(study_id, "data", sep = "_"),
-#          publication_type = "primary dataset")
-# 
-# #write bib
-# bib_file <- soil_bib %>%
-#   remove_rownames() %>% 
-#   select(-c(study_id, publication_type)) %>% 
-#   column_to_rownames("bibliography_id")
-# 
-# 
-# WriteBib(as.BibEntry(bib_file), "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.bib")
-# 
-# write_csv(bib_file, "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.csv")
-
-
-## JW Spotfixes ####
-
-fixStudyID <- function(df){
-  df_corrected <- df %>% mutate(study_id = gsub(" |-", "_", study_id)) 
-  return(df_corrected)
-}
-
-alt_files <- dir("data/primary_studies/CIFOR/derivative_ALT/", pattern = ".csv")
-
-for(file in alt_files){
-  write_csv(
-    read_csv(paste0("data/primary_studies/CIFOR/derivative_ALT/", file)) %>% fixStudyID(),
-    paste0("data/primary_studies/CIFOR/derivative_ALT/", file)
-  )
-}
-
-# Bibliography ####
-
-# import DOIs
-soil_citations_raw <- read_csv("./data/primary_studies/CIFOR/CIFOR_docs/SWAMP_alt_bib.csv") %>% 
-  drop_na(study_id) %>% select(study_id, DOI) %>% rename(doi = DOI) %>% 
-  fixStudyID() %>% distinct()
-
-cifor_alt_cores <- read_csv("data/primary_studies/CIFOR/derivative_ALT/cifor_alt_cores.csv")
-
-soil_citations <- full_join(cifor_alt_cores %>% distinct(study_id), soil_citations_raw) %>% 
-  # patch in missing citations
-  mutate(doi = case_when(study_id == "SWAMP_Data_Soil_carbon_Barreto_2017_Brazil" ~ "10.17528/CIFOR/DATA.00169",
-                         study_id == "SWAMP_Data_Soil_carbon_Caetano_2017_Brazil" ~ "10.17528/CIFOR/DATA.00163",
-                         study_id == "SWAMP_Data_Soil_carbon_Acarau_Boca_2016_Brazil"  ~ "10.17528/CIFOR/DATA.00171",
-                         study_id == "SWAMP_Data_Soil_carbon_Baouth_2014_Senegal" ~ "10.17528/CIFOR/DATA.00155",
-                         study_id == "SWAMP_Data_Soil_carbon_Caete_2017_Brazil" ~ "10.17528/CIFOR/DATA.00164",           
-                         study_id == "SWAMP_Data_Soil_carbon_Cauassu_Leste_Shrimp_2016_Brazil" ~ "10.17528/CIFOR/DATA.00172",
-                         study_id == "SWAMP_Data_Soil_carbon_Cauassu_Oeste_Shrimp_2016_Brazil" ~ "10.17528/CIFOR/DATA.00173", 
-                         study_id == "SWAMP_Data_Soil_carbon_Cumbe_Leste_Camaro_2016_Brazil" ~ "10.17528/CIFOR/DATA.00174",
-                         study_id == "SWAMP_Data_Soil_carbon_Cumbe_norte_Camarao_2016_Brazil" ~ "10.17528/CIFOR/DATA.00175",
-                         study_id == "SWAMP_Data_Soil_carbon_Mangizal_Cauassu_2016_Brazil" ~ "10.17528/CIFOR/DATA.00176",
-                         study_id == "SWAMP_Data_Soil_carbon_Manguinho_2016_Brazil" ~ "10.17528/CIFOR/DATA.00177", 
-                         study_id == "SWAMP_Data_Soil_carbon_Porto_Ceu_Mangrove_2016_Brazil" ~ "10.17528/CIFOR/DATA.00178",
-                         study_id == "SWAMP_Data_Soil_carbon_Porto_Ceu_Shrimp_2016_Brazil" ~ "10.17528/CIFOR/DATA.00179",
-                         study_id == "SWAMP_Data_Soil_carbon_Paga_2014" ~ "10.17528/CIFOR/DATA.00214",
-                         study_id == "SWAMP_Data_Soil_carbon_Bunaken_2011" ~ "10.17528/CIFOR/DATA.00141",
-                         study_id == "SWAMP_Data_Soil_carbon_Cilacap_2011" ~ "10.17528/CIFOR/DATA.00142",
-                         study_id == "SWAMP_Data_Soil_carbon_Sembilang_2011_Indonesia" ~ "10.17528/CIFOR/DATA.00144",
-                         study_id == "SWAMP_Data_Soil_carbon_Tanjung_Puting_2009_Indonesia" ~ "10.17528/CIFOR/DATA.00145",
-                         study_id == "SWAMP_Data_Soil_carbon_Teminabuan_2011_Indonesia" ~ "10.17528/CIFOR/DATA.00146", 
-                         study_id == "SWAMP_Data_Soil_carbon_Timika_2011_Indonesia" ~ "10.17528/CIFOR/DATA.00147",
-                         study_id == "SWAMP_Data_Soil_carbon_CanGio_2012_Vietnam" ~ "10.17528/CIFOR/DATA.00148",
-                         T ~ doi),
-         pub_doi = case_when(grepl("Brazil", study_id) ~ "10.1098/rsbl.2018.0208",
-                             grepl("Indonesia", study_id) & doi != "10.17528/cifor/data.00192" ~ "10.1038/nclimate2734",
-                             study_id == "SWAMP_Data_Soil_carbon_CanGio_2012_Vietnam" ~ "10.1007/s11273-015-9479-2",
-                             grepl("Berahan|Timbulsloko", study_id) ~ "10.13057/biodiv/d211134",
-                             doi == "10.17528/cifor/data.00215" | doi == "10.17528/cifor/data.00216" ~ "10.1371/journal.pone.0187749",
-                             T ~ NA)) %>% 
-  pivot_longer(-study_id, names_to = "publication_type", values_to = "doi") %>% 
-  drop_na(doi) %>% 
-  mutate(publication_type = recode(publication_type, 
-                                   "doi" = "primary dataset",
-                                   "pub_doi" = "associated source"),
-         doi = tolower(doi))
-
-
-
-# loop through and pull
-soil_bibs <- data.frame()
-
-for (i in unique(soil_citations$doi)) {
-  temp_df <- as.data.frame(GetBibEntryWithDOI(i))
-  soil_bibs <- bind_rows(soil_bibs, temp_df)
-}
-
-cifor_alt_study_citations <- soil_bibs %>% 
-  remove_rownames() %>% 
-  full_join(soil_citations %>% mutate(doi = tolower(doi)), multiple = "all") %>% 
-  mutate(bibliography_id = case_when(publication_type == "primary dataset" ~ paste0(study_id, "_data"),
-                                     publication_type == "associated source" & doi %in% c("10.1371/journal.pone.0187749", "10.17528/cifor/data.00155") ~ paste0("Kauffman_and_Bhomia_", year, "_article"),
-                                     T ~ paste0(word(author), "_et_al_", year, "_article")),
-         bibliography_id = recode(bibliography_id, "J._et_al_2018_article" = "Kauffman_et_al_2018_article")) %>% 
-  filter(study_id != "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil") %>% 
-  select(study_id, bibliography_id, publication_type, everything()) %>% 
-  # needs manual addition
-  add_row(study_id = "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil",
-          bibliography_id = "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil_data",
-          publication_type = "primary dataset",
-          bibtype = "Misc",
-          author = "Kauffman, J.B. and Bernardino, A.F. and Ferreira, T.O. and Giovannoni, L.R. and de O. Gomes, L.E. and Romero, D.J. and Jimenez, L.C.Z. and Ruiz, F.",
-          publisher = "Center for International Forestry Research (CIFOR)",
-          title = "SWAMP Dataset-Mangrove soil carbon-Furo Grande-2017",
-          year = "2019",
-          doi = "10.17528/CIFOR/DATA.00166",
-          url = "https://doi.org/10.17528/CIFOR/DATA.00166"
-  )
-
-
-# write citations
-write_csv(cifor_alt_study_citations, "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.csv")
-
+ 
