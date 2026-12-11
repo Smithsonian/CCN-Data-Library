@@ -1,0 +1,703 @@
+study_id,site_id,chamber_id,species_code,species_CN_ratio,species_notes,biomass_above,biomass_below,biomass_fine_roots,fraction_cover,fraction_cover_method,leaf_area_index,height,specific_leaf_area,species_year,species_month,species_day
+Sanders-DeMott_et_al_2022,Sage Lot Pond - Low Salinity,SLP-L-1-Clear,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,1.75,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - Low Salinity,SLP-L-2-Clear,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,1.75,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - Low Salinity,SLP-L-3-Clear,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,1.75,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - Low Salinity,SLP-L-1-Opaque,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,1.75,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - Low Salinity,SLP-L-2-Opaque,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,1.75,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - Low Salinity,SLP-L-3-Opaque,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,1.75,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - High Salinity,SLP-H-1-Clear,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,2,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - High Salinity,SLP-H-2-Clear,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,2,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - High Salinity,SLP-H-3-Clear,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,2,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - High Salinity,SLP-H-1-Opaque,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,2,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - High Salinity,SLP-H-2-Opaque,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,2,NA,2020,8,19
+Sanders-DeMott_et_al_2022,Sage Lot Pond - High Salinity,SLP-H-3-Opaque,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,2,NA,2020,8,19
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Schoenoplectus americanus,27.6,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",186,639.684978678981,108.10746875205,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Spartina patens,48,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",255,639.684978678981,108.10746875205,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Schoenoplectus americanus,38.4,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",469,330.924389080704,125.55556621694,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Spartina patens,56.4,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",63,330.924389080704,125.55556621694,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Schoenoplectus americanus,34.5,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",490,365.113228707852,142.532093480075,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Spartina patens,47.6,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",21,365.113228707852,142.532093480075,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Schoenoplectus americanus,33.9,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",113,363.580625552152,99.2655274691673,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Distichlis spicata,53,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",9,363.580625552152,99.2655274691673,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Spartina patens,74.4,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",299,363.580625552152,99.2655274691673,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Schoenoplectus americanus,33.9,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",43,144.41837428709,60.5967709253587,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Spartina patens,85.4,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",231,144.41837428709,60.5967709253587,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Schoenoplectus americanus,26.4,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",13,307.463771543454,110.347427210381,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Spartina patens,79.5,"Species composition and biomass determined 1-2 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",188,307.463771543454,110.347427210381,NA,NA,NA,NA,NA,2016,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Schoenoplectus americanus,35.9,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",251,128.620772528339,33.3635917740788,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Spartina patens,58.4,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",54,128.620772528339,33.3635917740788,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Schoenoplectus americanus,32.1,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",475,387.807544667252,82.7605704077856,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Spartina patens,48.1,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",43,387.807544667252,82.7605704077856,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Schoenoplectus americanus,40,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",566,320.431952091683,87.5941649757617,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Schoenoplectus americanus,35.6,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",81,102.566518881444,60.7146634757971,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Distichlis spicata,73.3,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",47,102.566518881444,60.7146634757971,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Spartina patens,82.1,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",178,102.566518881444,60.7146634757971,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Schoenoplectus americanus,33,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",57,213.503408844017,97.850816863906,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Spartina patens,68.1,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",277,213.503408844017,97.850816863906,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Schoenoplectus americanus,24.7,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",16,129.32812783097,61.3041262279893,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Spartina patens,76.5,"Species composition and biomass determined 31 Jul - 1 Aug. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",66,129.32812783097,61.3041262279893,NA,NA,NA,NA,NA,2017,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Schoenoplectus americanus,31.7,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",204,61.4220187784278,26.5258238486492,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Spartina patens,57.4,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",107,61.4220187784278,26.5258238486492,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Schoenoplectus americanus,29.2,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",803,87.4762724253232,40.2013596995084,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Distichlis spicata,57.5,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",35,87.4762724253232,40.2013596995084,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Schoenoplectus americanus,31.4,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",442,42.5592107082772,28.4121046556643,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Distichlis spicata,57.8,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",41,42.5592107082772,28.4121046556643,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Schoenoplectus americanus,41.3,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",198,193.343782719043,80.1669342981399,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Distichlis spicata,NA,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",53,193.343782719043,80.1669342981399,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Spartina patens,70.2,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",365,193.343782719043,80.1669342981399,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Schoenoplectus americanus,NA,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",32,222.109565026023,95.7287509560141,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Spartina patens,73.7,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",224,222.109565026023,95.7287509560141,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Schoenoplectus americanus,NA,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",23,406.729299012621,130.153375684039,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Spartina patens,NA,"Species composition and biomass determined 30-31 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",373,406.729299012621,130.153375684039,NA,NA,NA,NA,NA,2018,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Schoenoplectus americanus,28.8,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",516,921.146369297732,58.4629157624229,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_310,Spartina patens,40.4,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",70,921.146369297732,58.4629157624229,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Schoenoplectus americanus,25.9,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",1051,476.531120276214,140.754863282216,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Distichlis spicata,60.6,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",29,476.531120276214,140.754863282216,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_320,Spartina patens,NA,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",102,476.531120276214,140.754863282216,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Schoenoplectus americanus,34.9,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",752,525.763049339307,27.8226419034721,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_330,Spartina patens,54.8,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",5,525.763049339307,27.8226419034721,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Schoenoplectus americanus,49.5,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",272,523.556100795099,77.3493023426611,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_440,Spartina patens,74.2,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",260,523.556100795099,77.3493023426611,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Schoenoplectus americanus,NA,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",236,207.96245897341,55.0086640345766,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Distichlis spicata,NA,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",5,207.96245897341,55.0086640345766,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_450,Spartina patens,59.3,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",350,207.96245897341,55.0086640345766,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Schoenoplectus americanus,34.5,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",182,442.747831022574,65.4657332584663,NA,NA,NA,NA,NA,2019,NA,NA
+Noyce_and_Megonigal_unpublished,GCREW_SMARTX,SMARTX_460,Spartina patens,71.6,"Species composition and biomass determined 29-30 Jul. biomass_below is total for all species, measured using root ingrowth cores installed in the plots for 1 year (Nov to Nov)",305,442.747831022574,65.4657332584663,NA,NA,NA,NA,NA,2019,NA,NA
+Mueller_et_al_2016,Fox_creek_Native,Fox_creek_Native_1,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Native,Fox_creek_Native_2,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Native,Fox_creek_Native_3,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Native,Fox_creek_Native_4,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_1,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_1,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_2,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_2,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_3,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_3,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_4,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Mixed_4,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Phragmites_1,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Phragmites_2,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Phragmites_3,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Fox_creek_Invaded,Fox_creek_Phragmites_4,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Native,Kirkpatrick_Native_1,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Native,Kirkpatrick_Native_2,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Native,Kirkpatrick_Native_3,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Native,Kirkpatrick_Native_4,Sporobolus pumilus,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_1,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_1,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_2,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_2,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_3,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_3,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_4,Sporobolus pumilus,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Mixed_4,Phragmites australis,NA,NA,NA,NA,NA,0.5,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Phragmites_1,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Phragmites_2,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Phragmites_3,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mueller_et_al_2016,Kirkpatrick_Invaded,Kirkpatrick_Phragmites_4,Phragmites australis,NA,NA,NA,NA,NA,1,area,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C1,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C2,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C3,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C3,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C4,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C4,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C5,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C5,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C6,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-High,SW-High-C6,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C1,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C2,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C3,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C3,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C4,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C4,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C5,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C5,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C6,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-High,WE-High-C6,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C1,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C2,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C3,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C4,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C5,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C6,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C7,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C8,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C9,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C10,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C11,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,SW-Low,SW-Low-C12,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C1,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C2,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C3,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C4,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C5,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C6,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C7,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C8,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C9,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C10,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C11,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mozdzer_et_al_2020,WE-Low,WE-Low-C12,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 1a_manipulation,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 2a_manipulation,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 3a_manipulation,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 1a_night,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 1b_night,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 1c_night,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 2a_night,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 2b_night,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 2c_night,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 1b_manipulation,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 2b_manipulation,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2017,Fox Hill_mid,FH_phrag 3b_manipulation,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 1,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 2,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 3,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 1,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 2,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 3,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 3,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 1,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 2,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 3,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_high,SL_hm 1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_high,SL_hm 1,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_high,SL_hm 2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_high,SL_hm 2,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_high,SL_hm 3,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_high,SL_hm 3,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 1a,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 2a,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 3a,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 1b,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 1c,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 2b,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 2c,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 3b,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_mid,FH_phrag 3c,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag ref 3,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag ref 4,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag ref 6,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_high,RM_hm 1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_high,RM_hm 1,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_high,RM_hm 2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_high,RM_hm 2,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_high,RM_hm 3,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_high,RM_hm 3,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag rem 1,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag rem 2,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag rem 3,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 1a,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 2a,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 3a,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag ref 1,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag ref 2,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag ref 3,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag ref 4,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag ref 5,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag ref 6,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag rem 1,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag rem 2,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag rem 3,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag rem 4,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag rem 5,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag rem 6,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 1b,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 2b,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Sage Lot_mid,SL_phrag 3b,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 4,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 4,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 5,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Fox Hill_high,FH_hm 5,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag ref 1,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag ref 2,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag ref 5,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag rem 4,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag rem 5,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin_and_Moseman-Valtierra_2015,Round Marsh_mid,RM_phrag rem 6,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_1,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_2,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_4,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_6,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_8,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_9,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_10,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_14,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_15,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C3,SC_12,Schoenoplectus americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_1,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_2,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_4,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_4,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_5,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_5,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_8,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_8,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_9,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_9,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_10,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_10,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_11,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_11,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_13,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_13,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_14,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Marsh_et_al_2005,Kirkpatrick_marsh_C4,SP_14,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-1,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-1,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-2,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-2,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-3,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-3,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-4,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-4,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-5,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT1,TMT1-5,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT2,TMT2-1,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT2,TMT2-1,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT2,TMT2-2,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT2,TMT2-2,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT2,TMT2-3,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT2,TMT2-3,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT3,TMT3-1,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT3,TMT3-1,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT3,TMT3-2,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT3,TMT3-2,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT3,TMT3-3,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,TMT3,TMT3-3,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-1,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-1,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-1,Acer rubrum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-2,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-2,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-2,Acer rubrum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-3,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-3,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,MID,MID-3,Acer rubrum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,OUT,OUT-1,Typha,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,OUT,OUT-2,Typha,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,OUT,OUT-3,Typha,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-1,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-1,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-2,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-2,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-3,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-3,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-4,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-4,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-5,Taxodium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lane_et_al_2017,REF,REF-5,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kleiner_et_al_unpublished,GCREW,c3,Schoenoplectus americanus,NA,"I've listed the dominant species in each chamber, but we never surveyed the species in the chamber, so there is likely an overlap of both species in each chamber, though this is the dominant species. The c4 chamber is more likely to have other species in it, including S americanus, Distichlis spicata.",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kleiner_et_al_unpublished,GCREW,c4,Spartina patens,NA,"I've listed the dominant species in each chamber, but we never surveyed the species in the chamber, so there is likely an overlap of both species in each chamber, though this is the dominant species. The c4 chamber is more likely to have other species in it, including S americanus, Distichlis spicata.",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_LM,Nuphar lutea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_LM,Peltandra virginica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_HM,Pilea pumila,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_HM,Impatiens capensis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_HM,Polygonum arifolium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_S,Murdannia keisak,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_S,Bidens laevis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Patuxent Wetland Park,PWP_S,Leersia oryzoides,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Wootons Landing Wetland Park,WLWP_LM,Typha latifolia,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keshta_et_al_2023,Wootons Landing Wetland Park,WLWP_HM,Phragmites australis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Groseclose_et_al_2020,east,east_1,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,80,abundance,0.26118,0.813333333333333,NA,2019,8,21
+Groseclose_et_al_2020,east,east_1,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.26118,0.813333333333333,NA,2019,8,21
+Groseclose_et_al_2020,east,east_1,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,15,abundance,0.26118,0.813333333333333,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Typha,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,10,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,55,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,10,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,3,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Paspalum virgatum,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,1,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Juncus effusus,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,15,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_2,Lythrum lineare,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,1,abundance,0.311200694444444,1.01166666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_21,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,15,abundance,0.289050833333333,0.846666666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_21,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,10,abundance,0.289050833333333,0.846666666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_21,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,70,abundance,0.289050833333333,0.846666666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_21,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.289050833333333,0.846666666666667,NA,2019,8,21
+Groseclose_et_al_2020,east,east_26,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,60,abundance,0.264515972222222,0.81,NA,2019,8,21
+Groseclose_et_al_2020,east,east_26,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,35,abundance,0.264515972222222,0.81,NA,2019,8,21
+Groseclose_et_al_2020,east,east_26,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.264515972222222,0.81,NA,2019,8,21
+Groseclose_et_al_2020,east,east_27,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,15,abundance,0.22426125,0.8875,NA,2019,8,21
+Groseclose_et_al_2020,east,east_27,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.22426125,0.8875,NA,2019,8,21
+Groseclose_et_al_2020,east,east_27,Scirpus robustus,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.22426125,0.8875,NA,2019,8,21
+Groseclose_et_al_2020,east,east_27,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,70,abundance,0.22426125,0.8875,NA,2019,8,21
+Groseclose_et_al_2020,east,east_27,Eleocharis cellulosa,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.22426125,0.8875,NA,2019,8,21
+Groseclose_et_al_2020,east,east_28,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,20,abundance,0.130312222222222,0.872222222222222,NA,2019,8,21
+Groseclose_et_al_2020,east,east_28,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,70,abundance,0.130312222222222,0.872222222222222,NA,2019,8,21
+Groseclose_et_al_2020,east,east_28,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.130312222222222,0.872222222222222,NA,2019,8,21
+Groseclose_et_al_2020,east,east_28,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,4,abundance,0.130312222222222,0.872222222222222,NA,2019,8,21
+Groseclose_et_al_2020,east,east_28,Scirpus robustus,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,1,abundance,0.130312222222222,0.872222222222222,NA,2019,8,21
+Groseclose_et_al_2020,south,south_13,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,20,abundance,0.177343055555556,1.01,NA,2019,8,21
+Groseclose_et_al_2020,south,south_13,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,70,abundance,0.177343055555556,1.01,NA,2019,8,21
+Groseclose_et_al_2020,south,south_13,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.177343055555556,1.01,NA,2019,8,21
+Groseclose_et_al_2020,south,south_13,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.177343055555556,1.01,NA,2019,8,21
+Groseclose_et_al_2020,south,south_14,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,10,abundance,0.1722475,0.84,NA,2019,8,21
+Groseclose_et_al_2020,south,south_14,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,80,abundance,0.1722475,0.84,NA,2019,8,21
+Groseclose_et_al_2020,south,south_14,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.1722475,0.84,NA,2019,8,21
+Groseclose_et_al_2020,south,south_14,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.1722475,0.84,NA,2019,8,21
+Groseclose_et_al_2020,south,south_15,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,60,abundance,NA,0.925,NA,2019,8,21
+Groseclose_et_al_2020,south,south_15,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,20,abundance,NA,0.925,NA,2019,8,21
+Groseclose_et_al_2020,south,south_15,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,15,abundance,NA,0.925,NA,2019,8,21
+Groseclose_et_al_2020,south,south_15,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,NA,0.925,NA,2019,8,21
+Groseclose_et_al_2020,south,south_36,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,50,abundance,0.152261666666667,0.81,NA,2019,8,21
+Groseclose_et_al_2020,south,south_36,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,45,abundance,0.152261666666667,0.81,NA,2019,8,21
+Groseclose_et_al_2020,south,south_36,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.152261666666667,0.81,NA,2019,8,21
+Groseclose_et_al_2020,south,south_37,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,60,abundance,0.357834583333333,0.965,NA,2019,8,21
+Groseclose_et_al_2020,south,south_37,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,35,abundance,0.357834583333333,0.965,NA,2019,8,21
+Groseclose_et_al_2020,south,south_37,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.357834583333333,0.965,NA,2019,8,21
+Groseclose_et_al_2020,south,south_38,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,25,abundance,0.269155277777778,0.82,NA,2019,8,21
+Groseclose_et_al_2020,south,south_38,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,65,abundance,0.269155277777778,0.82,NA,2019,8,21
+Groseclose_et_al_2020,south,south_38,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.269155277777778,0.82,NA,2019,8,21
+Groseclose_et_al_2020,south,south_38,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.269155277777778,0.82,NA,2019,8,21
+Groseclose_et_al_2020,west,west_10,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,23,abundance,NA,0.871111111111111,NA,2019,8,21
+Groseclose_et_al_2020,west,west_10,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,25,abundance,NA,0.871111111111111,NA,2019,8,21
+Groseclose_et_al_2020,west,west_10,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,50,abundance,NA,0.871111111111111,NA,2019,8,21
+Groseclose_et_al_2020,west,west_10,Paspalum virgatum,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,1,abundance,NA,0.871111111111111,NA,2019,8,21
+Groseclose_et_al_2020,west,west_10,Ipomoea sagittata,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,1,abundance,NA,0.871111111111111,NA,2019,8,21
+Groseclose_et_al_2020,west,west_11,Vigna luteola,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,20,abundance,0.0943225,0.934666666666667,NA,2019,8,21
+Groseclose_et_al_2020,west,west_11,Sagittaria lancifolia,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,10,abundance,0.0943225,0.934666666666667,NA,2019,8,21
+Groseclose_et_al_2020,west,west_11,Panicum hemitomon,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,59,abundance,0.0943225,0.934666666666667,NA,2019,8,21
+Groseclose_et_al_2020,west,west_11,Polygonum punctatum,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.0943225,0.934666666666667,NA,2019,8,21
+Groseclose_et_al_2020,west,west_11,Juncus effusus,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,5,abundance,0.0943225,0.934666666666667,NA,2019,8,21
+Groseclose_et_al_2020,west,west_11,Aster subulatus,NA,average height does not include vine species; live plant mass in chamber is total live belowground biomass,NA,NA,NA,1,abundance,0.0943225,0.934666666666667,NA,2019,8,21
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,1461.9260538407,605.247070809985,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,1672.90079866786,819.409067753439,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,1510.82672916217,4672.03260315843,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,1693.76206481853,1640.34640855833,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,2290.86311634648,3542.9444727458,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,1521.37284529279,3214.26388181355,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1220.93188195751,2967.04024452369,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1314.45002929477,4017.26948548141,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1180.22449042524,2163.77992868059,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,1253.4891609362,994.447274579725,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,1094.8687902803,1425.62404482934,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,597.921613370748,578.145695364238,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,878.466804403466,2188.48700967906,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,1053.77285762743,643.861436576668,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,1021.44993678498,2103.56597045339,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,1157.04153689599,2382.27203260316,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,663.504887600604,1073.66276107998,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,622.094421659626,207.488537952114,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1031.48108174782,2441.41619969435,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,449.276881803324,124.859908303617,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,613.98748034167,910.646968925115,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,512.33155508958,1375.08914926133,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,763.076258904067,1109.88283239939,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,638.712263714576,403.056546102904,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,906.950568935212,1467.49872643912,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,872.610934657251,3661.64034640856,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,857.772364241882,1351.75751400917,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,1443.35625520368,1621.85430463576,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,1063.92426531808,1924.96179317371,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1520.68210552283,884.055017829852,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1222.54155231429,2375.39480387163,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,1077.39985815165,724.044829342843,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,886.262296093003,457.921548650025,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,1214.47161491258,5839.48038716251,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,799.648462795646,1032.09373408049,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,519.143359338863,966.581762608253,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,422.942428073638,3809.16963830871,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,207.857164883283,1124.85990830362,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,481.165006629868,1031.99184921039,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,440.957167966943,1909.32246561386,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,433.568719356132,1996.23025980642,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,631.30315458386,1809.42435048395,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,498.424249899781,1492.2058074376,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,585.614727558667,1106.62251655629,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,788.608036017145,2914.51859398879,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,447.926238860279,1770.40244523688,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_L,Spartina alterniflora,NA,NA,704.240032070061,2298.11512990321,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,514.635048876006,440.499235863474,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_R,Spartina alterniflora,NA,NA,450.140306515773,780.183392766174,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,489.89793086435,548.548140601121,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,623.956952110765,3597.40193581253,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_L,Spartina alterniflora,NA,NA,476.625859570138,1704.12633723892,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,511.135095130901,1785.5832908813,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,462.28067470474,1502.80183392766,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_R,Spartina alterniflora,NA,NA,724.915970273521,1277.43250127356,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_1,Spartina alterniflora,NA,NA,879.119,3474.32501273561,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_2,Spartina alterniflora,NA,NA,1991.937,2990.16811003566,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_3,Spartina alterniflora,NA,NA,738.542,3598.3188996434,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_4,Spartina alterniflora,NA,NA,1296.936,2173.00050942435,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_5,Spartina alterniflora,NA,NA,366.982,1650.78960774325,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_6,Spartina alterniflora,NA,NA,575.722,1052.11411105451,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_1,Spartina alterniflora,NA,NA,350.373,2371.31940906775,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_2,Spartina alterniflora,NA,NA,316.512,2060.3158430973,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_3,Spartina alterniflora,NA,NA,391.513,1044.4218033622,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_4,Spartina alterniflora,NA,NA,435.357,2527.0504330107,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_5,Spartina alterniflora,NA,NA,635.557,1933.77483443709,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_6,Spartina alterniflora,NA,NA,832.313,3197.45287824758,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_1,Spartina alterniflora,NA,NA,669.325325148471,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_2,Spartina alterniflora,NA,NA,1895.95135088225,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_3,Spartina alterniflora,NA,NA,634.989471143392,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_4,Spartina alterniflora,NA,NA,1003.06101029104,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_5,Spartina alterniflora,NA,NA,366.992203847026,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,SW-Low,SW_6,Spartina alterniflora,NA,NA,610.671544226699,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_1,Spartina alterniflora,NA,NA,364.634397865082,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_2,Spartina alterniflora,NA,NA,280.969246548764,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_3,Spartina alterniflora,NA,NA,323.978955510356,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_4,Spartina alterniflora,NA,NA,509.028741491682,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_5,Spartina alterniflora,NA,NA,604.098336027738,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Geoghegan_et_al_2018,WE-Low,WE_6,Spartina alterniflora,NA,NA,1196.5132106339,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3JR,3JR_1,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3JR,3JR_2,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3JR,3JR_3,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3JR,3JR_4,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3JR,3JR_5,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SA,3SA_1,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SA,3SA_2,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SA,3SA_3,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SA,3SA_4,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SA,3SA_5,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,4JR,4JR_1,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,4JR,4JR_2,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,4JR,4JR_3,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,4JR,4JR_4,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,4JR,4JR_5,Juncus roemerianus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SP,3SP_1,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SP,3SP_2,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SP,3SP_3,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SP,3SP_4,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Derby_et_al_2016,3SP,3SP_5,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Czapla_et_al_2020,FC edge,FreeC8,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2017,1095.0593759999997,NA,NA,NA,NA,NA,73.4,NA,NA,NA,NA
+Czapla_et_al_2020,FC edge,FreeC9,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2018,1012.3161854399998,NA,NA,NA,NA,NA,72.675,NA,NA,NA,NA
+Czapla_et_al_2020,FC edge,FreeC10,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2019,1044.06926592,NA,NA,NA,NA,NA,73.9375,NA,NA,NA,NA
+Czapla_et_al_2020,FC edge,FreeF8,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2020,3006.7280899199995,NA,NA,NA,NA,NA,93,NA,NA,NA,NA
+Czapla_et_al_2020,FC edge,FreeF9,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2021,5754.512603519999,NA,NA,NA,NA,NA,99.15,NA,NA,NA,NA
+Czapla_et_al_2020,FC edge,FreeF10,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2022,3168.28288209,NA,NA,NA,NA,NA,93.7125,NA,NA,NA,NA
+Czapla_et_al_2020,FC interior,FreeC5,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2023,573.9996815999999,NA,NA,NA,NA,NA,62.45,NA,NA,NA,NA
+Czapla_et_al_2020,FC interior,FreeC6,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2024,892.6379831999998,NA,NA,NA,NA,NA,60.4,NA,NA,NA,NA
+Czapla_et_al_2020,FC interior,FreeC7,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2025,648.2067926399999,NA,NA,NA,NA,NA,61.425,NA,NA,NA,NA
+Czapla_et_al_2020,FC interior,FreeF5,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2026,4533.13249584,NA,NA,NA,NA,NA,99.1,NA,NA,NA,NA
+Czapla_et_al_2020,FC interior,FreeF6,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2027,1709.8453525799996,NA,NA,NA,NA,NA,76.375,NA,NA,NA,NA
+Czapla_et_al_2020,FC interior,FreeF7,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2028,2582.7908591999994,NA,NA,NA,NA,NA,87.675,NA,NA,NA,NA
+Czapla_et_al_2020,TBC,TrapsC2,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2029,806.7749678399998,NA,NA,NA,NA,NA,54.45,NA,NA,NA,NA
+Czapla_et_al_2020,TBC,TrapsC4,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2030,2321.58334704,NA,NA,NA,NA,NA,57.775,NA,NA,NA,NA
+Czapla_et_al_2020,TBC,TrapsC5,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2031,391.3883865599999,NA,NA,NA,NA,NA,45.8,NA,NA,NA,NA
+Czapla_et_al_2020,TBC,TrapsF1,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2032,1746.4556270399999,NA,NA,NA,NA,NA,64.425,NA,NA,NA,NA
+Czapla_et_al_2020,TBC,TrapsF4,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2033,1180.1288126399995,NA,NA,NA,NA,NA,58.4,NA,NA,NA,NA
+Czapla_et_al_2020,TBC,TrapsF5,Spartina alterniflora,NA,biomass is above ground only (below-ground biomass is available only at end of experiment); biomass and height are averages of seasonal measurements; above-ground biomass determined by algorithm in Davis et al. 2034,1775.0116454399995,NA,NA,NA,NA,NA,72.9,NA,NA,NA,NA
+Wilson_et_al_2015,Week's Bay,NA,Cladium jamaicense,NA,"Aboveground biomass samples were harvested at the end of the experiment in January 2013. All vegetation in all three plots at each site was clipped at the sediment surface and separated based on vitality. Vegetative belowground biomass was quantified seasonally at each site during May, August, October 2012, and January 2013. Two randomly spaced cores were taken with a 5-cm diameter corer down to 20 cm depth and sectioned at 5-cm intervals",454,254,NA,NA,NA,NA,NA,NA,2013,NA,NA
+Wilson_et_al_2015,Dog River,NA,Cladium jamaicense,NA,"Aboveground biomass samples were harvested at the end of the experiment in January 2013. All vegetation in all three plots at each site was clipped at the sediment surface and separated based on vitality. Vegetative belowground biomass was quantified seasonally at each site during May, August, October 2012, and January 2013. Two randomly spaced cores were taken with a 5-cm diameter corer down to 20 cm depth and sectioned at 5-cm intervals",290,286.1,NA,NA,NA,NA,NA,NA,2013,NA,NA
+Wilson_et_al_2015,Dauphin Island,NA,Spartina alterniflora,NA,"Aboveground biomass samples were harvested at the end of the experiment in January 2013. All vegetation in all three plots at each site was clipped at the sediment surface and separated based on vitality. Vegetative belowground biomass was quantified seasonally at each site during May, August, October 2012, and January 2013. Two randomly spaced cores were taken with a 5-cm diameter corer down to 20 cm depth and sectioned at 5-cm intervals",129,275.9,NA,NA,NA,NA,NA,NA,2013,NA,NA
+Wilson_et_al_2015,Dauphin Island,NA,Juncus roemerianus,NA,"Aboveground biomass samples were harvested at the end of the experiment in January 2013. All vegetation in all three plots at each site was clipped at the sediment surface and separated based on vitality. Vegetative belowground biomass was quantified seasonally at each site during May, August, October 2012, and January 2013. Two randomly spaced cores were taken with a 5-cm diameter corer down to 20 cm depth and sectioned at 5-cm intervals",129,275.9,NA,NA,NA,NA,NA,NA,2013,NA,NA
+Weston_et_al_2014,RANCOCAS,NA,Nuphar luteum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weston_et_al_2014,RACCOON,NA,Peltandra virginica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weston_et_al_2014,RACCOON,NA,Bidens laevis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weston_et_al_2014,RACCOON,NA,Amaranthus rudis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weston_et_al_2014,RACCOON,NA,Polygonum arifolium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weston_et_al_2014,SALEM,NA,Zizania aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weston_et_al_2014,STOW,NA,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Shahan_et_al_unpublished,US_EDN_s,NA,Spartina foliosa,NA,NA,NA,NA,NA,NA,area,NA,NA,NA,NA,NA,NA
+Shahan_et_al_unpublished,US_EDN_p,NA,Salicornia pacifica,NA,NA,NA,NA,NA,NA,area,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_A,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_A,NA,Scirpus microcarpus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_KH,NA,Deschampsia cespitosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_KH,NA,Agrostis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_KH,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_KL,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_KM,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_KM,NA,Salicornia,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_LF,NA,Phalaris arundinacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_LF,NA,Poaceae,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_LH,NA,Salicornia,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_TM,NA,Deschampsia cespitosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_TM,NA,Agrostis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_TM,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_W,NA,Lysichiton americanus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Coos Bay_W,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_CF,NA,Poaceae,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_DC,NA,Deschampsia cespitosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_DC,NA,Argentina pacifica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_DC,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_DS,NA,Deschampsia cespitosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_DS,NA,Argentina pacifica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_DS,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_GP,NA,Deschampsia cespitosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_GP,NA,Argentina pacifica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_GP,NA,Carex lyngbyei,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_JF1,NA,Poaceae,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_JF2,NA,Poaceae,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC16,NA,Phalaris arundinacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC16,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC28,NA,Phalaris arundinacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC28,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC37,NA,Phalaris arundinacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC37,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC4,NA,Typha,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC73,NA,Phalaris arundinacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC73,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC9,NA,Phalaris arundinacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schultz_and_Bridgham_2023,Tillamook_SFC9,NA,Carex obnupta,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Schafer_et_al_2019,US-MRM_S.alterniflora,NA,Spartina alterniflora,32,The marsh was restored in 1999 to remove invasive P. australis and restore tidal hydrology,2950,NA,NA,0.7,area,8.4,1.7,130,2012,NA,NA
+Schafer_et_al_2019,US-SHS_S.patens,NA,Spartina patens,19,"This site was restored in 2007 by removing the monoculture of P. australis. S. patens and Distichlis spicata are dominant at higher elevations of this marsh. P. australis is also invading these marshes again mainly, and more vigorously, at lower elevations.",1790,NA,NA,NA,NA,NA,0.3,NA,2012,NA,NA
+Schafer_et_al_2019,US-SHS_Phragmites,NA,Phragmites australis,NA,"This site was restored in 2007 by removing the monoculture of P. australis. S. patens and Distichlis spicata are dominant at higher elevations of this marsh. P. australis is also invading these marshes again mainly, and more vigorously, at lower elevations.",2620,NA,NA,NA,NA,NA,1.9,117,2012,NA,NA
+Schafer_et_al_2019,US-HPY_S.patens,NA,Spartina patens,31,"However, there is still one large (> 3,000 m2) and a few small (<200 m2) remnant patches dominated by native S. patens (about 6 % of the area, mixed with D. spicata, the remainder being non-vegetated mudflat areas) surrounded by P. australis. There is also a mixed vegetation patch of S. patens and P. australis between S. patens dominated areas of higher elevation/deeper water table (0.91 MASL), and pure areas of P. australis at low elevation/shallow water table",870,NA,NA,NA,NA,NA,1.9,107,2012,NA,NA
+Schafer_et_al_2019,US-HPY_Phragmites,NA,Phragmites australis,NA,"However, there is still one large (> 3,000 m2) and a few small (<200 m2) remnant patches dominated by native S. patens (about 6 % of the area, mixed with D. spicata, the remainder being non-vegetated mudflat areas) surrounded by P. australis. There is also a mixed vegetation patch of S. patens and P. australis between S. patens dominated areas of higher elevation/deeper water table (0.91 MASL), and pure areas of P. australis at low elevation/shallow water table",1200,NA,NA,0.53,area,NA,0.3,NA,2012,NA,NA
+Schafer_et_al_2019,US-MRM_S.alterniflora,NA,Spartina alterniflora,32,The marsh was restored in 1999 to remove invasive P. australis and restore tidal hydrology,1710,NA,NA,0.7,area,8.4,1.7,130,2013,NA,NA
+Schafer_et_al_2019,US-SHS_S.patens,NA,Spartina patens,19,"This site was restored in 2007 by removing the monoculture of P. australis. S. patens and Distichlis spicata are dominant at higher elevations of this marsh. P. australis is also invading these marshes again mainly, and more vigorously, at lower elevations.",1560,NA,NA,NA,NA,NA,0.3,NA,2013,NA,NA
+Schafer_et_al_2019,US-SHS_Phragmites,NA,Phragmites australis,NA,"This site was restored in 2007 by removing the monoculture of P. australis. S. patens and Distichlis spicata are dominant at higher elevations of this marsh. P. australis is also invading these marshes again mainly, and more vigorously, at lower elevations.",NA,NA,NA,NA,NA,NA,1.9,117,2013,NA,NA
+Schafer_et_al_2019,US-HPY_S.patens,NA,Spartina patens,31,"However, there is still one large (> 3,000 m2) and a few small (<200 m2) remnant patches dominated by native S. patens (about 6 % of the area, mixed with D. spicata, the remainder being non-vegetated mudflat areas) surrounded by P. australis. There is also a mixed vegetation patch of S. patens and P. australis between S. patens dominated areas of higher elevation/deeper water table (0.91 MASL), and pure areas of P. australis at low elevation/shallow water table",1900,NA,NA,NA,NA,NA,1.9,107,2013,NA,NA
+Schafer_et_al_2019,US-HPY_Phragmites,NA,Phragmites australis,NA,"However, there is still one large (> 3,000 m2) and a few small (<200 m2) remnant patches dominated by native S. patens (about 6 % of the area, mixed with D. spicata, the remainder being non-vegetated mudflat areas) surrounded by P. australis. There is also a mixed vegetation patch of S. patens and P. australis between S. patens dominated areas of higher elevation/deeper water table (0.91 MASL), and pure areas of P. australis at low elevation/shallow water table",1290,NA,NA,0.53,area,NA,0.3,NA,2013,NA,NA
+Poffenbarger_et_al_2011,Barbados,NA,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Poffenbarger_et_al_2011,Barbados,NA,Spartina americana,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Poffenbarger_et_al_2011,Wildlife,NA,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Poffenbarger_et_al_2011,Wildlife,NA,Spartina americana,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_and_Lee_unpublished,Cumberland_VA,NA,Peltandra virginica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_and_Lee_unpublished,Cumberland_VA,NA,Pontederia cordata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_and_Lee_unpublished,Cumberland_VA,NA,Zizania aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_GA,NA,Zizaniopsis miliacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_GA,NA,Pontederia cordata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_GA,NA,Polygonum hydropiperoides,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_GA,NA,Eleocharis obtusa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_GA,NA,Bidens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_SC,NA,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_RI,NA,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_et_al_unpublished,DNL_RI,NA,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Zizaniopsis miliacea,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Apios americana,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Cicuta maculata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Hydrocotyle umbellata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Orontium aquaticum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Peltandra virginica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Pontederia cordata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Polygonum arifolium,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Neubauer_2013,Brookgreen_SC,NA,Polygonum sagittatum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Upper,NA,Fraxinus caroliniana,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Upper,NA,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Upper,NA,Polypodiopsida,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Upper,NA,Aster,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Lower,NA,Fraxinus caroliniana,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Lower,NA,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Lower,NA,Nyssa sylvatica biflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Lower,NA,Orontium aquaticum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Megonigal_and_Schlesinger_2002,Lower,NA,Peltandra virginica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_et_al_2016,Davis Pond,NA,Sagittaria lancifolia,NA,patchy areas of Typha domingensis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_et_al_2016,Davis Pond,NA,Typha domingensis,NA,patchy areas of Typha domingensis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_et_al_2016,Davis Pond,NA,Leersia oryzoides,NA,patchy areas of Typha domingensis,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_et_al_2016,Pointe-aux-Chenes,NA,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,SavUpper,NA,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,SavUpper,NA,Nyssa aquatica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,SavUpper,NA,Nyssa biflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,SavUpper,NA,Acer rubrum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,SavUpper,NA,Fraxinus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,SavUpper,NA,Quercus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,Steamboat,NA,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,Steamboat,NA,Nyssa biflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,Steamboat,NA,Alnus serrulata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,RifleCut,NA,Taxodium distichum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,RifleCut,NA,Spartina cynosuroides,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,RifleCut,NA,Scirpus robustus,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Krauss_and_Whitbeck_2012,RifleCut,NA,Schoenoplectus tabernaemontani,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island,NA,Ceratophyllum demersum,12.24,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island,NA,Najas guadalupensis,10.64,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island,NA,Algae,22.42,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island,NA,Lemna,21.81,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Hibiscus moscheutos palustris,18.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Peltandra virginica,16.19,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Acer rubrum,80.43,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Chamaecyparis thyoides,72.39,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Cyrilla racemiflora,75.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Rosa palustris,41.63,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Arundinaria gigantea,36.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Cicuta maculata,31.49,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Cladium jamaicense,56.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Eryngium aquaticum,39.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Iris virginica,24.34,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Lobelia cardinalis,44.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Orontium aquaticum,4.07,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Polygonum hydropiperoides,9.44,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Pontederia cordata,21.08,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Sagittaria falcata,16.91,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Tillandsia usneoides,66.46,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Near Bank,NA,Zizania aquatica,40.69,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Hibiscus moscheutos palustris,18.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Peltandra virginica,16.19,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Acer rubrum,80.43,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Chamaecyparis thyoides,72.39,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Cyrilla racemiflora,75.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Rosa palustris,41.63,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Arundinaria gigantea,36.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Cicuta maculata,31.49,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Cladium jamaicense,56.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Eryngium aquaticum,39.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Iris virginica,24.34,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Lobelia cardinalis,44.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Orontium aquaticum,4.07,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Polygonum hydropiperoides,9.44,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Pontederia cordata,21.08,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Sagittaria falcata,16.91,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Tillandsia usneoides,66.46,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Goldhaber Island-Far Bank,NA,Zizania aquatica,40.69,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork,NA,Ceratophyllum demersum,12.24,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork,NA,Najas guadalupensis,10.64,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork,NA,Lemna,21.81,Submerged GI and UF sites were similar in plants,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Hibiscus moscheutos palustris,18.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Peltandra virginica,16.19,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Acer rubrum,80.43,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Chamaecyparis thyoides,72.39,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Cyrilla racemiflora,75.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Rosa palustris,41.63,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Arundinaria gigantea,36.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Cicuta maculata,31.49,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Cladium jamaicense,56.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Eryngium aquaticum,39.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Iris virginica,24.34,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Lobelia cardinalis,44.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Orontium aquaticum,4.07,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Polygonum hydropiperoides,9.44,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Pontederia cordata,21.08,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Sagittaria falcata,16.91,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Tillandsia usneoides,66.46,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Near Bank,NA,Zizania aquatica,40.69,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Hibiscus moscheutos palustris,18.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Peltandra virginica,16.19,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Acer rubrum,80.43,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Chamaecyparis thyoides,72.39,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Cyrilla racemiflora,75.98,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Rosa palustris,41.63,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Arundinaria gigantea,36.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Cicuta maculata,31.49,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Cladium jamaicense,56.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Eryngium aquaticum,39.12,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Iris virginica,24.34,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Lobelia cardinalis,44.31,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Orontium aquaticum,4.07,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Polygonum hydropiperoides,9.44,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Pontederia cordata,21.08,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Sagittaria falcata,16.91,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Tillandsia usneoides,66.46,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kelley_et_al_1995,Upper Fork-Far Bank,NA,Zizania aquatica,40.69,"Bank sites were simlar in plants, data on specific vegetation at each site is not available, but is represenative of the area",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keller_et_al_unpublished,Eden_Landing_E12 Marsh,NA,Spartina foliosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Keller_et_al_unpublished,Eden_Landing_E12 Marsh,NA,Salicornia pacifica,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Diefenderfer_et_al_2018,PNNL_MCRL_SequimWA,NA,Sarcocornia perennis,NA,NA,NA,NA,NA,0.647,NA,NA,NA,NA,NA,NA,NA
+Diefenderfer_et_al_2018,PNNL_MCRL_SequimWA,NA,Distichlis spicata,NA,NA,NA,NA,NA,0.137,NA,NA,NA,NA,NA,NA,NA
+Diefenderfer_et_al_2018,PNNL_MCRL_SequimWA,NA,Atriplex patula,NA,NA,NA,NA,NA,0.094,NA,NA,NA,NA,NA,NA,NA
+Diefenderfer_et_al_2018,PNNL_MCRL_SequimWA,NA,Triglochin maritimum,NA,NA,NA,NA,NA,0.025,NA,NA,NA,NA,NA,NA,NA
+Diefenderfer_et_al_2018,PNNL_MCRL_SequimWA,NA,Spergularia marina,NA,NA,NA,NA,NA,0.023,NA,NA,NA,NA,NA,NA,NA
+DeLaune_et_al_1983,salt_marsh,NA,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+DeLaune_et_al_1983,brackish_marsh,NA,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+DeLaune_et_al_1983,fresh_marsh,NA,Panicum hemitomon,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Capooci_and_Vargas_2022,stjones_ss,NA,Spartina alterniflora,NA,"site-level abundances are S. alterniflora (0.66), S. cynosuroides (0.29), and Phragmities (<0.05) from the following publication: doi.org/10.1016/j.agrformet.2020.108309",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Capooci_and_Vargas_2022,stjones_ss,NA,Spartina patens,NA,"site-level abundances are S. alterniflora (0.66), S. cynosuroides (0.29), and Phragmities (<0.05) from the following publication: doi.org/10.1016/j.agrformet.2020.108309",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Capooci_and_Vargas_2022,stjones_ts,NA,Spartina cynosuroides,NA,"site-level abundances are S. alterniflora (0.66), S. cynosuroides (0.29), and Phragmities (<0.05) from the following publication: doi.org/10.1016/j.agrformet.2020.108309",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Capooci_and_Vargas_2022,stjones_ts,NA,Spartina alterniflora,NA,"site-level abundances are S. alterniflora (0.66), S. cynosuroides (0.29), and Phragmities (<0.05) from the following publication: doi.org/10.1016/j.agrformet.2020.108309",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1987,Queens Creek 1,NA,Spartina cynosuroides,NA,tallest plants can be up to 2m,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1987,Queens Creek 2,NA,Spartina alterniflora,NA,tallest plants can be up to 2m,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1987,Queens Creek 2,NA,Spartina cynosuroides,NA,tallest plants can be up to 2m,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1987,Queens Creek 3,NA,Spartina alterniflora,NA,tallest plants can be up to 2m,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1985,Bay Tree Creek bank,NA,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1985,Bay Tree Creek short,NA,Spartina alterniflora,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1985,Bay Tree Creek high,NA,Spartina patens,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1985,Bay Tree Creek high,NA,Distichlis spicata,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1985,Bay Tree Creek high,NA,Salicornia,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bartlett_et_al_1985,Bay Tree Creek high,NA,Limonium carolinianum,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
