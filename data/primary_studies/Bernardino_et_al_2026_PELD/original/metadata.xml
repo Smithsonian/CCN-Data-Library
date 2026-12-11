@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="b6837f6b-726e-4583-833a-e2492dbf96c2" system="uuid" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <dataset>
+    <title>Dataset: Forest structure inventory data for old growth, natural mangroves in Aracruz, Espírito Santo, PELD ES study site, (SE Brazil).</title>
+    <creator>
+      <individualName>
+        <givenName>Angelo Fraga</givenName>
+        <surName>Bernardino	</surName>
+      </individualName>
+      <electronicMailAddress>angelo.bernardino@ufes.br</electronicMailAddress>
+    </creator>
+    <associatedParty>
+      <individualName>
+        <givenName>Angelo Fraga</givenName>
+        <surName>Bernardino	</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Carla Frechiammi</givenName>
+        <surName>Pacheco</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>André</givenName>
+        <surName>Vassoler</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Gabriel Carvalho</givenName>
+        <surName>Coppo</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Vitor Leonardo A.</givenName>
+        <surName>Rodrigues</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Rodolfo F.</givenName>
+        <surName>Costa</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Tiago O.</givenName>
+        <surName>Ferreira</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <pubDate>2026</pubDate>
+    <abstract>This dataset contains forest structure inventory data including diameter at breast height (DBH) and porewater salinity from mangroves in the Piraquê-Açu-Mirim estuary, Espírito Santo, Brazil, monitored by the PELD (LTER) site.  This data was collected in 2017 and 2022 in similar areas from random transects (not permanent plots) and was used to assess mangrove ecosystem carbon losses from a climate impact in the region. A complete account on the methodology used to collect this data is provided in the publication associated to this dataset, which can be found here:  Pacheco et al., 2026. Forest Ecology and Management, 603: 123442. https://doi.org/10.1016/j.foreco.2025.123442.</abstract>
+    <keywordSet>
+      <keyword>Mangrove</keyword>
+      <keyword>Carbon Stocks</keyword>
+      <keyword>Brazil</keyword>
+    </keywordSet>
+    <intellectualRights>This dataset is listed under a Creative Commons BY 4.0 and can be used with attribution. https://creativecommons.org/licenses/by/4.0/</intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>PA_N3</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.246033</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.246033</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.906774</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.906774</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PA_N4</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.222017</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.222017</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.919069</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.919069</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PM_D</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.248775</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.248775</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.907886</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.907886</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PM_F</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.219234</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.219234</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.918514</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.918514</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PM_G</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.239463</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.239463</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.948215</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.948215</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PM_H</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.209574</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.209574</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.936526</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.936526</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PM_S3</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.239185</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.239185</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.935715</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.935715</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>PM_S4</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-40.209021</westBoundingCoordinate>
+          <eastBoundingCoordinate>-40.209021</eastBoundingCoordinate>
+          <northBoundingCoordinate>-19.939388</northBoundingCoordinate>
+          <southBoundingCoordinate>-19.939388</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2017</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2022</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Avicennia germinans</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Laguncularia racemosa</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Rhizophora mangle</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <contact>
+      <individualName>
+        <givenName>Angelo Fraga</givenName>
+        <surName>Bernardino	</surName>
+      </individualName>
+      <electronicMailAddress>angelo.bernardino@ufes.br</electronicMailAddress>
+    </contact>
+    <dataTable>
+      <entityName>Bernardino_et_al_2026_PELD_plants</entityName>
+      <entityDescription>plants information for study</entityDescription>
+      <physical>
+        <objectName>Bernardino_et_al_2026_PELD_plants.csv</objectName>
+        <dataFormat>
+          <textFormat>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>study_id</attributeName>
+          <attributeDefinition>Unique identifier for the study made up of the first author's family name, as well as the second author's family name or et al. if more than three, then publication year separated by underscores.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>impact_class</attributeName>
+          <attributeDefinition>Code indicating any major anthropogenic impacts historically and currently affecting the coring location.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>natural</code>
+                    <definition>No disturbance or management has occurred.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>year</attributeName>
+          <attributeDefinition>Year of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>month</attributeName>
+          <attributeDefinition>Numeric month of year of data collection.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>nominalMonth</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>latitude</attributeName>
+          <attributeDefinition>Latitude coordinate for the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>longitude</attributeName>
+          <attributeDefinition>Longitude coordinate for the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>position_method</attributeName>
+          <attributeDefinition>Code indicating how latitude and longitude were determined.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>handheld</code>
+                    <definition>Conventional Commercially available hand-held GPS</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>site_id</attributeName>
+          <attributeDefinition>Site identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>estuary_or_basin_id</attributeName>
+          <attributeDefinition>Estuary or basin identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>country_or_territory_id</attributeName>
+          <attributeDefinition>Country or territory identification code unique to each study.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>permanent_plot_yes_or_no</attributeName>
+          <attributeDefinition>Indicate whether the plot is permanent, that is, if the same plot has been or is planned to be measured more than once, or not permanent.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>transect_id</attributeName>
+          <attributeDefinition>Transect identification code.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>plot_id</attributeName>
+          <attributeDefinition>Plot identification code.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>plot_area_ha</attributeName>
+          <attributeDefinition>Surface area of the plot.</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>hectare</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>tree_id</attributeName>
+          <attributeDefinition>Individual tree identification code for both single- or multi-stemed trees.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>stem_id</attributeName>
+          <attributeDefinition>Individual stem indentification code for multi-stemed trees.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>species_code</attributeName>
+          <attributeDefinition>Code associated with a species identifying trees at species-level</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>condition_live_or_dead</attributeName>
+          <attributeDefinition>Condition or each tree (or stems) inside the plot</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>live</code>
+                    <definition>tree (or stem) is alive</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>dead</code>
+                    <definition>tree (or stem) is dead</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dead_decay_class</attributeName>
+          <attributeDefinition>Indicate the decay stage for dead trees (or stems) inside the plot</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>dc1</code>
+                    <definition>Decay class 1, small branches and twigs are retained, resembles a live tree except for absence of leaves</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>dc2</code>
+                    <definition>Decay class 2, no twigs/small branches, may have lost a portion of large branches</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>dc3</code>
+                    <definition>Decay class 3, few or no branches, standing stem only, main stem may be broken-topped</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>dbh_cm</attributeName>
+          <attributeDefinition>Diameter at breast heigth, taken at aproximately 1.3 meters above soil surface</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>porewater_salinity_class</attributeName>
+          <attributeDefinition>Code based on submitter field observation or measurement indicating average annual salinity (Note: Palustrine and freshwater should only include tidal wetlands, or wetlands that are potentially/formerly tidal but artificially freshened due to artificial tidal restrictions).</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>polyhaline</code>
+                    <definition>18-30 ppt.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>porewater_salinity_method</attributeName>
+          <attributeDefinition>Indicate whether salinity_class was determined using a field observation or a measurement.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>measurement</code>
+                    <definition>Salinity observed from local instrument.</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>porewater_salinity_notes</attributeName>
+          <attributeDefinition>Any relevant submitter generated notes on how salinity_class was determined.</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Free text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>additional_quantitative_data</attributeName>
+          <attributeDefinition>Indicate whether additional data listed on sheet 'Additional Quantitative Data' exists for study sites</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>no</code>
+                    <definition>additional data listed on sheet 'Additional Quantitative Data' do not exist</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <unit id="nominalMonth" multiplierToSI="2628000" name="nominalMonth" parentSI="second" unitType="time">
+          <description>one month excluding leap seconds and leap days, 2628000 seconds</description>
+        </unit>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>
