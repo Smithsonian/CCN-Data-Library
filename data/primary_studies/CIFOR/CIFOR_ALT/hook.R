@@ -55,7 +55,7 @@ brazil_coords <- geo_brazil %>%
   arrange(site_id, subplot_id)
 
 ## add missing lat long, taken from CIFOR metadata 
-missing_site_position <- read_xlsx("data/primary_studies/CIFOR/missing_site_position.xlsx") %>% 
+missing_site_position <- read_xlsx("data/primary_studies/CIFOR/intermediate/missing_site_position.xlsx") %>% 
   distinct() |> 
   mutate(latitude = parse_lat(latitude),
          longitude = parse_lon(longitude))
@@ -364,71 +364,99 @@ methods <- cores %>% select(study_id) %>% distinct() %>%
 
 ## Bibliography ####
 
-soil_dois <- read_csv("data/primary_studies/CIFOR/soil_dois.csv")
-
-tree_dois <- read_csv("data/primary_studies/CIFOR/tree_dois.csv")
-
-## Get DOIs
+all_dois <- bind_rows(read_csv("data/primary_studies/CIFOR/intermediate/soil_dois.csv"), 
+                      read_csv("data/primary_studies/CIFOR/intermediate/tree_dois.csv")) |> 
+  mutate(doi = tolower(doi))
 
 # loop through and pull
-soil_bibs <- data.frame()
+# unreliable every time...going to stash the DOIs I got 
+# get_bibs <- data.frame()
+# 
+# for (i in 1:nrow(all_dois)) {
+#   temp_df <- as.data.frame(GetBibEntryWithDOI(all_dois$doi[i])) |> 
+#     mutate(study_id = all_dois$study_id[i],
+#            data_type = all_dois$data_type[i])
+#   
+#   get_bibs <- bind_rows(get_bibs, temp_df)
+# }
 
-for (i in unique(soil_dois$doi)) {
-  temp_df <- as.data.frame(GetBibEntryWithDOI(i))
-  soil_bibs <- bind_rows(soil_bibs, temp_df)
-}
+# all_dois$doi[!(all_dois$doi %in% data_bibs$doi)]
+# 
+# bib1 <- as.data.frame(GetBibEntryWithDOI("10.17528/cifor/data.00163")) |>
+#   mutate(study_id = "SWAMP_Caetano_2017",
+#          bibliography_id = "SWAMP_Caetano_2017_soil_data",
+#          publication_type = "primary dataset")
+# 
+# bib2 <- as.data.frame(GetBibEntryWithDOI("10.17528/cifor/data.00109")) |> 
+#   mutate(study_id = "SWAMP_Ca_Mau_2012",
+#          bibliography_id = "SWAMP_Ca_Mau_2012_vegetation_data",
+#          publication_type = "primary dataset")
 
-data_bib_list <- lapply(dois$doi, function(x) as.data.frame(GetBibEntryWithDOI(x))) 
+# data_bibs_complete <- bind_rows(data_bibs, bib1, bib2) |>
+#   add_row(study_id = "SWAMP_Furo_Grande_2017",
+#           bibliography_id = "SWAMP_Furo_Grande_2017_soil_data",
+#           bibtype = "Misc",
+#           author = "Kauffman, J.B. and Bernardino, A.F. and Ferreira, T.O. and Giovannoni, L.R. and de O. Gomes, L.E. and Romero, D.J. and Jimenez, L.C.Z. and Ruiz, F.",
+#           publisher = "Center for International Forestry Research (CIFOR)",
+#           title = "SWAMP Dataset-Mangrove soil carbon-Furo Grande-2017",
+#           year = "2019",
+#           doi = "10.17528/CIFOR/DATA.00166",
+#           url = "https://doi.org/10.17528/CIFOR/DATA.00166",
+#           publication_type = "primary dataset"
+#   )
 
-article_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>% 
-  mutate(bibliography_id = "Kauffman_et_al_2018_article",
-         month = "Sep")
+# Bibliography for associated articles
+brazil_amazon_bib <- as.data.frame(GetBibEntryWithDOI("10.1098/rsbl.2018.0208")) %>% 
+  mutate(study_id = str_split(c("SWAMP_Furo_do_Chato_2017;SWAMP_Boca_Grande_2017;SWAMP_Caete_2017;SWAMP_Mangue_Sul_2017;SWAMP_Maruipe_2017;SWAMP_Barreto_2017;SWAMP_Salinas_2017;SWAMP_Marisma_2017;SWAMP_Caetano_2017;SWAMP_Furo_Grande_2017"), pattern = ";"), 
+         bibliography_id = "Kauffman_et_al_2018_Sep_article",
+         month = "Sep") |> 
+  unnest(study_id)
 
-# mutate(publication_type = recode(publication_type, 
-#                                  "doi" = "primary dataset",
-#                                  "pub_doi" = "associated source"),
-# pub_doi = case_when(grepl("Brazil", study_id) ~ "10.1098/rsbl.2018.0208",
-#                     grepl("Indonesia", study_id) & doi != "10.17528/cifor/data.00192" ~ "10.1038/nclimate2734",
-#                     study_id == "SWAMP_Data_Soil_carbon_CanGio_2012_Vietnam" ~ "10.1007/s11273-015-9479-2",
-#                     grepl("Berahan|Timbulsloko", study_id) ~ "10.13057/biodiv/d211134",
-#                     doi == "10.17528/cifor/data.00215" | doi == "10.17528/cifor/data.00216" ~ "10.1371/journal.pone.0187749",
-#                     T ~ NA)) %>% 
-#   pivot_longer(-study_id, names_to = "publication_type", values_to = "doi") %>% 
-#   drop_na(doi) 
+brazil_shrimp_bib <- as.data.frame(GetBibEntryWithDOI("10.1002/ece3.4079")) %>% 
+  mutate(study_id = str_split(c("SWAMP_Acarau_Boca_2016;SWAMP_Cauassu_Leste_Shrimp_2016;SWAMP_Cauassu_Oeste_Shrimp_2016;SWAMP_Manguezal_Cauassu_2016;SWAMP_Manginho_2016;SWAMP_Porto_Ceu_Mangrove_2016;SWAMP_Porto_Ceu_Shrimp_2016;SWAMP_Rego_Oscuro_2016"), pattern = ";"),
+         bibliography_id = "Kauffman_et_al_2018_May_article") |> 
+  unnest(study_id)
+# what about Cumbe??
 
-cifor_alt_study_citations <- soil_bibs %>% 
-  remove_rownames() %>% 
-  full_join(soil_citations %>% mutate(doi = tolower(doi)), multiple = "all") %>% 
-  mutate(bibliography_id = case_when(publication_type == "primary dataset" ~ paste0(study_id, "_data"),
-                                     publication_type == "associated source" & doi %in% c("10.1371/journal.pone.0187749", "10.17528/cifor/data.00155") ~ paste0("Kauffman_and_Bhomia_", year, "_article"),
-                                     T ~ paste0(word(author), "_et_al_", year, "_article")),
-         bibliography_id = recode(bibliography_id, "J._et_al_2018_article" = "Kauffman_et_al_2018_article")) %>% 
-  filter(study_id != "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil") %>% 
-  select(study_id, bibliography_id, publication_type, everything()) %>% 
-  # needs manual addition
-  add_row(study_id = "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil",
-          bibliography_id = "SWAMP_Data_Soil_carbon_Furo_Grande_2017_Brazil_data",
-          publication_type = "primary dataset",
-          bibtype = "Misc",
-          author = "Kauffman, J.B. and Bernardino, A.F. and Ferreira, T.O. and Giovannoni, L.R. and de O. Gomes, L.E. and Romero, D.J. and Jimenez, L.C.Z. and Ruiz, F.",
-          publisher = "Center for International Forestry Research (CIFOR)",
-          title = "SWAMP Dataset-Mangrove soil carbon-Furo Grande-2017",
-          year = "2019",
-          doi = "10.17528/CIFOR/DATA.00166",
-          url = "https://doi.org/10.17528/CIFOR/DATA.00166"
-  )
+murd_bib <- as.data.frame(GetBibEntryWithDOI("10.1038/nclimate2734")) |> 
+  mutate(study_id = str_split(c("SWAMP_Bunaken_2011;SWAMP_Bunaken_2009;SWAMP_Cilacap_2011;SWAMP_Kubu_Raya_2011;SWAMP_Sembilang_2011;SWAMP_Tanjung_Puting_2009;SWAMP_Teminabuan_2011;SWAMP_Timika_2011;SWAMP_Bintuni_2011"), pattern = ";"),
+         bibliography_id = "Murdiyarso_et_al_2015_article") |> 
+  unnest(study_id)
+
+nam_bib <- as.data.frame(GetBibEntryWithDOI("10.1007/s11273-015-9479-2")) |> 
+  mutate(study_id = "SWAMP_Can_Gio_2012",
+         bibliography_id = "Nam_et_al_2016_article")
+
+demak_bib <- as.data.frame(GetBibEntryWithDOI("10.13057/biodiv/d211134")) |> 
+  mutate(study_id = "SWAMP_Demak_2019", 
+         bibliography_id = "Ardhani_et_al_2020_article")
+  
+liberia_bib <- as.data.frame(GetBibEntryWithDOI("10.1371/journal.pone.0187749")) |> 
+  mutate(study_id = "SWAMP_Liberia_2014", 
+         bibliography_id = "Kauffman_and_Bhomia_2017_article")
+
+article_bibs <- bind_rows(brazil_amazon_bib, brazil_shrimp_bib, murd_bib, nam_bib, demak_bib, liberia_bib) |> 
+  mutate(publication_type = "associated source")
+
+cifor_alt_study_citations <- bind_rows(data_bibs_complete, article_bibs) |> arrange(study_id) |> select(-data_type)
 
 # write citations
-write_csv(cifor_alt_study_citations, "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.csv")
+# Test to make sure bibliography ID is unique
+if(length(unique(cifor_alt_study_citations$bibliography_id)) == nrow(cifor_alt_study_citations |> select(-publication_type, -study_id) |> distinct())){
+  write_csv(cifor_alt_study_citations, "./data/primary_studies/CIFOR/derivative_ALT/cifor_alt_study_citations.csv")
+} else {
+  print("Bibliography ID is not unique")
+}
+
 
 ## 2. QAQC ####
 
 ## Mapping
 leaflet() %>%
   addTiles() %>% 
-  addCircleMarkers(data = cores,
+  addCircleMarkers(data = cores |> filter(grepl("2016", study_id)),
                    lng = ~longitude, lat = ~latitude, radius = 2, label = ~ study_id, color = "red") |> 
-  addCircleMarkers(data = plants |> distinct(study_id, site_id, plot_id, latitude, longitude), 
+  addCircleMarkers(data = plants |> distinct(study_id, site_id, plot_id, latitude, longitude) |> filter(grepl("2016", study_id)), 
                  lng = ~longitude, lat = ~latitude, radius = 2, label = ~ study_id)
 
 
