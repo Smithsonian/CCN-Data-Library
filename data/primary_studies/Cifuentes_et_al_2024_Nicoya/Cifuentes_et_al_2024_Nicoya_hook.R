@@ -52,50 +52,64 @@ depthseries <- reorderColumns("depthseries", depthseries)
 cores <- raw_plots %>% 
   select(study_id, site_id, plot_id, year, latitude, longitude, position_method, habitat) %>% 
   mutate(habitat = "mangrove", # going to assign all as mangrove habitat (even for sites that were formally mangrove)
-         core_id = plot_id) %>% 
-  select(-plot_id)
-  # relocate(core_id, .after = plot_id) 
+         core_id = plot_id) |>
+  relocate(core_id, .after = plot_id)
   ## 1 core/sediment sample per plot 
 
-cores <- reorderColumns("cores", cores)
+# cores <- reorderColumns("cores", cores)
 
 ## missing lat long for site 
     # Buenaventura_Camaronera_4_x
 
 ## ... Plots ####
 
-plots <- raw_plots %>% 
-  mutate(habitat = "mangrove",
-         land_use_class = recode(land_use_class, "low disturbance" = "natural"),
-         plot_plant_carbon = AGC_total + root_carbon) %>% 
-  select(-c(AGC_trees:TEC_300cm))
+# plots <- raw_plots %>% 
+#   mutate(habitat = "mangrove",
+#          land_use_class = recode(land_use_class, "low disturbance" = "natural"),
+#          plot_plant_carbon = AGC_total + root_carbon) %>% 
+#   select(-c(AGC_trees:TEC_300cm))
 
 ## ... Vegetation ####
 
 plants <- raw_plants %>% 
   # removing derived values for now 
   select(-c(wood_density:plant_total_carbon)) %>% 
-  select(-c(family, height_canopy))
+  full_join(raw_plots |> select(-c(AGC_trees:TEC_300cm))) |> 
+  rename(dead_decay_class = decay_class,
+         condition_live_or_dead = alive_or_dead,
+         tree_height_m = height, 
+         crown_width_d1_m = diameter_crown, 
+         impact_class_notes = land_use_status) |> 
+  mutate(impact_class = recode(land_use_class, "low disturbance" = "natural"),
+         plot_area_ha = plotAreaHa(plot_radius),
+         habitat = "mangrove",
+         dbh_cm = ifelse(diameter_flag == "DBH", diameter, NA),
+         dalt_cm = ifelse(diameter_flag == "diameter at 30cm", diameter, NA),
+         dalt_height_cm = ifelse(diameter_flag == "diameter at 30cm", 30, NA),
+         tree_height_method = ifelse(!is.na(tree_height_m), "clinometer", NA),
+         condition_live_or_dead = recode(condition_live_or_dead, "alive" = "live"),
+         dead_decay_class = ifelse(!is.na(dead_decay_class), paste0("dc", dead_decay_class), NA)) |> 
+  select(-c(family, height_canopy, contains("basal"), diameter_flag, diameter, plot_radius, land_use_class))
 
 ## ... Impacts #####
 
-impacts <- raw_plots %>% 
-  select(study_id, site_id, plot_id, land_use_class, land_use_status) %>% 
-  rename(core_id = plot_id) %>% 
-  # lets just have farmed and natural for now, 
-  # agro-industrial deforestation was the conversion event that allowed for the farming
-  mutate(impact_class = case_when(land_use_class == "shrimp pond" ~ "farmed", #check impact classes 
-                                  land_use_class == "low disturbance" ~ "natural",
-                                  land_use_class == "salt pond" ~ "agro-industrial deforestation"),
-         impact_class2 = case_when(startsWith(core_id, "Buenaventura_Camaronera") ~ "agro-industrial deforestation",
-                                   startsWith(core_id, "Isla Chira_Camaronera") ~ "agro-industrial deforestation",
-                                   startsWith(core_id, "Jicaral_Camaronera") ~ "agro-industrial deforestation",
-                                   startsWith(core_id, "Lepanto_Camaronera") ~ "agro-industrial deforestation")) %>%
-  # pivot_longer(cols = c(impact_class, impact_class2), values_to = "impact_class") %>% 
-  select(-c(land_use_status, land_use_class, impact_class2)) %>% 
-  filter(!is.na(impact_class))
+# impacts <- raw_plots %>% 
+#   select(study_id, site_id, plot_id, land_use_class, land_use_status) %>% 
+#   rename(core_id = plot_id) %>% 
+#   # lets just have farmed and natural for now, 
+#   # agro-industrial deforestation was the conversion event that allowed for the farming
+#   mutate(impact_class = case_when(land_use_class == "shrimp pond" ~ "farmed", #check impact classes 
+#                                   land_use_class == "low disturbance" ~ "natural",
+#                                   land_use_class == "salt pond" ~ "agro-industrial deforestation"),
+#          impact_class2 = case_when(startsWith(core_id, "Buenaventura_Camaronera") ~ "agro-industrial deforestation",
+#                                    startsWith(core_id, "Isla Chira_Camaronera") ~ "agro-industrial deforestation",
+#                                    startsWith(core_id, "Jicaral_Camaronera") ~ "agro-industrial deforestation",
+#                                    startsWith(core_id, "Lepanto_Camaronera") ~ "agro-industrial deforestation")) %>%
+#   # pivot_longer(cols = c(impact_class, impact_class2), values_to = "impact_class") %>% 
+#   select(-c(land_use_status, land_use_class, impact_class2)) %>% 
+#   filter(!is.na(impact_class))
 
-impacts <- reorderColumns("impacts", impacts)
+# impacts <- reorderColumns("impacts", impacts)
 
 ## 2. QAQC ####
 
@@ -106,7 +120,7 @@ leaflet(cores) %>%
           #leaflet does not like special character in some site names 
 
 #table names
-table_names <- c("methods", "cores", "depthseries", "impacts")
+table_names <- c("methods", "cores", "depthseries")
 
 
 # Check col and varnames
@@ -121,10 +135,10 @@ test_core_relationships(cores, depthseries)
 fraction_not_percent(depthseries)
 results <- test_numeric_vars(depthseries)
 
+testIDs(cores, plants, id_var = "plot_id")
 
 ## 3. Write datavis report ####
-writeDataVizReport(id)
-    #getting error in Pb210 depth profiles? this dataset does not have pb210 activities 
+# writeDataVizReport(id)
 
 ## 4. Study Citations ####
 
@@ -145,8 +159,8 @@ write_excel_csv(cifuentes_bib, "data/primary_studies/Cifuentes_et_al_2024_Nicoya
 write_excel_csv(cores, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_cores.csv") 
 write_excel_csv(depthseries, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_depthseries.csv")
 write_excel_csv(methods, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_methods.csv")
-write_excel_csv(impacts, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_impacts.csv")
+# write_excel_csv(impacts, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_impacts.csv")
 write_excel_csv(plants, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_plants.csv")
-write_excel_csv(plots, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_plots.csv")
+# write_excel_csv(plots, "data/primary_studies/Cifuentes_et_al_2024_Nicoya/derivative/Cifuentes_et_al_2024_Nicoya_plots.csv")
 
 
