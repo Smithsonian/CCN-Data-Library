@@ -110,19 +110,19 @@ cores <- plots %>%
 # core.list <- cores_raw %>% 
 #   select(site_id, plot_id, core_id)
 
-impacts <- plots %>% 
-  select(study_id, site_id, plot_id, impact_class) %>% 
-  # right_join(core.list, by = c("site_id", "plot_id")) %>% 
-  mutate(core_id = plot_id) %>% 
-  select(-plot_id)
+# impacts <- plots %>% 
+#   select(study_id, site_id, plot_id, impact_class) %>% 
+#   # right_join(core.list, by = c("site_id", "plot_id")) %>% 
+#   mutate(core_id = plot_id) %>% 
+#   select(-plot_id)
 
 
 ## Species ####
 
-species <- plants %>% 
-  distinct(study_id, site_id, plot_id, species_code) %>% 
-  rename(core_id = plot_id) %>% 
-  mutate(code_type = "Genus species")
+# species <- plants %>% 
+#   distinct(study_id, site_id, plot_id, species_code) %>% 
+#   rename(core_id = plot_id) %>% 
+#   mutate(code_type = "Genus species")
 
 ## 2. QAQC ####
 
@@ -147,6 +147,9 @@ test_core_relationships(cores, depthseries)
 fraction_not_percent(depthseries)
 results <- test_numeric_vars(depthseries)
 
+testIDs(cores, plants, id_var = "site_id")
+testIDs(cores, plants, id_var = "plot_id")
+
 ## 3. Study Citations ####
 
 library(RefManageR)
@@ -166,8 +169,8 @@ write_csv(cifuentes_bib, "data/primary_studies/Cifuentes_2023_Panama/derivative/
 write_excel_csv(cores, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_et_al_2023_Panama_cores.csv") 
 write_excel_csv(depthseries, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_et_al_2023_Panama_depthseries.csv")
 write_excel_csv(methods, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_et_al_2023_Panama_methods.csv")
-write_excel_csv(impacts, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_et_al_2023_Panama_impacts.csv")
-write_excel_csv(plots, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_2023_Panama_plots.csv")
+# write_excel_csv(impacts, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_et_al_2023_Panama_impacts.csv")
+# write_excel_csv(plots, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_2023_Panama_plots.csv")
 write_excel_csv(plants, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_2023_Panama_plants.csv")
-write_excel_csv(species, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_2023_Panama_species.csv")
+# write_excel_csv(species, "data/primary_studies/Cifuentes_2023_Panama/derivative/Cifuentes_2023_Panama_species.csv")
 

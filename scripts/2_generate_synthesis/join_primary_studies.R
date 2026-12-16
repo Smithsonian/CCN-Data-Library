@@ -59,8 +59,7 @@ final_dirs <- list.dirs("data/primary_studies")[grepl("derivative|final", list.d
 # }
 
 # Index of table names
-tables <- c("depthseries", "cores", "sites", "species", "impacts", "methods",
-            "plots", "plants","study_citations")
+tables <- c("depthseries", "cores", "sites", "species", "impacts", "methods", "plants","study_citations")
 # Other objects that we will need to track
 trackers <- c(
             # .bib file paths stored in a list 
@@ -151,6 +150,12 @@ if(nrow(synthesis_errors) > 0) {
   join_status <- FALSE
 }
 
+# plants <- ccrcn_synthesis$plants |> drop_na(latitude) |> 
+#   distinct(study_id, site_id, plot_id, latitude, longitude, year) |> 
+#   mutate(habitat = "mangrove")
+# write_csv(plants, "CCN_plants.csv")
+
+
 # Prepare .bib file
 bib_file <- ccrcn_synthesis$study_citations %>%
   select(-c(study_id, publication_type, keywords, 
@@ -159,11 +164,12 @@ bib_file <- ccrcn_synthesis$study_citations %>%
   distinct_all() %>% drop_na(bibliography_id) %>% distinct_all()
 
 bib_file_redundancy_checks <- bib_file %>% 
-  group_by(bibliography_id) %>% 
-  summarise(n = n()) %>% 
+  add_count(bibliography_id) %>% 
   arrange(-n)
 
 if (first(bib_file_redundancy_checks$n)>1) {
+  print(bib_file_redundancy_checks |> filter(n>1) |> arrange(bibliography_id))
+  
   stop("There are duplicate bibliography_id's")
 }
 

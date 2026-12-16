@@ -23,3 +23,8 @@ id <- "Arias-Ortiz_et_al_2024"
 # porewater <- read_csv("https://ndownloader.figshare.com/files/48290968", guess_max = 20000)
 # species <- read_csv("https://ndownloader.figshare.com/files/48290974", guess_max = 20000)
 
+site <- read_csv("data/primary_studies/MWG_2024/original/MWG_site_level.csv")
+chamber <- read_csv("data/primary_studies/MWG_2024/original/MWG_chamber_level.csv")
+
+## 
+
