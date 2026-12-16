@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="5acb973e-2f72-401b-883b-53bfd67f7300" system="uuid" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <dataset>
+    <title>Dataset: Root exudation and associated tree and soil variables in mangrove forests, Can Gio, Vietnam</title>
+    <creator>
+      <individualName>
+        <givenName>Lea</givenName>
+        <surName>Hanemann</surName>
+      </individualName>
+      <electronicMailAddress>hanemannlea@gmail.com</electronicMailAddress>
+    </creator>
+    <associatedParty>
+      <individualName>
+        <givenName>Lea</givenName>
+        <surName>Hanemann</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Lucie</givenName>
+        <surName>Maillard</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Dang Thuong</givenName>
+        <surName>Huyen</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Hermine</givenName>
+        <surName>Huot</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Cornelia</givenName>
+        <surName>Rumpel</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Yanni</givenName>
+        <surName>Gunnell</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Farid</givenName>
+        <surName>Dahdouh-Guebas</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Tam</givenName>
+        <surName>Le</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Bùi Nguyễn</givenName>
+        <surName>Thế Kiệt</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <associatedParty>
+      <individualName>
+        <givenName>Marie</givenName>
+        <surName>Arnaud</surName>
+      </individualName>
+      <role>author</role>
+    </associatedParty>
+    <pubDate>2026</pubDate>
+    <abstract>
+This dataset contains plot-based tree-level measurements from mangrove forests in the Can Gio Mangrove Biosphere Reserve, Vietnam, including diameter at breast height (DBH), soil physicochemical properties (pH, EC) at each tree and three bulk density cores and root cores per plot. Data was collected in August 2024 (wet season) across six fixed-area plots, comprising three Rhizophora dominant and three Avicennia dominant sites. Within each 20 × 20 m plot, twelve random points were generated in QGIS and sampled in randomized order; at each point, the nearest tree was selected for root exudation measurements. Associated soil samples were collected at each tree from the top 0–30 cm for pH and electrical conductivity analyses. Stem diameter at 130 cm above ground (D₁₃₀) was recorded for each sampled tree. For trees with prop roots exceeding this height, we measured diameter 30 cm above the highest root, following (Kauffman &amp; Donato, 2012).
+</abstract>
+    <keywordSet>
+      <keyword>Mangrove</keyword>
+      <keyword>Can Gio</keyword>
+      <keyword>Restored forest</keyword>
+      <keyword>Root exudation</keyword>
+    </keywordSet>
+    <intellectualRights>This dataset is listed under a Creative Commons BY 4.0 and can be used with attribution. https://creativecommons.org/licenses/by/4.0/</intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>CanGio_2024</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>106.869763888889</westBoundingCoordinate>
+          <eastBoundingCoordinate>106.871677777778</eastBoundingCoordinate>
+          <northBoundingCoordinate>10.5052472222222</northBoundingCoordinate>
+          <southBoundingCoordinate>10.4995805555556</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2024-08-09</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2024-08-23</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Avicennia alba</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>Species</taxonRankName>
+          <taxonRankValue>Rhizophora apiculata</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <contact>
+      <individualName>
+        <givenName>Lea</givenName>
+        <surName>Hanemann</surName>
+      </individualName>
+      <electronicMailAddress>hanemannlea@gmail.com</electronicMailAddress>
+    </contact>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <unit id="nominalMonth" multiplierToSI="2628000" name="nominalMonth" parentSI="second" unitType="time">
+          <description>one month excluding leap seconds and leap days, 2628000 seconds</description>
+        </unit>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

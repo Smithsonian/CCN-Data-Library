@@ -36,8 +36,6 @@ depthseries <- depthseries_raw %>%
 
 depthseries <- reorderColumns("depthseries", depthseries)
 
-
-
 ## ... Curate cores ####
 #pull plot-level locations
 coords <- plot_summary_raw %>% select(site_id, plot_id, plot_center_latitude, plot_center_longitude)
@@ -55,10 +53,10 @@ cores <- depthseries %>%
          vegetation_method = "field observation") %>% 
   full_join(coords) %>% 
   rename(latitude = plot_center_latitude,
-         longitude = plot_center_longitude) %>% 
-  select(-plot_id)
+         longitude = plot_center_longitude) |> 
+  select(study_id, site_id, core_id, plot_id, everything())
 
-cores <- reorderColumns("cores", cores)
+# cores <- reorderColumns("cores", cores)
 
 
 #notes - include impacts table?
@@ -67,24 +65,33 @@ cores <- reorderColumns("cores", cores)
 
 
 ## ... Curate impacts ####
-impacts <- cores %>% 
-  select(study_id, site_id, core_id) %>% 
-  mutate(impact_class = ifelse(site_id == "Amanzule","natural", "firewood extraction"))
+# impacts <- cores %>% 
+#   select(study_id, site_id, core_id) %>% 
+#   mutate()
 
 
 ## ... Curate plots ####
-plots <- plot_summary_raw %>% 
-  mutate(plot_shape = "rectangular",
-         plot_area = "5000", # 125m x 40m 
-         field_or_manipulation_code = "field",
-         soil_core_present = "Yes")
+# plots <- plot_summary_raw %>% 
+#   mutate(plot_shape = "rectangular",
+#          plot_area = "5000", # 125m x 40m  DOUBLE CHECK
+#          field_or_manipulation_code = "field",
+#          soil_core_present = "Yes")
 
-  
 
 ## ... Curate plants ####
 plants <- plant_raw %>% 
-  mutate(n_plants = 1, #each observation represents a single plant 
-         height_unit = "meter")
+  full_join(plot_summary_raw) %>% 
+  rename(condition_live_or_dead = alive_or_dead,
+         latitude = plot_center_latitude, 
+         longitude = plot_center_longitude,
+         tree_height_m = height,
+         tree_id = plant_id,
+         dbh_cm = diameter) |> 
+  mutate(species_code = paste(genus, species),
+         plot_area_ha = plot_area/10000, 
+         condition_live_or_dead = recode(condition_live_or_dead, "alive" = "live"),
+         impact_class = ifelse(site_id == "Amanzule", "natural", "firewood extraction")) |> 
+  select(-c(genus, species, diameter_flag, plot_area))
   
 
 ## Add allometric equations table
@@ -119,32 +126,14 @@ allometric_eq <- data.frame(study_id = "Adotey_et_al_2024",
 write_csv(cores, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_cores.csv")
 write_csv(depthseries, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_depthseries.csv")
 write_csv(methods, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_methods.csv")
-write_csv(impacts, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_impacts.csv")
+# write_csv(impacts, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_impacts.csv")
 
 #write_csv(plots, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_plot_summary.csv")
-#write_csv(plants, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_plant.csv")
+write_csv(plants, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_plants.csv")
 #write_csv(allometric_eq, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_allometric_eq.csv")
 
 
 ## 4. Bibliography ####
-
-# There are three ways to approach this:
-# 1) download the article citation directly to the study's folder
-# 2) create the study citation in the curation script and output it to the data release folder
-# 3) create a study_citation table in an intermediate folder, read it in and output bib file to derivative folder
-
-# example study citation creation:
-# study_citation <- data.frame(bibliography_id = "Spera_et_al_2020",
-#                              title = "Spatial and temporal changes to a hydrologically-reconnected coastal wetland: Implications for restoration",
-#                              author = "Alina C. Spera and John R. White and Ron Corstanje",
-#                              bibtype = "Article",
-#                              doi = "10.1016/j.ecss.2020.106728",
-#                              url = "https://doi.org/10.1016/j.ecss.2020.106728", 
-#                              journal = "Estuarine, Coastal and Shelf Science",
-#                              year = "2020") %>% 
-#     column_to_rownames("bibliography_id")
-# 
-# WriteBib(as.BibEntry(study_citation), "data/primary_studies/Author_et_al_YYYY/derivative/Author_et_al_YYYY_associated_publications.bib")
 
 study_citation_data <- data.frame(study_id = id, 
                              bibliography_id = "Adotey_et_al_2024_data",
@@ -157,7 +146,7 @@ study_citation_data <- data.frame(study_id = id,
                              year = "2024")
 
 study_citation_paper <- data.frame(study_id = id, 
-                                   bibliography_id = "Adotey_et_al_2022",
+                                   bibliography_id = "Adotey_et_al_2022_article",
                                    publication_type = "article",
                                    bibtype = "Misc", 
                                    title = "Carbon Stock Assessment in the Kakum and Amanzule Estuary Mangrove Forests, Ghana",
@@ -169,14 +158,8 @@ study_citation_paper <- data.frame(study_id = id,
 
 study_citations <- full_join(study_citation_data, study_citation_paper)
 
-WriteBib(as.BibEntry(study_citations), "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_study_citations.csv")
+# WriteBib(as.BibEntry(study_citations), "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_study_citations.csv")
 write_csv(study_citations, "data/primary_studies/Adotey_et_al_2024/derivative/Adotey_et_al_2024_study_citations.csv")
 
 # link to bibtex guide
 # https://www.bibtex.com/e/entry-types/
-
-
-
-
-
-

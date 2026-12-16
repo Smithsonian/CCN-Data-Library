@@ -46,6 +46,7 @@ methods <- orig_methods %>% mutate(method_id = "single set of methods")
 cores <- orig_plots %>% 
   select(-c(impact_class:TECK)) %>% 
   mutate(core_id = paste(site_id, transect_id, plot_id, sep = "_"), 
+         plot_id = paste(transect_id, plot_id, sep = "_"),
          habitat = "mangrove", 
          vegetation_class = "forested") %>% 
   select(-c(transect_id)) %>% 
@@ -60,30 +61,37 @@ depthseries <- orig_ds %>%
 
 ## ... Species ####
 
-species <- orig_plants %>%  
-  distinct(study_id, site_id, transect_id, plot_id, species) %>% 
-  rename(species_code = species) %>% 
-  mutate(code_type = case_when(grepl("[.]", species_code) ~ "Genus",
-                               species_code == "None" ~ NA, 
-                               T ~ "Genus species")) %>% 
-  mutate(core_id = paste(site_id, transect_id, plot_id, sep = "_")) %>% 
-  select(-c(transect_id, plot_id)) %>% 
-  select(study_id, site_id, core_id, everything())
+# species <- orig_plants %>%  
+#   distinct(study_id, site_id, transect_id, plot_id, species) %>% 
+#   rename(species_code = species) %>% 
+#   mutate(code_type = case_when(grepl("[.]", species_code) ~ "Genus",
+#                                species_code == "None" ~ NA, 
+#                                T ~ "Genus species")) %>% 
+#   mutate(core_id = paste(site_id, transect_id, plot_id, sep = "_")) %>% 
+#   select(-c(transect_id, plot_id)) %>% 
+#   select(study_id, site_id, core_id, everything())
 
 ## ... Impacts ####
 
-impacts <- orig_plots %>%  
-  mutate(core_id = paste(site_id, transect_id, plot_id, sep = "_")) %>% 
-  select(-c(transect_id, plot_id)) %>% 
-  select(study_id, site_id, core_id, everything()) %>% 
-  distinct(study_id, site_id, core_id, impact_class)
+# impacts <- orig_plots %>%  
+#   mutate(core_id = paste(site_id, transect_id, plot_id, sep = "_")) %>% 
+#   select(-c(transect_id, plot_id)) %>% 
+#   select(study_id, site_id, core_id, everything()) %>% 
+#   distinct(study_id, site_id, core_id, impact_class)
 
 ## ... Plants ####
 plants <- orig_plants %>% 
-  rename(plant_id = tree_id) %>% 
-  separate(species, into = c("genus", "species"), sep = " ") %>% 
-  mutate(plot_id = paste(transect_id, plot_id, sep = "_")) %>% 
-  select(-transect_id, -family)
+  select(-c(wood_density:carbon_conversion_factor)) |> 
+  full_join(orig_plots |> select(-c(AGC_trees:TECK))) |> 
+  rename(dbh_cm = diameter, 
+         tree_height_m = height, 
+         species_code = species,
+         condition_live_or_dead = alive_or_dead) %>% 
+  mutate(plot_id = paste(transect_id, plot_id, sep = "_"),
+         plot_area_ha = plotAreaHa(plot_radius),
+         tree_height_method = ifelse(!is.na(tree_height_m), "clinometer", NA),
+         condition_live_or_dead = recode(condition_live_or_dead, "alive" = "live")) %>%
+  select(-c(transect_id, family, contains("basal"), plot_radius, core_length_flag))
 
 ## ... Plots ####
 
@@ -96,7 +104,7 @@ leaflet(cores) %>%
   addCircleMarkers(lng = ~longitude, lat = ~latitude, radius = 2, label = ~core_id)
 
 ## Table testing
-table_names <- c("methods", "cores", "depthseries", "species", "impacts")
+table_names <- c("methods", "cores", "depthseries")
 
 # Check col and varnames
 testTableCols(table_names)
@@ -111,9 +119,7 @@ testUniqueCores(cores)
 testUniqueCoords(cores)
 
 # test relational structure of data tables
-testIDs(cores, depthseries, by = "site")
-testIDs(cores, depthseries, by = "core")
-testIDs(cores, impacts, by = "core")
+testIDs(plants, cores, id_var = "plot_id")
 
 # test numeric attribute ranges
 fractionNotPercent(depthseries)
@@ -126,8 +132,8 @@ write_excel_csv(methods, "data/primary_studies/Cifuentes_and_Torres_2024/derivat
 write_excel_csv(plants, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_plants.csv")
 write_excel_csv(cores, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_cores.csv")
 write_excel_csv(depthseries, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_depthseries.csv")
-write_excel_csv(species, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_species.csv")
-write_excel_csv(impacts, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_impacts.csv")
+# write_excel_csv(species, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_species.csv")
+# write_excel_csv(impacts, "data/primary_studies/Cifuentes_and_Torres_2024/derivative/Cifuentes_and_Torres_2024_impacts.csv")
 
 ## 4. Bibliography ####
 
@@ -138,14 +144,21 @@ orig_datapub <- as.data.frame(GetBibEntryWithDOI("10.25573/serc.26999278")) %>%
          bibliography_id = "Cifuentes_and_Torres_2024_data",
          publication_type = "primary dataset") %>%
   select(-keywords)
+as.BibEntry(orig_datapub |> select(-study_id, -publication_type))
 
-# orig_bib <- as.data.frame(ReadBib("data/primary_studies/Cifuentes_and_Torres_2024/original/Cifuentes_and_Torres_2024_associated_publications.bib")) %>%
-#   mutate(study_id = "Cifuentes_and_Torres_2024",
-#          bibliography_id = "Rogers_et_al_2019_article",
-#          publication_type = "associated source")
+pub_bib <- data.frame(bibtype = "TechReport",
+                      study_id = "Cifuentes_and_Torres_2024",
+                      bibliography_id = "BIOMARCC_SINAC_GIZ_2012_techreport",
+                      publication_type = "associated source",
+                      author = "Miguel Cifuentes-Jara",
+                      title = "Evaluación de carbono en el Humedal Nacional Térraba-Sierpe",
+                      institution = "Centro Agronómico Tropical de Investigación y Enseñanza", 
+                      url = "https://www.sinac.go.cr/ES/docu/ASP/Estudio%20Cient%C3%ADfico%20ST01%20Carbono%20T%C3%A9rraba-Sierpe%20BIOMARCC%202012.pdf",
+                      year = "2012") 
+  # column_to_rownames("bibliography_id")
+  # as.BibEntry(pub_bib |> select(-study_id, -publication_type))
 
-study_citations <-  orig_datapub %>% 
-  # bind_rows(orig_bib, orig_datapub) %>%
+study_citations <- bind_rows(pub_bib, orig_datapub) %>%
   select(study_id, bibliography_id, everything()) %>%
   remove_rownames()
 
